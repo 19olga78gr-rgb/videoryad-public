@@ -1,0 +1,145 @@
+[
+ {
+  "scene": 1,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.44,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 10.44,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Насколько государство самостоятельно?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.44
+   }
+  },
+  "kwargs": {
+   "text": "Насколько государство самостоятельно?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.44
+  }
+ },
+ {
+  "scene": 3,
+  "view": "zastavka",
+  "dur": 13.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.44,
+   "accent": "СОЮЗНИКИ ПРОТИВ",
+   "kick": "ЧТО ЗНАЧИТ ПАРТНЁРСТВО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "marker_serif",
+  "dur": 11.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Мелони сказала, что находится на пределе. Сыта по горло",
+   "accent": "Сыта по горло",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "kartoteka",
+  "dur": 11.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.68,
+   "accent": "Поклад",
+   "kick": "ВНУТРЕННЯЯ КУХНЯ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "krupnoe_chislo",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.6,
+   "value": "14",
+   "accent": "обращений",
+   "kick": "Жители Хенгело",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "zal_g18",
+  "dur": 12.23,
+  "anim": 12.23,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.23,
+   "sheets": [],
+   "text": "Группировка Рассвет",
+   "value": "924",
+   "value_sub": "спутника к 2035 году",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "zal_shkala",
+  "dur": 11.76,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.76,
+   "sheets": [],
+   "text": "Высокая скорость связи в движении",
+   "value": "650 Мбит/с",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "zal_schetchik",
+  "dur": 11.64,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.64,
+   "sheets": [],
+   "text": "Украина строит свою систему Химера",
+   "value": "100",
+   "value_sub": "аппаратов",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
