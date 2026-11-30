@@ -1,0 +1,114 @@
+{
+  "2": {
+    "text": {
+      "words": "продолжение войны",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "о чём рассуждает Зеленский",
+      "approved": true
+    }
+  },
+  "11": {
+    "text": {
+      "words": "план войны есть",
+      "color": "yellow",
+      "pos": "mc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "а план мирной жизни?",
+      "approved": true
+    }
+  },
+  "16": {
+    "text": {
+      "words": "бумаги тёплые",
+      "color": "yellow",
+      "pos": "mr",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "батареи — нет",
+      "approved": true
+    }
+  },
+  "20": {
+    "text": {
+      "words": "город это люди",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "не только герб и карта",
+      "approved": true
+    }
+  },
+  "30": {
+    "text": {
+      "words": "города зомби",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "предупреждение Financial Times",
+      "approved": true
+    }
+  },
+  "40": {
+    "text": {
+      "words": "удары по мостам",
+      "color": "white",
+      "pos": "mr",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "рост в 12 раз",
+      "approved": true
+    }
+  },
+  "50": {
+    "text": {
+      "words": "мы отплатим",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "слова Зеленского",
+      "approved": true
+    }
+  },
+  "59": {
+    "text": {
+      "words": "кто выше Киева",
+      "color": "orange",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 2.0,
+      "style": "mask_plate",
+      "sub": "версия автора",
+      "approved": true
+    }
+  }
+}
