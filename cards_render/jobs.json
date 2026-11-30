@@ -1,0 +1,89 @@
+[
+ {
+  "scene": 6,
+  "view": "charts.map_dist",
+  "dur": 10.59,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Киев",
+     "lat": 50.4501,
+     "lon": 30.5234,
+     "accent": false
+    },
+    {
+     "label": "Москва",
+     "lat": 55.7558,
+     "lon": 37.6173,
+     "accent": false
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "quote",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Продолжение боевых действий любой ценой или превращение обычной жизни в ежедневную аварийную операцию?",
+   "accent": "любой ценой",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "otbivka",
+  "dur": 19.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 19.5,
+   "accent": "Экономика работает только вниз",
+   "kick": "Чем дешевле её спасти, тем дороже обойдётся",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "charts.cartogram",
+  "dur": 11.85,
+  "anim": 11.85,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Запорожская область",
+    "Херсонская область"
+   ],
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "pull",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Выбор цели? Место проведения? Отсутствие предупреждения союзников? Шум после операции?",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
