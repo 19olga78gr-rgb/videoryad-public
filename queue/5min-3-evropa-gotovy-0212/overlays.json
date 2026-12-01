@@ -1,0 +1,279 @@
+{
+ "anchor": "top",
+ "4": {
+  "text": {
+   "words": "ИТАЛИЯ ГОТОВА",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "7": {
+  "text": {
+   "words": "ПАУЗЫ НЕ БУДЕТ",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "10": {
+  "text": {
+   "words": "ЧЕГО ХОТЯТ САМИ?",
+   "color": "red",
+   "pos": "mr",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "13": {
+  "text": {
+   "words": "НЕ ТОЛЬКО ЧАЙ",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "16": {
+  "text": {
+   "words": "ВОЙНА БУДЕТ КОРОТКОЙ",
+   "color": "orange",
+   "pos": "ml",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "19": {
+  "text": {
+   "words": "СПОР О ЦЕННОСТЯХ",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "23": {
+  "text": {
+   "words": "ПЛЮС ДВА ПРОЦЕНТА",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "26": {
+  "text": {
+   "words": "НЕ ВСЁ ТАК ПРОСТО",
+   "color": "red",
+   "pos": "mr",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "29": {
+  "text": {
+   "words": "ВЕЖЛИВО ОТСУТСТВУЮТ",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "33": {
+  "text": {
+   "words": "ДИСТАНЦИЯ ОТ США",
+   "color": "orange",
+   "pos": "ml",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "36": {
+  "text": {
+   "words": "ДЕКЛАРАЦИЙ МАЛО",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "39": {
+  "text": {
+   "words": "СПОРНОЕ РЕШЕНИЕ",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "42": {
+  "text": {
+   "words": "ЦЕЛИ НАЗВАНЫ",
+   "color": "red",
+   "pos": "mr",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "45": {
+  "text": {
+   "words": "РИСКИ ВНУТРИ США",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "48": {
+  "text": {
+   "words": "УГРОЗА ЭКОНОМИКЕ",
+   "color": "orange",
+   "pos": "ml",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "51": {
+  "text": {
+   "words": "УДАР БЕЗ РАКЕТ",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "54": {
+  "text": {
+   "words": "ОПЕРАЦИЯ НА КУБЕ",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "57": {
+  "text": {
+   "words": "ОТВЕТ ГАВАНЫ",
+   "color": "red",
+   "pos": "mr",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "59": {
+  "text": {
+   "words": "КТО ЗАПЛАТИТ?",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "62": {
+  "text": {
+   "words": "БЛИЗКО К ПОТОЛКУ",
+   "color": "orange",
+   "pos": "ml",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "63": {
+  "text": {
+   "words": "РЕШЕНИЕ КОНГРЕССА",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "65": {
+  "text": {
+   "words": "СЧЁТ РАСТЁТ",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "ding",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "66": {
+  "text": {
+   "words": "ДЕНЬГИ НА СЛУЧАЙ",
+   "color": "red",
+   "pos": "mr",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ }
+}
