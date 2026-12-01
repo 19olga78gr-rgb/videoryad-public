@@ -86,7 +86,19 @@ def _marker_underline(size, x0, x1, y, seed, grow=1.0, thick=17):
 
 def quote_paper(out=None, kick="", title="", text="", author="", source="",
                 accent=None, watermark="ДИПЛОМАТИЯ СИЛЫ", t=None, sfx=None,
-                seed=17, tilt=-1.1):
+                seed=None, tilt=-1.1):
+    # SEED=17 ФИКСИРОВАННЫМ ЗНАЧЕНИЕМ ПО УМОЛЧАНИЮ ДАВАЛ ОДНУ И ТУ ЖЕ
+    # ТЕКСТУРУ БУМАГИ/РВАНОГО КРАЯ НА КАЖДОЙ `card:quote` ВООБЩЕ (30.11.2026,
+    # улов usuario-70): фон доминирует в кадре, и два НИКАК не связанных
+    # лоскута с разным текстом попадали под перцептивный бан друг друга
+    # (расстояние phash ≈0). Никто в цепочке вызова (`card_put.py` →
+    # `cards_cloud.py`) не передавал `seed` явно. Теперь при отсутствии
+    # явного seed он выводится из текста лоскута — один и тот же текст
+    # рисуется одинаково (идемпотентно при перерисовке), разный текст даёт
+    # разную текстуру.
+    if seed is None:
+        _src = (text or title or kick or "quote")
+        seed = (sum(ord(c) for c in _src) % 9973) + 1
     im = sc.canvas()
     W, H = sc.W, sc.H
 

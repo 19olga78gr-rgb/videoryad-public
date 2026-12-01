@@ -294,9 +294,19 @@ def krupnoe_chislo(out=None, t=None, value="", accent="", kick="", channel="",
     shown = "{:,.0f}".format(cur).replace(",", " ") if abs(val - round(val)) < 1e-6 else "{:,.1f}".format(cur)
     px = 190
     fn = oc.font("head", px * SS)
-    fu = oc.font("head_l", int(px * 0.42) * SS)
     nw = text_w(d, shown, fn, 0.0)
     unit = (accent or "").strip()
+    # ШИРОКИЙ `accent` (целое предложение вместо короткого слова-единицы)
+    # вылезал за кадр одной строкой (30.11, улов usuario-90, сцена 59) —
+    # вид рассчитан на короткий акцент, переноса строки у него нет.
+    # Подбираем кегль по оставшейся ширине кадра, как делают другие виды
+    # (oc.fit_px), вместо жёсткого 0.42*px.
+    fu_px = int(px * 0.42)
+    if unit:
+        margin = 120
+        maxw_unit = max(40, W - 2 * margin - nw / SS - px * 0.16)
+        fu_px = oc.fit_px(unit, "head_l", fu_px, maxw_unit, 0.1)
+    fu = oc.font("head_l", fu_px * SS)
     uw = text_w(d, unit, fu, 0.1) if unit else 0
     gap = px * 0.16 * SS if unit else 0
     cx, cy = W / 2, H * 0.54
