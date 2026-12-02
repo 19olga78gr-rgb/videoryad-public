@@ -1,0 +1,52 @@
+{
+  "9": {
+    "text": {
+      "words": "НОВЫЙ ПАКЕТ",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.6,
+      "scale": 2.0,
+      "sound": "pop"
+    }
+  },
+  "17": {
+    "text": {
+      "words": "СЛОЖНЫЕ РЕШЕНИЯ",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.6,
+      "scale": 2.0,
+      "sound": "whoosh"
+    }
+  },
+  "24": {
+    "text": {
+      "words": "ЦЕНА УЧАСТИЯ",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.6,
+      "scale": 2.0,
+      "sound": "ding"
+    }
+  },
+  "35": {
+    "text": {
+      "words": "СЛОВО БУДАНОВА",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.6,
+      "scale": 2.0,
+      "sound": "zatvor"
+    }
+  },
+  "42": {
+    "text": {
+      "words": "ТЕХНИКА ПРОТИВ",
+      "style": "mask_plate",
+      "pos": "ml",
+      "at": 0.6,
+      "scale": 2.0,
+      "sound": "pop"
+    }
+  }
+}
