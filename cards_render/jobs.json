@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 16,
+  "view": "schetchik_let",
+  "dur": 15.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 15.9,
+   "value": "4",
+   "accent": "ГОДА",
+   "kick": "промёрзшие отношения",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
