@@ -710,16 +710,13 @@ def step_deliver(proj, scenes_json):
         for n in ("narration.mp3", "narration.wav", "narration.m4a"))
     if _has_narration:
         _probe = subprocess.run(
-            ["ffprobe".join(("ffmpeg" if False else "ffprobe",)) if False else "ffprobe",
-             "-v", "error", "-select_streams", "a",
+            ["ffprobe", "-v", "error", "-select_streams", "a",
              "-show_entries", "stream=index", "-of", "csv=p=0", final],
             capture_output=True, text=True)
         if not _probe.stdout.strip():
             problems.append(
                 "НЕМОЙ ФАЙЛ: narration.* лежит в проекте, а в готовом mp4 "
                 "нет звуковой дорожки вообще — шаг sfx не подмешал голос")
-    _capdir = os.environ.get("CAPTIONS_DIR") or (proj if os.path.isdir(
-        os.path.join(proj, "")) and glob.glob(os.path.join(proj, "*.ass")) else "")
     if glob.glob(os.path.join(proj, "*.ass")):
         _clips_dir = os.path.join(proj, "clips")
         _capped_ids = set()
