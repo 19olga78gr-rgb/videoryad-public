@@ -1,0 +1,518 @@
+{
+ "channel": "5 МИНУТ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 6.2,
+   "text": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 2,
+   "start_sec": 6.2,
+   "duration_sec": 8.9,
+   "text": "",
+   "source": "card:lenta",
+   "source_query": "карточка «lenta» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 3,
+   "start_sec": 15.1,
+   "duration_sec": 11.0,
+   "text": "",
+   "source": "card:zal_slova",
+   "source_query": "карточка «zal_slova» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 4,
+   "start_sec": 26.1,
+   "duration_sec": 14.6,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка «doc» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "start_sec": 40.7,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 6,
+   "start_sec": 50.6,
+   "duration_sec": 9.1,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 7,
+   "start_sec": 59.7,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дмитрий Лубинец омбудсмен Украины 2026"
+  },
+  {
+   "id": 8,
+   "start_sec": 69.7,
+   "duration_sec": 9.0,
+   "text": "",
+   "source": "card:globus_map",
+   "source_query": "карточка «globus_map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 9,
+   "start_sec": 78.7,
+   "duration_sec": 9.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дмитрий Корчинский портрет"
+  },
+  {
+   "id": 10,
+   "start_sec": 87.9,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "card:sortirovka",
+   "source_query": "карточка «sortirovka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 11,
+   "start_sec": 97.6,
+   "duration_sec": 7.3,
+   "text": "",
+   "source": "card:kalendar",
+   "source_query": "карточка «kalendar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "start_sec": 104.9,
+   "duration_sec": 7.4,
+   "text": "",
+   "source": "card:zal_pol",
+   "source_query": "карточка «zal_pol» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 13,
+   "start_sec": 112.3,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "card:pie",
+   "source_query": "карточка «pie» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 14,
+   "start_sec": 124.1,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "card:vyrezka",
+   "source_query": "карточка «vyrezka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 136.9,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 146.7,
+   "duration_sec": 11.3,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 17,
+   "start_sec": 158.0,
+   "duration_sec": 10.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Славянск улица город 2026"
+  },
+  {
+   "id": 18,
+   "start_sec": 168.4,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "card:marker_serif",
+   "source_query": "карточка «marker_serif» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "start_sec": 178.4,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "мародёрство военных Украина архив 2024"
+  },
+  {
+   "id": 20,
+   "start_sec": 190.0,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 21,
+   "start_sec": 199.9,
+   "duration_sec": 12.2,
+   "text": "",
+   "source": "card:pismo",
+   "source_query": "карточка «pismo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 22,
+   "start_sec": 212.1,
+   "duration_sec": 14.3,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/E_PStr48qVXOXDBxc2QlEF0mlZgeV-s8t_ZHkm1XC8AUUr_jdoqkQATdaJYgWRGCvc-ZJTt0_4gUaTwI7MJDmDAySqfERuwK7r1G_Itl7m23ner_KVscwDXvLjDrZsIZEYGn-k6siCJW8p7Fyp-GeFEzpqWcPx-1CGROTfDL57tj3yJUm6k6wvqHzPXqoZyrPuOo7IImihBW8GgJEczGkNcRBL3iqtLImydhDPKSn4zkDXDiaAKtEuZj2ckDRqnQkh3N-4Hg_iaMgx0dR33E_g1yUOmtIVGWM2aPu0b2CEj8qmwAYwK7-M75yQFsawEzCTIUR_SZX4AaY4H6htpzPg.jpg",
+   "fx": "flash"
+  },
+  {
+   "id": 23,
+   "start_sec": 226.4,
+   "duration_sec": 11.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "временная переправа Черкассы 2026 баржи общественный транспорт",
+   "fx": "stamps"
+  },
+  {
+   "id": 24,
+   "start_sec": 237.7,
+   "duration_sec": 9.1,
+   "text": "",
+   "source": "card:slider",
+   "source_query": "карточка «slider» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "slider",
+    "код": "A5",
+    "title": "ПОНТОННАЯ ПЕРЕПРАВА",
+    "watermark": "5 МИНУТ",
+    "anim": 9.1
+   }
+  },
+  {
+   "id": 25,
+   "start_sec": 246.8,
+   "duration_sec": 12.9,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "паром через Днепр Черкассы 2026 городской транспорт",
+   "fx": "torn"
+  },
+  {
+   "id": 26,
+   "start_sec": 259.7,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мост через Днепр в Черкассах после ракетного удара декабрь 2026",
+   "fx": "curl"
+  },
+  {
+   "id": 27,
+   "start_sec": 273.1,
+   "duration_sec": 13.1,
+   "text": "",
+   "source": "card:zal_g48",
+   "source_query": "карточка «zal_g48» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 286.2,
+   "duration_sec": 10.65,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 296.85,
+   "duration_sec": 10.65,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 30,
+   "start_sec": 307.5,
+   "duration_sec": 18.3,
+   "text": "",
+   "source": "card:paper_typed",
+   "source_query": "карточка «paper_typed» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 325.8,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "card:dok_word",
+   "source_query": "карточка «dok_word» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "start_sec": 335.7,
+   "duration_sec": 12.6,
+   "text": "",
+   "source": "card:zal_g18",
+   "source_query": "карточка «zal_g18» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 33,
+   "start_sec": 348.3,
+   "duration_sec": 10.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский окружение бизнес санкционный стоп-лист реальное фото",
+   "fx": "filmwin",
+   "visual_prompt": "Зеленский окружение бизнес санкционный стоп-лист реальное фото"
+  },
+  {
+   "id": 34,
+   "start_sec": 358.7,
+   "duration_sec": 16.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Сергей Мусиенко полковник Генштаба ВСУ портрет",
+   "visual_prompt": "Сергей Мусиенко полковник Генштаба ВСУ портрет"
+  },
+  {
+   "id": 35,
+   "start_sec": 375.1,
+   "duration_sec": 12.2,
+   "text": "",
+   "source": "card:kartoteka",
+   "source_query": "карточка «kartoteka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 36,
+   "start_sec": 387.3,
+   "duration_sec": 10.6,
+   "text": "",
+   "source": "card:pereskaz",
+   "source_query": "карточка «pereskaz» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 37,
+   "start_sec": 397.9,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 38,
+   "start_sec": 408.7,
+   "duration_sec": 14.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "баллистическая ракета FP-7 Fire Point Сергей Мусиенко Украина 2026",
+   "fx": "player"
+  },
+  {
+   "id": 39,
+   "start_sec": 423.4,
+   "duration_sec": 8.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "украинская баллистическая ракета FP-7 испытательный пуск",
+   "visual_prompt": "украинская баллистическая ракета FP-7 испытательный пуск"
+  },
+  {
+   "id": 40,
+   "start_sec": 432.0,
+   "duration_sec": 14.9,
+   "text": "",
+   "source": "card:krupnoe_chislo",
+   "source_query": "карточка «krupnoe_chislo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 446.9,
+   "duration_sec": 14.5,
+   "text": "",
+   "source": "card:polosy",
+   "source_query": "карточка «polosy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 42,
+   "start_sec": 461.4,
+   "duration_sec": 12.9,
+   "text": "",
+   "source": "card:paper_hand",
+   "source_query": "карточка «paper_hand» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 43,
+   "start_sec": 474.3,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "пункт пропуска Медыка Шегини очередь фур"
+  },
+  {
+   "id": 44,
+   "start_sec": 485.5,
+   "duration_sec": 12.4,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинские работники на рынке труда Польши Bloomberg декабрь 2026",
+   "fx": "slides"
+  },
+  {
+   "id": 45,
+   "start_sec": 497.9,
+   "duration_sec": 15.5,
+   "text": "",
+   "source": "card:waterfall",
+   "source_query": "карточка «waterfall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 46,
+   "start_sec": 513.4,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "польские дальнобойщики протест пункт пропуска Корчова Краковец"
+  },
+  {
+   "id": 47,
+   "start_sec": 524.2,
+   "duration_sec": 13.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Офис президента Украины обсуждает ограничения Spotify Deezer Apple Music декабрь 2026"
+  },
+  {
+   "id": 48,
+   "start_sec": 537.9,
+   "duration_sec": 13.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Елена Ивановская языковой омбудсмен Украины"
+  },
+  {
+   "id": 49,
+   "start_sec": 551.0,
+   "duration_sec": 13.3,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 50,
+   "start_sec": 564.3,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "остановка промышленных предприятий Кривой Рог 2026 рабочие"
+  },
+  {
+   "id": 51,
+   "start_sec": 576.6,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "card:kreslo",
+   "source_query": "карточка «kreslo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 52,
+   "start_sec": 588.3,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка «shtamp_lestnica» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 600.0,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 54,
+   "start_sec": 612.3,
+   "duration_sec": 13.1,
+   "text": "",
+   "source": "card:otbivka",
+   "source_query": "карточка «otbivka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "start_sec": 625.4,
+   "duration_sec": 12.4,
+   "text": "",
+   "source": "card:chertezh",
+   "source_query": "карточка «chertezh» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 56,
+   "start_sec": 637.8,
+   "duration_sec": 16.6,
+   "text": "",
+   "source": "card:pechat",
+   "source_query": "карточка «pechat» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 57,
+   "start_sec": 654.4,
+   "duration_sec": 5.7,
+   "text": "",
+   "source": "card:zal_g01",
+   "source_query": "карточка «zal_g01» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 58,
+   "start_sec": 660.1,
+   "duration_sec": 14.1,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/lRqfUgrxG1kXXl53zQI_YkQmxOCoWWhMlSbiwjUOgSZXm-K5eB5wfDTx4j7LFIjmoz9Ghd3zylC0NbISMQLmwiZ3veSxA1AIEkH9jdC6seOy9rv6stJ1B1qNg9dFPHWO2wCqVg_eMBisUbM1A7oTr6DEibYyWc3XaXO3lK50yolWwg-Ya6360qVXvn19ASTcCcyQ2OkTULC1IshEvbiTPJf0dwBuiWJ7aVcIsCcgdeo3yk39Qk7UHS2xiWHFGZrSurQV8ob_KcGwAjAnUGQwwSKSeOMcylTSuhGY7yTgOsGwBLElXScPNdKQfwWb9ULR6Ji8moAAYEwbsHwzt_Uuyg.jpg"
+  },
+  {
+   "id": 59,
+   "start_sec": 674.2,
+   "duration_sec": 12.4,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 60,
+   "start_sec": 686.6,
+   "duration_sec": 8.8,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 61,
+   "start_sec": 695.4,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "card:tribuna",
+   "source_query": "карточка «tribuna» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 62,
+   "start_sec": 705.4,
+   "duration_sec": 8.98,
+   "text": "",
+   "source": "card:zastavka",
+   "source_query": "карточка «zastavka» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
