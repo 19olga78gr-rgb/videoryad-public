@@ -1,0 +1,481 @@
+[
+ {
+  "scene": 2,
+  "view": "duel",
+  "dur": 9.7,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "ОДНА АДМИНИСТРАЦИЯ",
+   "top": {
+    "who": "",
+    "text": "Оба работают на Трампа",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Между собой не договариваются",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "strike",
+  "dur": 6.9,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Не надо заходить в комнату с табличкой ты здесь главный злодей, а потом просить честно поговорить",
+   "struck": "ты здесь главный злодей",
+   "fix": "партнёр по переговорам",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 9.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Встреча с союзниками",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.5,
+    "region": "Германия"
+   }
+  },
+  "kwargs": {
+   "text": "Встреча с союзниками",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.5,
+   "region": "Германия"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "pull",
+  "dur": 14.3,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Закончить войну и добиться прочного долгосрочного мира",
+   "kick": "ЦЕЛЬ БЕЗ ЗАГАДОК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "doc",
+  "dur": 9.0,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Рубио назвал решение Москвы начать военную операцию стратегической ошибкой",
+   "source": "закрытый брифинг НАТО",
+   "mark": "стратегической ошибкой",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "paper_hand",
+  "dur": 13.2,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Позиция Киева зависит от силы украинской армии. Вы между собой вообще разговариваете?",
+   "kick": "ВОПРОС НАПРЯМУЮ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 13.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Никто не понимает, кто чем занят",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.0,
+    "pary": [
+     "Кушнер и Уиткофф>Рютте"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Никто не понимает, кто чем занят",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.0,
+   "pary": [
+    "Кушнер и Уиткофф>Рютте"
+   ]
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 18.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 18.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Говорят разное об одной Москве",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 18.1,
+    "tezisy": [
+     "заинтересованность в сделке",
+     "противоположный сигнал"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Говорят разное об одной Москве",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 18.1,
+   "tezisy": [
+    "заинтересованность в сделке",
+    "противоположный сигнал"
+   ]
+  }
+ },
+ {
+  "scene": 19,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 8.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Не из выступления, а из пересказа закрытой встречи",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.0,
+    "role": "госсекретарь США"
+   }
+  },
+  "kwargs": {
+   "text": "Не из выступления, а из пересказа закрытой встречи",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.0,
+   "role": "госсекретарь США"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "pismo",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "text": "И здесь есть версия издание могло подать слова Рубио в выгодной для себя интерпретации",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "paper_typed",
+  "dur": 12.8,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Утечка подталкивает противников переговоров в Европе и даёт аргументы скептикам в Москве",
+   "kick": "НЕПРИЯТНАЯ ВЕРСИЯ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "zal_g48",
+  "dur": 6.8,
+  "anim": 6.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 6.8,
+   "sheets": [],
+   "text": "Хорошая производительность",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 12.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Совместите позиции внутри своих",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.7,
+    "soobshcheniya": [
+     "прогресс есть",
+     "усилить поддержку",
+     "нужно договориться"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Совместите позиции внутри своих",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.7,
+   "soobshcheniya": [
+    "прогресс есть",
+    "усилить поддержку",
+    "нужно договориться"
+   ]
+  }
+ },
+ {
+  "scene": 28,
+  "view": "tape",
+  "dur": 8.2,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Никакого перемирия с Украиной быть не может",
+   "kick": "МИД РОССИИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "cheklist",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "items": [
+    "никаких репараций",
+    "перемирия в таком виде не будет"
+   ],
+   "kick": "ОТВЕТ МОСКВЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "kartoteka",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.4,
+   "accent": "саму идею репараций",
+   "kick": "ДВЕ ПОЗИЦИИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "shkala_vremeni",
+  "dur": 14.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "КАК ЗАКАНЧИВАЛИСЬ ВОЙНЫ",
+   "marks": [
+    "1918=Компьенское перемирие",
+    "1945=капитуляция в Реймсе и Берлине",
+    "1946=Нюрнбергский трибунал"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "shtamp_kaskad",
+  "dur": 10.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.3,
+   "text": "ИСТОЩЕНИЕ",
+   "accent": "КАК ЗАКАНЧИВАЮТСЯ ВОЙНЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "pustaya_shkala",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "items": [
+    "настоящий компромисс",
+    "вынужденный выбор"
+   ],
+   "itog": "содержание разное",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "charts.line",
+  "dur": 13.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "ищут компромисс",
+    "выбора не осталось",
+    "переговоры продолжаются"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "kick": "СОДЕРЖАНИЕ РАЗНОЕ",
+   "source": "раскадровка темы",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "shtamp_lestnica",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "kick": "СТАРЫЙ ВОПРОС",
+   "items": [
+    "доверие",
+    "выигрыш времени"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 13.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Опыт Меркель висит над новым разговором",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.0,
+    "sobytiya": [
+     "Минск 2015",
+     "новый разговор 2026"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Опыт Меркель висит над новым разговором",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.0,
+   "sobytiya": [
+    "Минск 2015",
+    "новый разговор 2026"
+   ]
+  }
+ }
+]
