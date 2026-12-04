@@ -1,0 +1,51 @@
+{
+  "anchor": "top",
+  "27": {
+    "text": {
+      "words": "СИБИГА ПРЕДЛОЖИЛ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "33": {
+    "text": {
+      "words": "МЕРКЕЛЬ О ПУТИНЕ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "38": {
+    "text": {
+      "words": "УРОКИ ИСТОРИИ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "47": {
+    "text": {
+      "words": "УВАЖЕНИЕ К ПУТИНУ",
+      "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}

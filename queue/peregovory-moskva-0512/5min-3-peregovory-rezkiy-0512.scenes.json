@@ -1,0 +1,433 @@
+{
+ "channel": "5 МИНУТ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 8.4,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/КУШНЕР"
+  },
+  {
+   "id": 2,
+   "start_sec": 8.4,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 3,
+   "start_sec": 18.1,
+   "duration_sec": 6.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЕДОМСТВА/НАТО",
+   "fx": "curl"
+  },
+  {
+   "id": 4,
+   "start_sec": 25.0,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/УИТКОФФ",
+   "fx": "flash"
+  },
+  {
+   "id": 5,
+   "start_sec": 36.8,
+   "duration_sec": 9.0,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ПУТИН",
+   "fx": "filmwin"
+  },
+  {
+   "id": 6,
+   "start_sec": 45.8,
+   "duration_sec": 8.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЗАСЕДАНИЙ-НАТО",
+   "fx": "slides"
+  },
+  {
+   "id": 7,
+   "start_sec": 54.6,
+   "duration_sec": 6.9,
+   "text": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 61.5,
+   "duration_sec": 9.5,
+   "text": "",
+   "source": "card:globus_map",
+   "source_query": "карточка «globus_map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 9,
+   "start_sec": 71.0,
+   "duration_sec": 14.3,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 10,
+   "start_sec": 85.3,
+   "duration_sec": 10.6,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/rubio_nato_crop.jpg",
+   "fx": "stamps"
+  },
+  {
+   "id": 11,
+   "start_sec": 95.9,
+   "duration_sec": 9.0,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Марко Рубио заявление стратегическая ошибка России Украина 2026"
+  },
+  {
+   "id": 12,
+   "start_sec": 104.9,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "card:paper_hand",
+   "source_query": "карточка «paper_hand» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 13,
+   "start_sec": 118.1,
+   "duration_sec": 13.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/РЮТТЕ",
+   "fx": "player"
+  },
+  {
+   "id": 14,
+   "start_sec": 131.7,
+   "duration_sec": 13.0,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 144.7,
+   "duration_sec": 12.5,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 157.2,
+   "duration_sec": 15.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ТРАМП"
+  },
+  {
+   "id": 17,
+   "start_sec": 173.1,
+   "duration_sec": 18.1,
+   "text": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 18,
+   "start_sec": 191.2,
+   "duration_sec": 17.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/БЕЛЫЙ-ДОМ-СО",
+   "visual_prompt": ""
+  },
+  {
+   "id": 19,
+   "start_sec": 208.5,
+   "duration_sec": 8.0,
+   "text": "",
+   "source": "card:tribuna",
+   "source_query": "карточка «tribuna» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "start_sec": 216.5,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "card:pismo",
+   "source_query": "карточка «pismo» — кадр рисуется в облаке, фетч не нужен",
+   "visual_prompt": ""
+  },
+  {
+   "id": 21,
+   "start_sec": 227.3,
+   "duration_sec": 8.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЗАСЕДАНИЙ-НАТО",
+   "visual_prompt": ""
+  },
+  {
+   "id": 22,
+   "start_sec": 235.4,
+   "duration_sec": 9.2,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/УЧЕНИЯ-НАТО-БРОНЕТЕХНИКА",
+   "visual_prompt": ""
+  },
+  {
+   "id": 23,
+   "start_sec": 244.6,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "card:paper_typed",
+   "source_query": "карточка «paper_typed» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 24,
+   "start_sec": 257.4,
+   "duration_sec": 6.8,
+   "text": "",
+   "source": "card:zal_g48",
+   "source_query": "карточка «zal_g48» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 25,
+   "start_sec": 264.2,
+   "duration_sec": 16.5,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/ЗАЛ-СЕНАТА-США",
+   "visual_prompt": ""
+  },
+  {
+   "id": 26,
+   "start_sec": 280.7,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "card:lenta",
+   "source_query": "карточка «lenta» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 27,
+   "start_sec": 293.4,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ"
+  },
+  {
+   "id": 28,
+   "start_sec": 305.1,
+   "duration_sec": 8.2,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 313.3,
+   "duration_sec": 12.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Мария Захарова заявление МИД России репарации Украине 2026"
+  },
+  {
+   "id": 30,
+   "start_sec": 325.5,
+   "duration_sec": 10.4,
+   "text": "",
+   "source": "card:kartoteka",
+   "source_query": "карточка «kartoteka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 335.9,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ПУТИН"
+  },
+  {
+   "id": 32,
+   "start_sec": 347.5,
+   "duration_sec": 13.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/МОСКОВСКИЙ-КРЕМЛЬ-СО"
+  },
+  {
+   "id": 33,
+   "start_sec": 361.3,
+   "duration_sec": 11.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Ангела Меркель бывший канцлер Германии интервью 2026"
+  },
+  {
+   "id": 34,
+   "start_sec": 372.7,
+   "duration_sec": 8.5,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/БУНДЕСТАГ-БЕРЛИНЕ-СТЕКЛЯННЫЙ"
+  },
+  {
+   "id": 35,
+   "start_sec": 381.2,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "card:bubbles",
+   "source_query": "карточка «bubbles» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 36,
+   "start_sec": 393.9,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЕЛИСЕЙСКИЙ-ДВОРЕЦ-ПАРИЖЕ",
+   "visual_prompt": ""
+  },
+  {
+   "id": 37,
+   "start_sec": 406.6,
+   "duration_sec": 14.4,
+   "text": "",
+   "source": "card:shkala_vremeni",
+   "source_query": "карточка «shkala_vremeni» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 38,
+   "start_sec": 421.0,
+   "duration_sec": 14.5,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Компьенское перемирие 1918 вагон подписание реальное фото"
+  },
+  {
+   "id": 39,
+   "start_sec": 435.5,
+   "duration_sec": 10.2,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/ТОЛПА-ГОРОДСКОЙ-ПЛОЩАДИ"
+  },
+  {
+   "id": 40,
+   "start_sec": 445.7,
+   "duration_sec": 10.3,
+   "text": "",
+   "source": "card:shtamp_kaskad",
+   "source_query": "карточка «shtamp_kaskad» — кадр рисуется в облаке, фетч не нужен",
+   "visual_prompt": ""
+  },
+  {
+   "id": 41,
+   "start_sec": 456.0,
+   "duration_sec": 10.2,
+   "text": "",
+   "source": "card:pustaya_shkala",
+   "source_query": "карточка «pustaya_shkala» — кадр рисуется в облаке, фетч не нужен",
+   "visual_prompt": ""
+  },
+  {
+   "id": 42,
+   "start_sec": 466.2,
+   "duration_sec": 13.7,
+   "text": "",
+   "source": "card:line",
+   "source_query": "карточка «line» — кадр рисуется в облаке, фетч не нужен",
+   "visual_prompt": ""
+  },
+  {
+   "id": 43,
+   "start_sec": 479.9,
+   "duration_sec": 17.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-ПАРЛАМЕНТА-ФИНЛЯНДИИ",
+   "visual_prompt": ""
+  },
+  {
+   "id": 44,
+   "start_sec": 497.0,
+   "duration_sec": 8.1,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 45,
+   "start_sec": 505.1,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/СОВЕТ-МИНИСТРОВ-ПОЛЬШИ",
+   "visual_prompt": ""
+  },
+  {
+   "id": 46,
+   "start_sec": 518.5,
+   "duration_sec": 10.2,
+   "text": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка «shtamp_lestnica» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 47,
+   "start_sec": 528.7,
+   "duration_sec": 14.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/УИТКОФФ"
+  },
+  {
+   "id": 48,
+   "start_sec": 542.8,
+   "duration_sec": 12.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЕВРОПАРЛАМЕНТА-СТРАСБУРГЕ",
+   "visual_prompt": ""
+  },
+  {
+   "id": 49,
+   "start_sec": 554.9,
+   "duration_sec": 13.0,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен",
+   "visual_prompt": ""
+  },
+  {
+   "id": 50,
+   "start_sec": 567.9,
+   "duration_sec": 8.0,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/МОСТ-ПАТОНА-КИЕВЕ"
+  },
+  {
+   "id": 51,
+   "start_sec": 575.9,
+   "duration_sec": 9.12,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ",
+   "visual_prompt": ""
+  }
+ ]
+}
