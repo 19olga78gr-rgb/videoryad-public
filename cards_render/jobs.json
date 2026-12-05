@@ -1,0 +1,22 @@
+[
+ {
+  "scene": 64,
+  "view": "video_okno.video_okno",
+  "dur": 11.7,
+  "anim": 11.7,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_064.jpg",
+   "rows": [
+    "500 не сдали тест",
+    "Снято в Эстонии"
+   ],
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.7,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
