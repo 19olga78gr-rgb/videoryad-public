@@ -1,0 +1,120 @@
+{
+  "anchor": "top",
+  "3": {
+    "text": {
+      "words": "ЕВРОПА СЧИТАЕТ",
+      "color": "orange",
+      "pos": "tc",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "9": {
+    "text": {
+      "words": "КАЛЬКУЛЯТОР",
+      "color": "green",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "pop"
+  },
+  "15": {
+    "text": {
+      "words": "ТРИ ДНЯ?",
+      "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.8,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "ding"
+  },
+  "21": {
+    "text": {
+      "words": "ПОБЕДА НА БУМАГЕ",
+      "color": "red",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pshik",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "34": {
+    "text": {
+      "words": "НЕ СДАЛИ ТЕСТ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "pshik",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "pop"
+  },
+  "45": {
+    "text": {
+      "words": "ФИНСКИЙ ЗАЛИВ",
+      "color": "green",
+      "pos": "tc",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "zatvor"
+  },
+  "51": {
+    "text": {
+      "words": "КАЛИНИНГРАД СНОВА",
+      "color": "orange",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "57": {
+    "text": {
+      "words": "КТО ЗАПЛАТИТ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "pop"
+  },
+  "66": {
+    "text": {
+      "words": "КТО БУДЕТ ВОЕВАТЬ",
+      "color": "red",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pshik",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "ding"
+  }
+}
