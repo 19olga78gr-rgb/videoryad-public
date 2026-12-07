@@ -1,0 +1,25 @@
+[
+ {
+  "scene": 50,
+  "view": "video_okno.video_okno",
+  "dur": 12.4,
+  "anim": 12.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_050.jpg",
+   "rows": [
+    "Вызвано — 245 человек",
+    "Проверяли — ПВО и ВВС",
+    "Проверяли — мобилизацию"
+   ],
+   "title": "Эстония",
+   "caption": "Внезапные сборы резервистов",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.4,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
