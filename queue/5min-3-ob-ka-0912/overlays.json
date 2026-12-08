@@ -1,0 +1,111 @@
+{
+  "anchor": "top",
+  "3": {
+    "text": {
+      "words": "ГЕРМАНИЯ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "9": {
+    "text": {
+      "words": "180 000 МЕСТ",
+      "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "10": {
+    "text": {
+      "words": "FORD, КЁЛЬН",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "13": {
+    "text": {
+      "words": "КРИСТИН ЛАГАРД",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "31": {
+    "text": {
+      "words": "НАЧАЛЬНИК ШТАБА",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "45": {
+    "text": {
+      "words": "ГАВАНА",
+      "color": "yellow",
+      "pos": "mr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "50": {
+    "text": {
+      "words": "ДЖОН РЭТКЛИФФ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "61": {
+    "text": {
+      "words": "АВИАНОСЦЫ США",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "63": {
+    "text": {
+      "words": "138 ТРАГЕДИЙ",
+      "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
