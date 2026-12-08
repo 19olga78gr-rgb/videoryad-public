@@ -1,0 +1,38 @@
+[
+ {
+  "scene": 25,
+  "view": "film.film_single",
+  "dur": 10.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_025.jpg",
+   "title": "КАЯ КАЛЛАС",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "video_okno.video_okno",
+  "dur": 14.4,
+  "anim": 14.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_056.jpg",
+   "rows": [
+    "Вопрос — сколько ждать до ударов",
+    "Ответ — столько, сколько потребуется"
+   ],
+   "title": "ИРАН",
+   "caption": "Трамп на брифинге: соглашения не будет",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 14.4,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
