@@ -1,0 +1,993 @@
+[
+ {
+  "scene": 2,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 12.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Наверху правила другие",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.5
+   }
+  },
+  "kwargs": {
+   "text": "Наверху правила другие",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.5
+  }
+ },
+ {
+  "scene": 4,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Ради того, чтобы заводы не закрыли",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.2,
+    "pary": [
+     "Концерн Mercedes>давит: больше часов без оплаты",
+     "Профсоюз IG Metall>соглашается ради сохранения предприятий"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Ради того, чтобы заводы не закрыли",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.2,
+   "pary": [
+    "Концерн Mercedes>давит: больше часов без оплаты",
+    "Профсоюз IG Metall>соглашается ради сохранения предприятий"
+   ]
+  }
+ },
+ {
+  "scene": 6,
+  "view": "polosy",
+  "dur": 11.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.1,
+   "items": [
+    "Доп. часы в неделю=2,5",
+    "Часов в год=130",
+    "Это больше, чем=3 рабочие недели — бесплатно"
+   ],
+   "kick": "Цена сохранения завода",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "otbivka",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.1,
+   "accent": "НАВЕРХУ ПРАВИЛА ДРУГИЕ",
+   "kick": "Корпоративная Европа",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "kalendar",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.4,
+   "accent": "МАРТ 2027",
+   "value": "15",
+   "kick": "Лагард возглавит ВЭФ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "kartoteka",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.9,
+   "accent": "КЛАУС ШВАБ",
+   "kick": "Покинул пост главы ВЭФ, 2025",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "shkala_vremeni",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "2007=Министр финансов Франции",
+    "2011=Глава МВФ",
+    "2019=Президент ЕЦБ",
+    "2027=Глава ВЭФ"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "stroki_faktov",
+  "dur": 7.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.1,
+   "items": [
+    "2007-2011=Министерские посты во Франции",
+    "2011-2019=Международный валютный фонд",
+    "2019-наст.время=Европейский центробанк",
+    "2027=Всемирный экономический форум"
+   ],
+   "kick": "Карьера Кристин Лагард",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "cinematic.dossier",
+  "dur": 16.6,
+  "anim": 16.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "rows": [
+    "Имя — Кристин Лагард",
+    "Экономического образования — нет",
+    "Карьера — министр финансов, МВФ, ЕЦБ, ВЭФ",
+    "Объяснение — дипломатичность и умение договариваться",
+    "Итог — доверие важнее профильного диплома"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_018.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "bars",
+  "dur": 10.3,
+  "anim": 10.3,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "Нужен ли профильный диплом",
+   "caption": "",
+   "seconds": 10.3,
+   "bars": [
+    {
+     "label": "ОБЫЧНЫЙ БАНК",
+     "value": 0.15,
+     "color": "EABD23"
+    },
+    {
+     "label": "МЕЖДУНАРОДНЫЙ ВАЛЮТНЫЙ ФОНД",
+     "value": 0.9,
+     "color": "B92526"
+    },
+    {
+     "label": "ЕВРОПЕЙСКИЙ ЦЕНТРОБАНК",
+     "value": 0.9,
+     "color": "84848A"
+    },
+    {
+     "label": "ВСЕМИРНЫЙ ЭКОНОМИЧЕСКИЙ ФОРУМ",
+     "value": 0.95,
+     "color": "E8E8E8"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 20,
+  "view": "poster.poster",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "Карьера Лагард",
+   "title": "Путь наверх без профильного диплома",
+   "hero_photo": "cards/photo/card_020.jpg",
+   "bottom": "Экономического образования — нет",
+   "facts": [
+    {
+     "label": "Министр финансов",
+     "value": "Франция"
+    },
+    {
+     "label": "Директор",
+     "value": "МВФ"
+    },
+    {
+     "label": "Президент",
+     "value": "ЕЦБ"
+    },
+    {
+     "label": "Глава",
+     "value": "ВЭФ"
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 22,
+  "view": "pereskaz",
+  "dur": 13.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.9,
+   "items": [
+    "Фон дер Ляйен — врач-гинеколог",
+    "Потом — министр обороны Германии",
+    "Потом — глава Еврокомиссии",
+    "Кухарка может руководить государством — Ленин"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "pull",
+  "dur": 10.1,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "И тут очень вовремя появляется Кая Каллас",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "split",
+  "dur": 15.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Хотели убрать с поста премьера — повысили до главы европейской дипломатии",
+   "photo": "cards/photo/card_026.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "forces",
+  "dur": 7.5,
+  "anim": 7.5,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "Военная история",
+   "watermark": "5 МИНУТ",
+   "title": "Как избавиться себе на голову",
+   "rows": [
+    {
+     "who": "Комбат",
+     "want": "хочет избавиться от капитана"
+    },
+    {
+     "who": "Капитан",
+     "want": "получает академию и майора"
+    },
+    {
+     "who": "Итог",
+     "want": "капитан — начальник штаба полка"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 28,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.6,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 12.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Совершенно никчёмный командир, — говорил комбат",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.6,
+    "role": "Капитан роты"
+   }
+  },
+  "kwargs": {
+   "text": "Совершенно никчёмный командир, — говорил комбат",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.6,
+   "role": "Капитан роты"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "charts.slope",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "звание: лейтенант",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "майор"
+    },
+    {
+     "label": "должность: рота",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "штаб полка"
+    }
+   ],
+   "left_label": "Было",
+   "right_label": "Стало",
+   "source": "рассказ комбата",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 10.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Избавился от подчинённого — но зря",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.0,
+    "role": "Командир батальона"
+   }
+  },
+  "kwargs": {
+   "text": "Избавился от подчинённого — но зря",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.0,
+   "role": "Командир батальона"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "vyrezka.figura",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_032.jpg",
+   "author": "Каллас",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "charts.cartogram",
+  "dur": 10.7,
+  "anim": 10.7,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Эстония",
+    "Бельгия"
+   ],
+   "accent": [
+    "Эстония"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "pustaya_shkala",
+  "dur": 10.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.3,
+   "items": [
+    "Если Россия победит=будет больше",
+    "Как после Грузии=будет больше",
+    "Как после Крыма=будет больше"
+   ],
+   "itog": "срока нет",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "shtamp_kaskad",
+  "dur": 14.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.7,
+   "text": "МЫ НЕ ЗНАЕМ",
+   "accent": "что именно",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "tv_v_komnate",
+  "dur": 12.6,
+  "anim": 12.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "ЗОЛОТО",
+   "photo": "cards/photo/card_038.jpg",
+   "video": "",
+   "caption": "Дании и Швеции отказали в проверке резервов в Банке Англии",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 10.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ЗОЛОТО — ГДЕ?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.8,
+    "soobshcheniya": [
+     "Дании и Швеции отказали в проверке золота",
+     "Не отправили ли его Украине?"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "ЗОЛОТО — ГДЕ?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.8,
+   "soobshcheniya": [
+    "Дании и Швеции отказали в проверке золота",
+    "Не отправили ли его Украине?"
+   ]
+  }
+ },
+ {
+  "scene": 40,
+  "view": "devices.device_scene",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "content_path": "cards/photo/card_040.jpg",
+   "items": [
+    "Пришли=посмотрели",
+    "Пересчитали=успокоились",
+    "А если нет=вопросов больше, не меньше"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "doc",
+  "dur": 8.3,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Проверять не надо, всё хорошо — и вопросов почему-то становится не меньше, а больше. Вот вообще удивительная вещь",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_slova",
+  "dur": 15.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 15.5,
+   "sheets": [],
+   "text": "Внизу отдают бесплатные часы",
+   "na_polu": "НАВЕРХУ ДРУГИЕ ПРАВИЛА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "duel",
+  "dur": 7.5,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Дания и Швеция",
+    "text": "Хотим проверить своё золото",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Банк Англии",
+    "text": "Проверять не нужно, всё в порядке",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "video_okno.video_okno",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_044.mp4",
+   "rows": [
+    "Обещание — скорое освобождение",
+    "Куба — заинтересована в сделке"
+   ],
+   "title": "КУБА",
+   "caption": "Трамп обещает Кубе скорое освобождение",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 15.1,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "tape",
+  "dur": 12.6,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Это же не вмешательство во внутренние дела Кубы, правильно?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 10.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Куда они летали, там было хорошо",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.7,
+    "region": "Иран"
+   }
+  },
+  "kwargs": {
+   "text": "Куда они летали, там было хорошо",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.7,
+   "region": "Иран"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "vyrezka.gazeta",
+  "dur": 13.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_048.jpg",
+   "author": "Диас-Канель",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 20.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 20.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Что говорили про Кубу и Венесуэлу",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 20.0,
+    "repliki_": [
+     "Рэтклифф|Нужны фундаментальные изменения",
+     "ЦРУ|Напомнили о Венесуэле и Мадуро",
+     "Куба|Урок для тех, кто не меняется",
+     "Axios|Будущее сотрудничество с США"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Что говорили про Кубу и Венесуэлу",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 20.0,
+   "repliki_": [
+    "Рэтклифф|Нужны фундаментальные изменения",
+    "ЦРУ|Напомнили о Венесуэле и Мадуро",
+    "Куба|Урок для тех, кто не меняется",
+    "Axios|Будущее сотрудничество с США"
+   ]
+  }
+ },
+ {
+  "scene": 52,
+  "view": "sortirovka",
+  "dur": 3.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 3.5,
+   "left": "Хотим сотрудничать",
+   "right": "Вот что будет, если нет",
+   "items": [
+    "Переговоры с Рубио",
+    "Санкции на товары",
+    "Пример Венесуэлы и Мадуро"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "cheklist",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "items": [
+    "+экономическое давление",
+    "+требования изменений",
+    "?напоминание о соседях",
+    "-само освобождение"
+   ],
+   "kick": "Освобождение Кубы по шагам",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "karta_koltso",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.4,
+   "lon_c": 53.69,
+   "lat_c": 32.43,
+   "span": 50.0,
+   "country": "Иран",
+   "accent": "Иран",
+   "kick": "Ставка на блокаду",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "slider",
+  "dur": 6.1,
+  "anim": 6.1,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "",
+   "min": 0.0,
+   "max": 10.0,
+   "low": 3.0,
+   "high": 6.0,
+   "marker_value": 4.0,
+   "marker_display": "4",
+   "seconds": 6.1,
+   "range_label": "Сдерживание — силовой сценарий",
+   "caption": "Может вернуться на первый план",
+   "source": ""
+  }
+ },
+ {
+  "scene": 59,
+  "view": "otschet_dney",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.7,
+   "accent": "нефтяные доходы Ирана",
+   "value": "к концу года",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "krupnoe_chislo",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.3,
+   "value": "138",
+   "accent": "трагедий",
+   "kick": "Самоубийства и попытки среди моряков",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "strike",
+  "dur": 13.7,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "От неудобного политика избавляются повышением",
+   "struck": "избавляются",
+   "fix": "продвигают наверх",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "charts.network",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "США",
+     "label": "США",
+     "weight": 2.0
+    },
+    {
+     "id": "Куба",
+     "label": "Куба",
+     "weight": 1.0
+    },
+    {
+     "id": "Иран",
+     "label": "Иран",
+     "weight": 2.0
+    },
+    {
+     "id": "Китай",
+     "label": "Китай",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "США",
+     "to": "Куба",
+     "weight": 1.0
+    },
+    {
+     "from": "США",
+     "to": "Иран",
+     "weight": 1.0
+    },
+    {
+     "from": "Иран",
+     "to": "Китай",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.3,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 11.3,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "У силы есть предел — человек",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.3,
+    "tezisy": [
+     "Блокады",
+     "Давление",
+     "Авианосцы",
+     "Обычные люди"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "У силы есть предел — человек",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.3,
+   "tezisy": [
+    "Блокады",
+    "Давление",
+    "Авианосцы",
+    "Обычные люди"
+   ]
+  }
+ },
+ {
+  "scene": 70,
+  "view": "dok_word",
+  "dur": 3.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ВЕРХНИЕ И НИЖНИЕ ЭТАЖИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "quote",
+  "dur": 17.41,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Почему-то именно нижним этажам потом объясняют, что всё это делается ради их будущего",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
