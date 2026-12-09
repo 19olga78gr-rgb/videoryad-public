@@ -1,0 +1,722 @@
+[
+ {
+  "scene": 3,
+  "view": "split",
+  "dur": 8.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Мы используем вас как часть системы ПВО Украины",
+   "photo": "cards/photo/card_003.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "zal_slova",
+  "dur": 9.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.7,
+   "sheets": [],
+   "text": "Он говорит это публично",
+   "na_polu": "ИЗВИНИТЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 15.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Каково это слышать иностранным лидерам?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 15.2,
+    "pary": [
+     "ЗЕЛЕНСКИЙ>ИНОСТРАННЫЕ ЛИДЕРЫ",
+     "ПВО УКРАИНЫ>БЕЗОПАСНОСТЬ ГОСТЕЙ"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Каково это слышать иностранным лидерам?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 15.2,
+   "pary": [
+    "ЗЕЛЕНСКИЙ>ИНОСТРАННЫЕ ЛИДЕРЫ",
+    "ПВО УКРАИНЫ>БЕЗОПАСНОСТЬ ГОСТЕЙ"
+   ]
+  }
+ },
+ {
+  "scene": 7,
+  "view": "poster.poster",
+  "dur": 14.6,
+  "anim": 14.6,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "ПВО ИЗ ЛИДЕРОВ",
+   "hero_photo": "cards/photo/card_007.jpg",
+   "bottom": "СПАСИБО, ВЫ ЕЩЁ НЕМНОГО ПВО",
+   "facts": [
+    {
+     "label": "Кто",
+     "value": "Зеленский"
+    },
+    {
+     "label": "Что",
+     "value": "признание о ПВО"
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 9,
+  "view": "stroki_faktov",
+  "dur": 13.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.9,
+   "items": [
+    "Зонтик=ядерного пока нет",
+    "Вместо него=премьер, принц, министр",
+    "Итог=тоже называют защитой"
+   ],
+   "kick": "Зонтик, которого нет",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "charts.cartogram",
+  "dur": 5.4,
+  "anim": 5.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Киев"
+   ],
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "duel",
+  "dur": 10.1,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "РОССИЯ: НАТО — угроза",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "ЗЕЛЕНСКИЙ: это выгодно и Путину",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "sortirovka",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.7,
+   "left": "ШАГ",
+   "right": "ЗАЯВЛЕНИЕ",
+   "items": [
+    "Вступить в НАТО",
+    "Заявить: не нападём"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "strike",
+  "dur": 5.7,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Одна сторона видит в НАТО угрозу",
+   "kick": "Россия / Украина",
+   "struck": "угрозу",
+   "fix": "другая — гарантию",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "dok_word",
+  "dur": 16.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "НИ ОДНОЙ ПРОТИВОРАКЕТЫ",
+   "kick": "с сентября",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "otbivka",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.1,
+   "accent": "УКРАИНА ТРЕБУЕТ",
+   "kick": "позиция Киева",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "kartoteka",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.7,
+   "accent": "ЗЕЛЕНСКИЙ",
+   "kick": "действующая власть",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "pereskaz",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.7,
+   "items": [
+    "Украина — та же страна",
+    "Власть — другая",
+    "Курс — другой"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "tape",
+  "dur": 13.7,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Это позиция нынешней украинской власти",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "doc",
+  "dur": 12.9,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Украина юридически никогда не признает утраченные территории российскими",
+   "mark": "никогда не признает",
+   "stamp": "ПОЗИЦИЯ КИЕВА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "pustaya_shkala",
+  "dur": 6.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 6.8,
+   "items": [
+    "Через 5 лет?",
+    "Через 10 лет?",
+    "При другом президенте?"
+   ],
+   "itog": "ОТВЕТА ПОКА НЕТ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "dokument_podsvetka",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "text": "В 2014 году Украине советовали не поднимать шума",
+   "accent": "не поднимать шума",
+   "kick": "из интервью Зеленского",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 16.3,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 16.3,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Любая власть не вечна",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 16.3,
+    "role": "Президент Украины"
+   }
+  },
+  "kwargs": {
+   "text": "Любая власть не вечна",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 16.3,
+   "role": "Президент Украины"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "poisk_naydeno",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.2,
+   "text": "Зеленский = Украина?",
+   "kick": "итог поиска: НЕТ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "marker_serif",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Слова могут причинять ещё большую боль",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "karta_koltso",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.7,
+   "lon_c": 105.32,
+   "lat_c": 61.52,
+   "span": 50.0,
+   "country": "Россия",
+   "accent": "Россия",
+   "kick": "кого отключать?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "tezisy_nomer",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.4,
+   "items": [
+    "Шатдаун",
+    "Финансирование",
+    "Военная помощь",
+    "Разведданные",
+    "Отношения с Москвой"
+   ],
+   "kick": "внутри американской политики",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 14.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 14.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Одна и та же новость читается по-разному",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 14.2,
+    "soobshcheniya": [
+     "Трамп бросает союзника",
+     "Трамп помогает Москве"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Одна и та же новость читается по-разному",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 14.2,
+   "soobshcheniya": [
+    "Трамп бросает союзника",
+    "Трамп помогает Москве"
+   ]
+  }
+ },
+ {
+  "scene": 51,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 11.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Есть и другая версия",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.7,
+    "role": "телеграм-канал Легитимный"
+   }
+  },
+  "kwargs": {
+   "text": "Есть и другая версия",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.7,
+   "role": "телеграм-канал Легитимный"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "otschet_dney",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.7,
+   "value": "19",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "charts.network",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Зеленский",
+     "label": "Зеленский",
+     "weight": 2.0
+    },
+    {
+     "id": "Украина",
+     "label": "Украина",
+     "weight": 1.0
+    },
+    {
+     "id": "Москва",
+     "label": "Москва",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Зеленский",
+     "to": "Украина",
+     "weight": 1.0
+    },
+    {
+     "from": "Зеленский",
+     "to": "Москва",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "charts.slope",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Имя лидера",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Меняется"
+    },
+    {
+     "label": "Политический курс",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Остаётся"
+    }
+   ],
+   "source": "гипотеза Легитимного, не факт",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "charts.line",
+  "dur": 17.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "x_labels": [
+    "Сегодня: приём во дворце",
+    "Завтра: другой партнёр",
+    "Послезавтра: как будто не знали"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "механика политики, не данные",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "tv_v_komnate",
+  "dur": 5.4,
+  "anim": 5.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "КЕНСИНГТОНСКИЙ ДВОРЕЦ",
+   "photo": "cards/photo/card_059.jpg",
+   "video": "",
+   "caption": "Принц Уильям и Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "video_okno.video_okno",
+  "dur": 8.9,
+  "anim": 8.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_060.jpg",
+   "rows": [
+    "Фото набрало сотни комментариев",
+    "Частый совет — пересчитать ложки"
+   ],
+   "title": "РЕАКЦИЯ В СЕТИ",
+   "caption": "Комментарии под фото",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 8.9,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.9,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 8.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Что пишут в комментариях",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.9,
+    "repliki_": [
+     "Jesús Enrique Rosas|Присмотри за столовым серебром",
+     "DILLIGAF|Проверь его карманы, когда будешь выходить",
+     "Ольга|Он пришёл сюда просить денег?",
+     "Tired of being politically correct|Спрячь свой кошелёк",
+     "LillyGonzalez|Уберите картины и всё прибейте"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Что пишут в комментариях",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.9,
+   "repliki_": [
+    "Jesús Enrique Rosas|Присмотри за столовым серебром",
+    "DILLIGAF|Проверь его карманы, когда будешь выходить",
+    "Ольга|Он пришёл сюда просить денег?",
+    "Tired of being politically correct|Спрячь свой кошелёк",
+    "LillyGonzalez|Уберите картины и всё прибейте"
+   ]
+  }
+ },
+ {
+  "scene": 62,
+  "view": "stena_ulik",
+  "dur": 14.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.0,
+   "items": [
+    "cards/photo/card_062.jpg",
+    "cards/photo/card_062_2.jpg"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "pull",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Трампа спросили, почему Зеленского не позвали на G20",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "quote",
+  "dur": 13.01,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Если он завершит эту войну, то его пригласят первым",
+   "author": "Дональд Трамп",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
