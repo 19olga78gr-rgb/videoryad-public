@@ -1,0 +1,207 @@
+[
+ {
+  "scene": 11,
+  "view": "pull",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Упоминались резиденция британского посла и район посольства Германии",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "video_okno.video_okno",
+  "dur": 7.2,
+  "anim": 7.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_016.mp4",
+   "rows": [
+    "Chatham House, Лондон"
+   ],
+   "title": "ПОДИУМ CHATHAM HOUSE",
+   "caption": "Зеленский решил объяснить Путину, что НАТО выгодно самому Путину",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 7.2,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "charts.cartogram",
+  "dur": 10.1,
+  "anim": 10.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "Россия"
+   ],
+   "accent": [
+    "Украина"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "doc",
+  "dur": 12.1,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Москва годами заявляет, что выступает против вступления Украины в НАТО",
+   "mark": "против вступления Украины в НАТО",
+   "stamp": "ПОЗИЦИЯ МОСКВЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "video_okno.video_okno",
+  "dur": 3.5,
+  "anim": 3.5,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_019.mp4",
+   "rows": [
+    "портрет Зеленского"
+   ],
+   "title": "ОБЪЯСНЕНИЕ ПУТИНУ",
+   "caption": "Владимир Владимирович, вы просто не поняли",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 3.5,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "duel",
+  "dur": 9.3,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Аргумент",
+    "text": "Украина не начнёт наступление",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Вопрос",
+    "text": "Зачем тогда вступать в НАТО?",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "video_okno.video_okno",
+  "dur": 19.3,
+  "anim": 19.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_024.mp4",
+   "rows": [
+    "интервью The Telegraph"
+   ],
+   "title": "ОБ АКТЁРСКОМ МАСТЕРСТВЕ",
+   "caption": "Я вижу, когда актёр играет плохо",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 19.3,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "video_okno.video_okno",
+  "dur": 5.8,
+  "anim": 5.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_026.mp4",
+   "rows": [
+    "Chatham House, интервью"
+   ],
+   "title": "ОТВЕТ ПУТИНУ",
+   "caption": "Ты, конечно, актёр хороший",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 5.8,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "video_okno.video_okno",
+  "dur": 9.7,
+  "anim": 9.7,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_027.mp4",
+   "rows": [
+    "Kennedy Center Gala"
+   ],
+   "title": "ТРАМП И МЕЛАНИЯ",
+   "caption": "Трамп, Уиткофф и Кушнер очень поддерживают Россию",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.7,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "vyrezka.gazeta",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_034.jpg",
+   "author": "ЗЕЛЕНСКИЙ",
+   "role": "Президент Украины",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "film.film_single",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_063.jpg",
+   "title": "ТРАМП",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
