@@ -1,0 +1,798 @@
+[
+ {
+  "scene": 3,
+  "view": "pismo",
+  "dur": 8.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.5,
+   "text": "В Вашингтоне признают: Трамп не хочет победы Украины",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.2,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 13.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Зеленский обращается к Трампу",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.2,
+    "role": "президент Украины"
+   }
+  },
+  "kwargs": {
+   "text": "Зеленский обращается к Трампу",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.2,
+   "role": "президент Украины"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.9,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 11.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Россия лежит на лопатках?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.9
+   }
+  },
+  "kwargs": {
+   "text": "Россия лежит на лопатках?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.9
+  }
+ },
+ {
+  "scene": 7,
+  "view": "video_okno.video_okno",
+  "dur": 11.0,
+  "anim": 11.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_007.mp4",
+   "rows": [
+    "Прекращение огня=предложено"
+   ],
+   "caption": "Киев поддерживал прекращение огня",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.0,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "tape",
+  "dur": 10.0,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Один безусловный победитель, один проигравший",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "charts.cartogram",
+  "dur": 11.5,
+  "anim": 11.5,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "Россия"
+   ],
+   "mode": "bubble",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "zal",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Вариант, где Россия проигрывает однозначно",
+   "words": [
+    "ЦЕНА",
+    "ИТОГ"
+   ],
+   "sheets": [
+    "Вариант мира",
+    "Вариант победы"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "doc",
+  "dur": 8.9,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Белый дом считает поражение России эскалацией конфликта, а не победой",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 8.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Одна сторона капитулирует",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 8.0,
+    "pary": [
+     "США:требуют",
+     "Киев:обороняется"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Одна сторона капитулирует",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 8.0,
+   "pary": [
+    "США:требуют",
+    "Киев:обороняется"
+   ]
+  }
+ },
+ {
+  "scene": 15,
+  "view": "otbivka",
+  "dur": 9.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.4,
+   "accent": "САМОЕ ИНТЕРЕСНОЕ ДАЛЬШЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "paper_hand",
+  "dur": 10.1,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Белому дому объясняют, что его политика не работает",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "zal_efir",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "sheets": [],
+   "text": "Москву мало давят",
+   "say": "Критика звучит в адрес Вашингтона",
+   "author": "Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "charts.network",
+  "dur": 11.8,
+  "anim": 11.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Кушнер",
+     "label": "Кушнер",
+     "weight": 1.0
+    },
+    {
+     "id": "Переговоры",
+     "label": "Переговоры",
+     "weight": 2.0
+    },
+    {
+     "id": "Уиткофф",
+     "label": "Уиткофф",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Кушнер",
+     "to": "Переговоры",
+     "weight": 1.0
+    },
+    {
+     "from": "Уиткофф",
+     "to": "Переговоры",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "paper_typed",
+  "dur": 18.2,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский разговаривает с Трампом совершенно другой интонацией",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "quote",
+  "dur": 7.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Я тебя пересидел. И что ты мне теперь сделаешь?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "kartochka_naklon",
+  "dur": 9.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.1,
+   "text": "Администрация Трампа не хочет украинской победы",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 16.5,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 16.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Давление вытерпел — будет по-моему",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 16.5,
+    "repliki_": [
+     "Зеленский=иди в баню",
+     "Трамп=давление"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Давление вытерпел — будет по-моему",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 16.5,
+   "repliki_": [
+    "Зеленский=иди в баню",
+    "Трамп=давление"
+   ]
+  }
+ },
+ {
+  "scene": 26,
+  "view": "otschet_dney",
+  "dur": 13.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.9,
+   "value": "0",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "zal_ekran",
+  "dur": 13.6,
+  "anim": 13.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.6,
+   "sheets": [
+    "ПОВЕСТКА ПОМОЩИ",
+    "ПРЯМОЙ ЭФИР"
+   ],
+   "text": "Украина без помощи США",
+   "say": "Суверенитет держится на поддержке союзника",
+   "author": "Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "nochnoy_dom",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "КРАСИВЫЙ ДИАЛОГ СОЮЗНИКОВ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "zal_shkala",
+  "dur": 8.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.3,
+   "sheets": [],
+   "text": "Помощь продолжается",
+   "value": "60",
+   "value_sub": "процентов не раскрыто",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "kalendar",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.6,
+   "accent": "Украина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 19.4,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 19.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Публичная перепалка на фоне рабочих контактов",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 19.4,
+    "soobshcheniya": [
+     "Переговоры продолжаются"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Публичная перепалка на фоне рабочих контактов",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 19.4,
+   "soobshcheniya": [
+    "Переговоры продолжаются"
+   ]
+  }
+ },
+ {
+  "scene": 33,
+  "view": "kartoteka",
+  "dur": 7.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.5,
+   "accent": "КИСЛИЦА И ДЕЛЕГАЦИЯ УКРАИНЫ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "tezisy_nomer",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.1,
+   "items": [
+    "Андрей Гнатов — начальник Генштаба",
+    "Евгений Мойсюк — замминистра обороны"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 10.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Продолжается предметная работа",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.0,
+    "tezisy": [
+     "Военные вопросы",
+     "Восстановление"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Продолжается предметная работа",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.0,
+   "tezisy": [
+    "Военные вопросы",
+    "Восстановление"
+   ]
+  }
+ },
+ {
+  "scene": 36,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 15.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 15.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Помощь не остановлена",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 15.8,
+    "sobytiya": [
+     "Помощь продолжается"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Помощь не остановлена",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 15.8,
+   "sobytiya": [
+    "Помощь продолжается"
+   ]
+  }
+ },
+ {
+  "scene": 37,
+  "view": "kompas",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "value": "1",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "cheklist",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.0,
+   "items": [
+    "Повышаешь требования к себе",
+    "Следующий вопрос неизбежен"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "schetchik_let",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.5,
+   "value": "1",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "stroki_faktov",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "items": [
+    "Переговоры=продолжаются",
+    "Помощь=продолжается"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 9.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "После войны уже идёт работа",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.0,
+    "region": "Украина"
+   }
+  },
+  "kwargs": {
+   "text": "После войны уже идёт работа",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.0,
+   "region": "Украина"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "pull",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский хочет, чтобы Америка помогала Украине выиграть",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "zal_g01",
+  "dur": 17.4,
+  "anim": 17.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 17.4,
+   "sheets": [],
+   "text": "Формально остаются союзниками",
+   "kick": "НАПРЯЖЕНИЕ",
+   "na_polu": "СОЮЗ",
+   "value": "1",
+   "value_sub": "конфликт",
+   "say": "Отношения между странами усложняются",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "pereskaz",
+  "dur": 8.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.2,
+   "items": [
+    "Дать больше оружия",
+    "Снять ограничения поставок"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "charts.cartogram",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Россия"
+   ],
+   "accent": [
+    "Россия"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "zal_pol",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.1,
+   "sheets": [],
+   "text": "Этого всё равно недостаточно",
+   "na_polu": "ПАРАДОКС",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "dok_word",
+  "dur": 17.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Право Америки требовать решений воспринимается иначе",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "marker_serif",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Сначала скажи спасибо, потом проси ещё",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "zal_slova",
+  "dur": 14.99,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.99,
+   "sheets": [],
+   "text": "Что ты мне теперь сделаешь?",
+   "na_polu": "ВОПРОС",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
