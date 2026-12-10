@@ -1,0 +1,123 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "ВИНОВАТЫ США",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "6": {
+  "text": {
+   "words": "ЭСКАЛАЦИЯ",
+   "color": "white",
+   "pos": "tl",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "16": {
+  "text": {
+   "words": "ЗАТЯГИВАЛ ПОСТАВКИ",
+   "color": "red",
+   "pos": "mc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "17": {
+  "text": {
+   "words": "УИТКОФФ",
+   "color": "orange",
+   "pos": "tr",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "25": {
+  "text": {
+   "words": "РУБИО",
+   "color": "green",
+   "pos": "ml",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "27": {
+  "text": {
+   "words": "ПОМОЩЬ США",
+   "color": "yellow",
+   "pos": "mr",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "39": {
+  "text": {
+   "words": "РОССИЯ ПРОИГРАЛА",
+   "color": "white",
+   "pos": "tc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "47": {
+  "text": {
+   "words": "ОБВИНЕНИЕ",
+   "color": "red",
+   "pos": "tl",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "48": {
+  "text": {
+   "words": "НЕ ДАЛ",
+   "color": "orange",
+   "pos": "mc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "50": {
+  "text": {
+   "words": "НЕЗАВИСИМЫЙ",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ }
+}
