@@ -1,0 +1,28 @@
+[
+ {
+  "scene": 23,
+  "view": "charts.map_dist",
+  "dur": 9.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Вашингтон",
+     "lat": 38.9,
+     "lon": -77.0,
+     "accent": false
+    },
+    {
+     "label": "Киев",
+     "lat": 50.45,
+     "lon": 30.52,
+     "accent": false
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
