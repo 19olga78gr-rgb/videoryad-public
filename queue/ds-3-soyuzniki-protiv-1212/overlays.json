@@ -1,0 +1,123 @@
+{
+  "5": {
+    "text": {
+      "words": "РАССЛЕДОВАНИЕ",
+      "pos": "tc",
+      "color": "white"
+    }
+  },
+  "9": {
+    "text": {
+      "words": "ВСЕВОЛОД КИТАЙГОРОДСКИЙ",
+      "pos": "tl",
+      "color": "yellow"
+    }
+  },
+  "14": {
+    "text": {
+      "words": "ШТАБ-КВАРТИРА НАТО",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "16": {
+    "text": {
+      "words": "БРЮССЕЛЬ",
+      "color": "green",
+      "pos": "tr",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "20": {
+    "text": {
+      "words": "КРЕМЛЬ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "24": {
+    "text": {
+      "words": "ТАНКЕРЫ",
+      "color": "white",
+      "pos": "mr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "27": {
+    "text": {
+      "words": "БАЛТИЙСКОЕ МОРЕ",
+      "pos": "tc",
+      "color": "yellow"
+    }
+  },
+  "41": {
+    "text": {
+      "words": "ИТАЛИЯ",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "46": {
+    "text": {
+      "words": "ГЕРМАНИЯ",
+      "pos": "mc",
+      "color": "green"
+    }
+  },
+  "49": {
+    "text": {
+      "words": "МАГДЕБУРГ",
+      "pos": "tr",
+      "color": "orange"
+    }
+  },
+  "51": {
+    "text": {
+      "words": "ЯНВАРЬ 2027",
+      "pos": "ml",
+      "color": "white"
+    }
+  },
+  "53": {
+    "text": {
+      "words": "БУНДЕСТАГ",
+      "pos": "mr",
+      "color": "white"
+    }
+  },
+  "59": {
+    "text": {
+      "words": "БАЛТИКА",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
