@@ -1,0 +1,365 @@
+[
+ {
+  "scene": 6,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 9.68,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "И это не история в стиле кто-то кого-то вроде видел. Офицер военно-морских сил Германии, работавший переводчиком на курсах, опознал военнослужащего. По его словам, тот служил в инженерных войсках и однажды рассказывал, что взорвал мост",
+   "mark": "опознал военнослужащего",
+   "stamp": "ГАМБУРГ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 11.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "marks": [
+    "2022=паспорта на вымышленные имена",
+    "2024=обучение и гибель подозреваемого"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.44,
+  "anim": 9.44,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "cards/photo/card_019.mp4",
+   "rows": [
+    "Тема=симметричный ответ",
+    "Акватория=Чёрное и Балтийское море"
+   ],
+   "caption": "Путин: Россия будет действовать зеркально",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.44,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 9.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.84,
+   "items": [
+    "1=Атака на танкеры и НПЗ",
+    "2=Ответ Москвы по экономике Украины",
+    "3=Новые ответные меры",
+    "4=Расширение географии ударов"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.77,
+  "anim": 9.77,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "cards/photo/card_026.mp4",
+   "rows": [
+    "Кто=Владимир Путин",
+    "О чём=удары по танкерам и НПЗ"
+   ],
+   "caption": "Путин обвинил Украину в эскалации в Чёрном море",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 9.77,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.88,
+  "anim": 12.88,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "cards/photo/card_029.mp4",
+   "rows": [
+    "Регион=Балтийское море",
+    "Условие=продолжение украинских атак"
+   ],
+   "caption": "Путин предупредил об ответных мерах по судоходству в Балтике",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.876,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "split",
+  "card_view": "split",
+  "dur": 12.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Защищаться — это право, и Италия его поддерживает",
+   "photo": "cards/photo/card_032.jpg",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.71,
+  "anim": 10.71,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "cards/photo/card_034.mp4",
+   "rows": [
+    "Кто=Джорджа Мелони",
+    "Позиция=красная линия по безопасности"
+   ],
+   "caption": "Мелони: защищаться — право Украины, но красная линия по региону Италии",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.715,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.24,
+  "anim": 12.24,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "cards/photo/card_035.mp4",
+   "rows": [
+    "Кто=Поклад",
+    "Пост=и.о. главы СБУ"
+   ],
+   "caption": "Поклад подставил Зеленского ради поста и.о. главы СБУ",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 12.245,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 13.58,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.58,
+   "lon_c": 30.52,
+   "lat_c": 50.45,
+   "span": 14.0,
+   "accent": "Киев",
+   "kick": "зависит от поддержки союзников",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 11.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.08,
+   "items": [
+    "Сейчас=чрезвычайная мера",
+    "Предложение=постоянная статья бюджета"
+   ],
+   "kick": "разница в подходах",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 10.79,
+  "anim": 10.79,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "start": {
+    "label": "Чрезвычайная мера",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "Постоянная статья расходов",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "sobytiya": true,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 11.53,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Сколько? На сколько лет? За чей счёт? Что урезаем у себя?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.65,
+  "anim": 13.65,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_047.jpg",
+   "rows": [
+    "Партия=Альтернатива для Германии",
+    "Пост=премьер-министр Саксонии-Анхальт"
+   ],
+   "caption": "Зигмунд: деньги Киеву нужны самим немецким землям",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.653,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.2,
+   "value": "2027",
+   "accent": "ЯНВАРЬ",
+   "kick": "отложенный пакет финансирования",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Не втягивайте нас глубже в военное противостояние, чем мы сами готовы зайти",
+     "photo": ""
+    },
+    {
+     "text": "Не считайте наши бюджеты своей вечной финансовой базой",
+     "photo": ""
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.4,
+   "items": [
+    "Германия: деньги уходят Киеву, хотя нужны своим регионам",
+    "Италия: красная линия по бюджету",
+    "Несколько сигналов сходятся в одной точке"
+   ],
+   "kick": "Украина теряет свободу манёвра",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "zastavka",
+  "card_view": "zastavka",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.2,
+   "accent": "ДИПЛОМАТИЯ СИЛЫ",
+   "kick": "столько, сколько мы сами готовы платить",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
