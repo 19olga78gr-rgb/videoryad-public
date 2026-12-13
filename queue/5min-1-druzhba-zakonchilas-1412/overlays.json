@@ -1,0 +1,99 @@
+{
+  "anchor": "top",
+  "3": {
+    "text": {
+      "words": "СУД В ГАМБУРГЕ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "7": {
+    "text": {
+      "words": "АНДРОМЕДА",
+      "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "8": {
+    "text": {
+      "words": "КИТАЙГОРОДСКИЙ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "ding",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "21": {
+    "text": {
+      "words": "ТАНКЕРЫ РФ",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "ding",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "27": {
+    "text": {
+      "words": "КРАСНАЯ ЛИНИЯ",
+      "color": "green",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "44": {
+    "text": {
+      "words": "ЗИГМУНД: NTV",
+      "color": "yellow",
+      "pos": "mr",
+      "font": "default",
+      "sound": "pop",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "49": {
+    "text": {
+      "words": "ДЕНЬГИ ДОМОЙ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "ding",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "63": {
+    "text": {
+      "words": "ЧЬИ ДЕНЬГИ?",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "ding",
+      "at": 1.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
