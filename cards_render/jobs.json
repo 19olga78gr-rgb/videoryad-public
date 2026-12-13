@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 16,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 14.41,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+   "dur": 14.41,
+   "value": "20 КГ",
+   "accent": "ТРОТИЛА",
+   "kick": "Оценка следствия",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ }
+]
