@@ -1,0 +1,49 @@
+[
+ {
+  "scene": 29,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 15.0,
+  "anim": 15.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Италия",
+     "label": "Италия",
+     "weight": 1.0
+    },
+    {
+     "id": "Украина",
+     "label": "Украина",
+     "weight": 1.0
+    },
+    {
+     "id": "Мелони",
+     "label": "Мелони",
+     "weight": 1.0
+    },
+    {
+     "id": "обязательства",
+     "label": "обязательства",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Италия",
+     "to": "Украина",
+     "weight": 1.0
+    },
+    {
+     "from": "Мелони",
+     "to": "обязательства",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
