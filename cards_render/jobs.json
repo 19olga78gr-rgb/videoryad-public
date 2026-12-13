@@ -1,0 +1,1118 @@
+[
+ {
+  "scene": 2,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 10.56,
+  "anim": 10.56,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "США"
+   ],
+   "accent": [
+    "Украина"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 10.09,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.09,
+   "text": "Дверь не просто открыл — снял с петель",
+   "title": "ОТВЕТ БЕЗ ДИПЛОМАТИИ",
+   "author": "Зеленский",
+   "kick": "реакция на критику",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.84,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 11.84,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Кто кому должен быть благодарен?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.84,
+    "repliki_": [
+     "США|Мы помогли — скажите спасибо",
+     "Украина|Мы вас защищаем, а не наоборот",
+     "Зеленский|Не нужно каждую секунду говорить спасибо",
+     "Рубио|Хотелось бы слышать слова признательности"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Кто кому должен быть благодарен?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.84,
+   "repliki_": [
+    "США|Мы помогли — скажите спасибо",
+    "Украина|Мы вас защищаем, а не наоборот",
+    "Зеленский|Не нужно каждую секунду говорить спасибо",
+    "Рубио|Хотелось бы слышать слова признательности"
+   ]
+  }
+ },
+ {
+  "scene": 9,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 9.55,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Война — это не ужин, где передали масло и сказали спасибо",
+   "author": "Владимир Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 10.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Истинная цена союза",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.0,
+    "soobshcheniya": [
+     "Оружие — поставлено",
+     "Деньги — выделены",
+     "ПВО — передано",
+     "Разведданные — переданы"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Истинная цена союза",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.0,
+   "soobshcheniya": [
+    "Оружие — поставлено",
+    "Деньги — выделены",
+    "ПВО — передано",
+    "Разведданные — переданы"
+   ]
+  }
+ },
+ {
+  "scene": 11,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 9.9,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "США",
+    "text": "Мы же помогаем — скажите спасибо",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Украина",
+    "text": "Масло и так полагалось",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 9.99,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Если нечего хорошего сказать — лучше помолчи",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.52,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 13.52,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Зависимость и тон",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.52,
+    "tezisy": [
+     "Украина зависит от помощи стран-доноров",
+     "Зеленский учит доноров, как с ним говорить",
+     "Получается необычная конструкция"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Зависимость и тон",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.52,
+   "tezisy": [
+    "Украина зависит от помощи стран-доноров",
+    "Зеленский учит доноров, как с ним говорить",
+    "Получается необычная конструкция"
+   ]
+  }
+ },
+ {
+  "scene": 19,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 10.11,
+  "anim": 10.11,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "rows": [
+    "должность — государственный секретарь США",
+    "предыдущий пост — сенатор от Флориды",
+    "профиль — внешняя политика, переговоры по Украине",
+    "статус в этой истории — адресат резкости Зеленского",
+    "роль — ранее сдерживал жёсткую линию Уиткоффа и Кушнера"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_019.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 11.31,
+  "anim": 11.31,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Рубио",
+     "label": "Рубио",
+     "weight": 2.0
+    },
+    {
+     "id": "Уиткофф",
+     "label": "Уиткофф",
+     "weight": 1.0
+    },
+    {
+     "id": "Кушнер",
+     "label": "Кушнер",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Рубио",
+     "to": "Уиткофф",
+     "weight": 1.0
+    },
+    {
+     "from": "Рубио",
+     "to": "Кушнер",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 10.95,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_022.jpg",
+   "author": "МАРКО РУБИО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.77,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 9.77,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Кто займёт место Украины?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.77,
+    "role": "участник саммита G20"
+   }
+  },
+  "kwargs": {
+   "text": "Кто займёт место Украины?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.77,
+   "role": "участник саммита G20"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "bullets",
+  "dur": 9.36,
+  "anim": 9.36,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "items": [
+    "Не про личную обиду",
+    "Про приоритеты великих держав"
+   ]
+  }
+ },
+ {
+  "scene": 25,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.29,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 9.29,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Россию остановить не могут",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.29,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "Россию остановить не могут",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.29,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 10.55,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.55,
+   "items": [
+    "Рубио=назвал Зеленского неблагодарным",
+    "Зеленский=ответил: это не ужин, чтобы благодарить",
+    "G20=Украину не пригласили",
+    "Трамп=потребовал заключить сделку"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 10.18,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.18,
+   "value": "25 000",
+   "accent": "человек в месяц",
+   "kick": "потери, по словам Трампа",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "city_polaroid",
+  "card_view": "city_polaroid",
+  "dur": 12.22,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.22,
+   "photo": "cards/photo/card_033.jpg",
+   "accent": "МОСКВА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 10.59,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.59,
+   "items": [
+    "Раньше: с Москвой нельзя было разговаривать",
+    "Теперь: лети в Москву и договаривайся"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.96,
+   "accent": "ДЕТАЛЬ",
+   "kick": "ещё не всё",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "forces",
+  "dur": 11.23,
+  "anim": 11.23,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "title": "КТО ЧЕГО ХОЧЕТ",
+   "rows": [
+    {
+     "who": "США",
+     "want": "сократить прямые поставки"
+    },
+    {
+     "who": "Киев",
+     "want": "получить ракеты Patriot"
+    },
+    {
+     "who": "Европа",
+     "want": "оплатить нехватку"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 42,
+  "view": "video_card",
+  "card_view": "video_card",
+  "dur": 10.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.0,
+   "text": "Украина согласилась на прекращение огня|Но не считает его справедливым",
+   "author": "Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 10.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.04,
+   "text": "Украина готова к перемирию|Спор становится громче",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 11.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.56,
+   "photo": "cards/photo/card_044.jpg",
+   "text": "Путин хочет заключить соглашение больше, чем Зеленский",
+   "author": "Дональд Трамп",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.64,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 10.64,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Просьба к Трампу давить на Путина",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.64,
+    "pary": [
+     "Зеленский>Трамп",
+     "Трамп>Путин"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Просьба к Трампу давить на Путина",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.64,
+   "pary": [
+    "Зеленский>Трамп",
+    "Трамп>Путин"
+   ]
+  }
+ },
+ {
+  "scene": 46,
+  "view": "charts.map_dist",
+  "card_view": "map_dist",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Вашингтон",
+     "lat": 38.9,
+     "lon": -77.0,
+     "accent": false
+    },
+    {
+     "label": "Москва",
+     "lat": 55.75,
+     "lon": 37.62,
+     "accent": false
+    },
+    {
+     "label": "Киев",
+     "lat": 50.45,
+     "lon": 30.52,
+     "accent": false
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 10.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.72,
+   "items": [
+    "Схема=продажа оружия Европе",
+    "Покупатель=Евросоюз",
+    "Конечный получатель=Украина"
+   ],
+   "kick": "Новая модель помощи",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 10.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "США раздавали оружие бесплатно",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "США продают оружие за полную цену"
+    },
+    {
+     "label": "Байден выделял помощь напрямую",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Трамп продаёт оружие через Европу"
+    }
+   ],
+   "left_label": "РАНЬШЕ",
+   "right_label": "ТЕПЕРЬ",
+   "source": "по словам Трампа",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 9.33,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.33,
+   "items": [
+    "Было: главный бесплатный спонсор",
+    "Стало: серьёзный продавец оружия"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 10.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.08,
+   "text": "Европа платит за американское оружие",
+   "rows": [
+    "Кто теперь платит за оружие?=Европа",
+    "Что получает Украина?=Меньше от США, больше от Европы"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "cracks_layer",
+  "card_view": "cracks_layer",
+  "dur": 10.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.96,
+   "text": "ТРЕЩИНЫ В СОЮЗЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 10.44,
+  "anim": 10.44,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "Был главным спонсором",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "Сокращает прямую помощь",
+     "value": 1.0
+    },
+    {
+     "label": "Европа платит больше",
+     "value": 1.0
+    },
+    {
+     "label": "Стал продавцом оружия",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 10.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.68,
+   "lon_c": 37.62,
+   "lat_c": 55.75,
+   "span": 60.0,
+   "accent": "Москва",
+   "kick": "Зеленскому предложили визит",
+   "title": "НА ЧЬИХ УСЛОВИЯХ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 10.38,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.38,
+   "text": "КОНФЛИКТ",
+   "accent": "Трамп · Рубио · Вэнс",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 10.22,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.22,
+   "accent": "ВЭНС",
+   "kick": "ранее фигурировал в конфликтах",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 10.74,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.74,
+   "sobytiya": [
+    "ТРАМП",
+    "РУБИО, ВЭНС",
+    "РЕСПУБЛИКАНЦЫ"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 10.94,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.94,
+   "items": [
+    "+устойчивая политическая линия",
+    "-случайная фраза",
+    "-одна пресс-конференция"
+   ],
+   "kick": "Система или эпизод?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "video_okno.video_okno_dannye",
+  "card_view": "video_okno_dannye",
+  "dur": 10.93,
+  "anim": 10.93,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_060.mp4",
+   "rows": [
+    "Белый дом|Трамп требует заключить сделку"
+   ],
+   "kick": "Белый дом",
+   "title": "ПОЗИЦИЯ США",
+   "side": "right",
+   "dur": 10.928,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 9.23,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.23,
+   "title": "ДЕМОКРАТЫ: СОЮЗНИКИ?",
+   "rows": [
+    "подтверждено=",
+    "опровергнуто="
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "dok_wall",
+  "card_view": "dok_wall",
+  "dur": 11.23,
+  "anim": 11.23,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_063.jpg",
+   "karty": [
+    "ТОРПЕДА|образ медийной атаки на трампистов",
+    "ЦЕЛЬ|демократы как потенциальные союзники",
+    "ИМИДЖ|болезненная реакция на критику",
+    "G20|не пригласили на саммит",
+    "РУБИО|публичный конфликт с госсекретарём"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 10.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.48,
+   "kick": "Список претензий к Киеву",
+   "accent": "ДАВЛЕНИЕ",
+   "items": [
+    "Не пригласили на G20",
+    "Обвинили в неблагодарности",
+    "Начали давить по миру"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.8,
+   "left": "РЕСПУБЛИКАНЦЫ",
+   "right": "ДЕМОКРАТЫ",
+   "items": [
+    "Исполнительная власть",
+    "Критика Трампа",
+    "Украинская тема в политике"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 11.95,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ГОСДЕП У РУБИО",
+   "words": [
+    "ВЫБОР",
+    "ВЛАСТЬ"
+   ],
+   "sheets": [
+    "Рубио — госсекретарь",
+    "Трамп — президент"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 11.95,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "vyrezka.figura",
+  "card_view": "vyrezka_kontur",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_068.jpg",
+   "author": "ДЖ.Д. ВЭНС",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.28,
+  "anim": 10.28,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_069.mp4",
+   "rows": [
+    "Киев требует больше денег от Европы"
+   ],
+   "title": "ТРЕБОВАНИЕ К ЕВРОПЕ",
+   "caption": "Комментарий по теме Европы",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 10.281,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 12.09,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.09,
+   "items": [
+    "Сделка с Путиным",
+    "Давление на Трампа"
+   ],
+   "itog": "сроков нет",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 9.63,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.63,
+   "text": "ЭТО УЖЕ НЕ ОДНА ССОРА",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 72,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 9.36,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Администрация Трампа больше не главный партнёр, которого нужно беречь",
+   "struck": "главный партнёр, которого нужно беречь",
+   "fix": "политический противник для публичного давления",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 73,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.24,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.24,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Демократам есть на что посмотреть",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.24,
+    "role": "наблюдатель со стороны"
+   }
+  },
+  "kwargs": {
+   "text": "Демократам есть на что посмотреть",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.24,
+   "role": "наблюдатель со стороны"
+  }
+ },
+ {
+  "scene": 74,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 9.78,
+  "anim": 9.78,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "ЗАВИСИМОСТЬ И ДАВЛЕНИЕ",
+   "video": "cards/photo/card_074.mp4",
+   "caption": "Зависимость от Вашингтона растёт",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 75,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 11.18,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ЧТО ПРОИЗОЙДЁТ РАНЬШЕ?",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
