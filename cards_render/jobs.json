@@ -1,0 +1,99 @@
+[
+ {
+  "scene": 17,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 13.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+   "dur": 13.73,
+   "text": "Владелец авто зарегистрировал машину в октябре. Ещё в июне он лечился в Ялте",
+   "accent": "Ещё в июне он лечился в Ялте",
+   "kick": "Слідство.Інфо",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 6.63,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "photo": "cards/photo/card_018.jpg",
+   "author": "Виктор Копейкин",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "split",
+  "card_view": "split",
+  "dur": 20.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "text": "Сыновья — граждане России, бывают в Крыму",
+   "photo": "cards/photo/card_019.jpg",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 12.35,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "photo": "cards/photo/card_043.jpg",
+   "title": "Место взрыва",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "city_polaroid",
+  "card_view": "city_polaroid",
+  "dur": 14.98,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+   "dur": 14.98,
+   "photo": "cards/photo/card_044.jpg",
+   "accent": "Киев, место взрыва",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "video_card",
+  "card_view": "video_card",
+  "dur": 12.81,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+  "kwargs": {
+   "channel": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+   "dur": 12.81,
+   "photo": "cards/photo/card_055.jpg",
+   "text": "Посольство США переходит на удалённый режим",
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ }
+]
