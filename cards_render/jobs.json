@@ -1,0 +1,133 @@
+[
+ {
+  "scene": 43,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 10.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.04,
+   "text": "Спор о том, кто хочет мира, становится громче",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 11.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.56,
+   "photo": "cards/photo/card_044.jpg",
+   "text": "Путин хочет мира больше, чем Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 10.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "раздавали оружие бесплатно",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "продают оружие за цену"
+    },
+    {
+     "label": "помощь напрямую",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "продажи через Европу"
+    }
+   ],
+   "left_label": "РАНЬШЕ",
+   "right_label": "ТЕПЕРЬ",
+   "source": "заявление",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 10.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.08,
+   "accent": "ЕВРОПА ПЛАТИТ",
+   "title": "КТО ОТКРОЕТ КОШЕЛЁК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 12.09,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.09,
+   "items": [
+    "Сделка с Путиным",
+    "Давление на Трампа"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 9.63,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.63,
+   "text": "Это больше, чем ссора",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 74,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 9.78,
+  "anim": 9.78,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "ЗАВИСИМОСТЬ РАСТЁТ",
+   "video": "cards/photo/card_074.mp4",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
