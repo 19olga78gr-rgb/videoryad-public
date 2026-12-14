@@ -1,0 +1,976 @@
+[
+ {
+  "scene": 2,
+  "view": "kalendar",
+  "card_view": "kalendar",
+  "dur": 10.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.0,
+   "accent": "ДЕКАБРЬ",
+   "value": "8",
+   "kick": "Москва выразила протест Японии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.2,
+  "anim": 9.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_003.jpg",
+   "rows": [
+    "ракеты средней дальности",
+    "гиперзвуковой планирующий блок"
+   ],
+   "kick": "Хоккайдо",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.39,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.39,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Оба называют это сдерживанием",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.39,
+    "pary": [
+     "Япония>ставит ракеты ближе к соседям",
+     "Соседи>ставят ракеты ближе к Японии"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Оба называют это сдерживанием",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.39,
+   "pary": [
+    "Япония>ставит ракеты ближе к соседям",
+    "Соседи>ставят ракеты ближе к Японии"
+   ]
+  }
+ },
+ {
+  "scene": 8,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.44,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.44,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Токио не опровергает пересмотр ядерных ограничений",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.44,
+    "role": "правительство Японии"
+   }
+  },
+  "kwargs": {
+   "text": "Токио не опровергает пересмотр ядерных ограничений",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.44,
+   "role": "правительство Японии"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 9.84,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Страна, пережившая Хиросиму и Нагасаки, снова обсуждает ядерный вопрос",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 10.0,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Историческая память бывает с очень избирательными настройками",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 9.92,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Германия вооружается",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Япония вооружается",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "История повторяется, идёт по спирали",
+   "words": [
+    "ОСЬ",
+    "ГЕРМАНИЯ",
+    "ЯПОНИЯ",
+    "ИТАЛИЯ"
+   ],
+   "sheets": [
+    "Германия вооружается",
+    "Япония вооружается",
+    "Италии пока не хватает"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.0,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 13.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Мы не готовимся воевать. Мы готовимся к тому, чтобы никто не захотел воевать с нами",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.2,
+   "items": [
+    "7-8 декабря=консультации США и Южной Кореи по ядерным вопросам",
+    "после консультаций=Пхеньян объявил США и Южную Корею целями",
+    "11 декабря=Япония разместила ракеты на Хоккайдо"
+   ],
+   "kick": "ХРОНОЛОГИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 11.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.68,
+   "items": [
+    "Один проводит консультации",
+    "Другой уже распределяет цели",
+    "Быстро, чётко, без лишних слов"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 10.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вот что сказали на этой неделе",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.0,
+    "repliki_": [
+     "Генерал Ким Чон Сик|Япония станет для КНДР ещё более близкой и ясной целью",
+     "МИД России|такое соседство считаем угрозой безопасности",
+     "Правительство Японии|мы не готовимся воевать",
+     "Пхеньян|США и Южная Корея — постоянные цели наших ядерных сил"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Вот что сказали на этой неделе",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.0,
+   "repliki_": [
+    "Генерал Ким Чон Сик|Япония станет для КНДР ещё более близкой и ясной целью",
+    "МИД России|такое соседство считаем угрозой безопасности",
+    "Правительство Японии|мы не готовимся воевать",
+    "Пхеньян|США и Южная Корея — постоянные цели наших ядерных сил"
+   ]
+  }
+ },
+ {
+  "scene": 22,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 9.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.71,
+   "accent": "СДЕРЖИВАНИЕ",
+   "kick": "замкнутый круг",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 12.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.24,
+   "sheets": [],
+   "text": "Безопасность стала ещё крепче",
+   "na_polu": "СДЕРЖИВАНИЕ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 12.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.56,
+   "value": "500 км",
+   "accent": "дальность",
+   "kick": "японские ракетные комплексы",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "otschet_dney",
+  "card_view": "otschet_dney",
+  "dur": 10.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.56,
+   "accent": "ГОД",
+   "value": "2031",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 12.64,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.64,
+   "title": "Военная программа Японии",
+   "kadry": [
+    "2027=разработка гиперзвуковых ракет",
+    "2035=завершение программы"
+   ],
+   "value": "0.3",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "zal_g18",
+  "card_view": "zal_g18",
+  "dur": 11.52,
+  "anim": 11.52,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.52,
+   "sheets": [],
+   "text": "Это только первый взнос",
+   "value": "66,3 трлн иен",
+   "value_sub": "расходы на 5 лет",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "bars",
+  "dur": 11.52,
+  "anim": 11.52,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "",
+   "caption": "",
+   "seconds": 11.52,
+   "bars": [
+    {
+     "label": "БЫЛО",
+     "value": 0.67,
+     "color": "48BB78"
+    },
+    {
+     "label": "СТАЛО",
+     "value": 1.0,
+     "color": "EABD23"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 30,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 10.32,
+  "anim": 10.32,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "start": {
+    "label": "Основная программа",
+    "value": 66.3
+   },
+   "steps": [
+    {
+     "label": "Доп. программы безопасности",
+     "value": 23.7
+    }
+   ],
+   "end": {
+    "label": "Итого=90 трлн"
+   },
+   "source": "Правительство Японии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 13.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "accent": "Дания",
+   "kick": "военный контроль США над Гренландией",
+   "title": "Арктика",
+   "lon_c": 9.5,
+   "lat_c": 56.26,
+   "country": "Дания",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 12.04,
+  "anim": 12.04,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "США"
+   ],
+   "accent": [
+    "Россия"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.56,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 12.56,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Хоккайдо, Корея, Арктика",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.56,
+    "region": "Арктика"
+   }
+  },
+  "kwargs": {
+   "text": "Хоккайдо, Корея, Арктика",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.56,
+   "region": "Арктика"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 11.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.84,
+   "text": "FT раскрыл план операции против Ирана",
+   "accent": "Financial Times",
+   "kick": "расследование",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "forces",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.06,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "РАССТАНОВКА СИЛ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "rows": [
+    {
+     "who": "ВАШИНГТОН",
+     "want": "нужна сделка с Анкарой"
+    },
+    {
+     "who": "ТЕГЕРАН",
+     "want": "цель операции против власти"
+    },
+    {
+     "who": "АНКАРА",
+     "want": "против курдской силы у границы"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 39,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 12.27,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.27,
+   "lon_c": 35.24,
+   "lat_c": 38.96,
+   "span": 50.0,
+   "country": "Турция",
+   "accent": "Турция",
+   "kick": "курды у границы не нравятся",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 11.92,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.92,
+   "left": "ПОДДЕРЖАЛИ",
+   "right": "ОТКАЗАЛИСЬ",
+   "items": [
+    "Эрдоган",
+    "Трамп"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 13.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.12,
+   "kick": "Почему Эрдоган против",
+   "accent": "ИНТЕРЕСЫ",
+   "items": [
+    "курды у границы",
+    "общий враг — Иран",
+    "решение — отказ от плана"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 11.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.68,
+   "items": [
+    "Сенат=82",
+    "Палата представителей=344"
+   ],
+   "kick": "ГОЛОСОВАНИЕ КОНГРЕССА",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 10.88,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Демократы обещали ограничения на военные операции, но конгресс проголосовал без них",
+   "struck": "ограничения на военные операции",
+   "fix": "создана комиссия по изучению",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 11.64,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.64,
+   "items": [
+    "+комиссия по изучению",
+    "+резолюция против войны",
+    "-ограничение военных операций"
+   ],
+   "kick": "ЗАКОНОПРОЕКТ О ФИНАНСИРОВАНИИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "devices.device_scene",
+  "card_view": "device",
+  "dur": 10.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "content_path": "cards/photo/card_047.jpg",
+   "items": [
+    "около 160 журналистов под угрозой",
+    "министр блокирует ВНЖ"
+   ],
+   "source": "The Economist",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "video_okno.video_okno_dannye",
+  "card_view": "video_okno_dannye",
+  "dur": 12.96,
+  "anim": 12.96,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_048.jpg",
+   "rows": [
+    "ДАТА 2026|около 160 журналистов под угрозой"
+   ],
+   "kick": "Репортёры без границ",
+   "caption": "RSF просит Латвию не выгонять журналистов",
+   "side": "right",
+   "dur": 12.96,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "video_card",
+  "card_view": "video_card",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.4,
+   "text": "Министр внутренних дел Латвии блокирует ВНЖ",
+   "author": "Янис Домбрава",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 12.88,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.88,
+   "items": [
+    "Срок рассмотрения=4 месяца",
+    "Предписания покинуть страну=минимум 8 человек",
+    "Одобрено заявлений=1"
+   ],
+   "kick": "ЧТО ПРОИСХОДИТ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.52,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 11.52,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Снова, как в 2022 году",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.52,
+    "sobytiya": [
+     "2022",
+     "2026"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Снова, как в 2022 году",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.52,
+   "sobytiya": [
+    "2022",
+    "2026"
+   ]
+  }
+ },
+ {
+  "scene": 55,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 12.48,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Независимая российская журналистика теперь требует осторожности",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.61,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 12.61,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Дом, работа, школа — и снова чемоданы",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.61,
+    "role": "семьи в Латвии"
+   }
+  },
+  "kwargs": {
+   "text": "Дом, работа, школа — и снова чемоданы",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.61,
+   "role": "семьи в Латвии"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 11.84,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Государство само звало строить здесь жизнь. Теперь интересы государства изменились",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "zal_schetchik",
+  "card_view": "zal_schetchik",
+  "dur": 10.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.32,
+   "sheets": [],
+   "text": "Эстония платит за переезд",
+   "value": "10 000",
+   "value_sub": "ЕВРО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 10.64,
+  "anim": 10.64,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Латвия",
+    "Эстония"
+   ],
+   "mode": "bubble",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.64,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 12.64,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Музыкальные стулья",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.64,
+    "tezisy": [
+     "Деньги зовут",
+     "Потом гонят",
+     "Новое государство"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Музыкальные стулья",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.64,
+   "tezisy": [
+    "Деньги зовут",
+    "Потом гонят",
+    "Новое государство"
+   ]
+  }
+ },
+ {
+  "scene": 63,
+  "view": "cracks_layer",
+  "card_view": "cracks_layer",
+  "dur": 12.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.96,
+   "text": "Всё идёт в сторону войны",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 12.03,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.03,
+   "items": [
+    "Одни увеличивают военные бюджеты",
+    "Другие размещают новые ракеты",
+    "Третьи заносят соседские базы в список целей",
+    "Четвёртые обсуждают смену власти"
+   ],
+   "kick": "ПЯТЬ ТОЧЕК НАПРЯЖЕНИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 11.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ОДИН БОЛЬШОЙ ВЗРЫВ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
