@@ -962,17 +962,18 @@ def _tp_дерево(acc):
 def _tp_флаг(acc, фаза):
     """Полотнище цвета канала со складками; эмблема абстрактная, не герб."""
     def сделать():
-        w, h = 260, 440
+        w, h = 220, 520
         x = np.arange(w)[None, :]
         y = np.arange(h)[:, None]
-        v = 1.0 + 0.22 * np.sin(x * 0.045 + фаза * 0.52 + y * 0.006)
-        col = np.array(_темнее(acc, 0.15), np.float32)
+        v = (1.0 + 0.30 * np.sin(x * 0.07 + фаза * 0.52 + y * 0.004)
+             + 0.12 * np.sin(x * 0.19 + фаза * 0.9)) * (1.0 - 0.25 * y / float(h))
+        col = np.array(_темнее(acc, 0.10), np.float32)
         rgb = np.clip(col[None, None, :] * v[..., None], 0, 255)
         im = Image.fromarray(rgb.astype(np.uint8), "RGB").convert("RGBA")
         d = ImageDraw.Draw(im, "RGBA")
-        d.rectangle([0, int(h * 0.47), w, int(h * 0.53)], fill=(240, 240, 244, 60))
-        d.ellipse([w * 0.5 - 42, h * 0.5 - 42, w * 0.5 + 42, h * 0.5 + 42],
-                  outline=(240, 240, 244, 110), width=6)
+        d.rectangle([0, 0, w, 10], fill=(190, 170, 110, 255))             # перекладина
+        d.rectangle([int(w * 0.44), int(h * 0.30), int(w * 0.56), int(h * 0.70)],
+                    fill=(255, 255, 255, 28))                              # светлая полоса
         return im
     return _кэш(("tp_флаг", tuple(acc), фаза), сделать)
 
@@ -1006,8 +1007,11 @@ def _tp_стена(mid):
         n -= n.mean(0, keepdims=True)
         n /= (np.abs(n).max() + 1e-6)
         panel = ((np.arange(w) // 100) % 2)[None, :].astype(np.float32)
-        v = 0.80 + 0.12 * panel + 0.08 * n
-        base = np.array(_светлее(mid, 0.14), np.float32)
+        xx = (np.arange(w) / float(w) - 0.5)[None, :]
+        yy = (np.arange(h) / float(h))[:, None]
+        свет = (1.0 - 1.4 * np.abs(xx)) * (0.55 + 0.6 * yy)         # центр и низ светлее
+        v = (0.62 + 0.12 * panel + 0.08 * n) * np.clip(свет, 0.18, 1.0)
+        base = np.array(_светлее(mid, 0.16), np.float32)
         rgb = np.clip(base[None, None, :] * v[..., None], 0, 255)
         im = Image.fromarray(rgb.astype(np.uint8), "RGB").convert("RGBA")
         d = ImageDraw.Draw(im, "RGBA")
@@ -1044,7 +1048,7 @@ def _tp_виньетка():
     def сделать():
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / 1.3
-        a = np.clip(r, 0, 1) ** 2.4 * 185
+        a = np.clip(r, 0, 1) ** 2.2 * 215
         im = Image.new("RGBA", (W, H), (0, 0, 0, 255))
         im.putalpha(Image.fromarray(a.astype(np.uint8), "L"))
         return im
@@ -1119,31 +1123,33 @@ def tribuna(out=None, t=None, text="", role="", place="", source="",
     d.line([(a[0], a[1]), (b[0], b[1])], fill=(0, 0, 0, 170), width=4)
 
     k = плавно(дол(tt, 0.0, 1.1))
-    for sx in TRIB2_СОФИТЫ:                                 # софиты + блик на полу
-        sz = TRIB_Z + 1.6
-        p = cam.proj((sx, CEIL - 0.05, sz))
-        r = max(3, int(0.09 * zc.F / max(0.5, p[2])))
-        d.ellipse([p[0] - r * 0.6, p[1] - r * 0.4, p[0] + r * 0.6, p[1] + r * 0.4], fill=(250, 248, 240, 255))
-        ds.ellipse([p[0] - r * 2.4, p[1] - r * 1.8, p[0] + r * 2.4, p[1] + r * 1.8],
-                   fill=tuple(_светлее(acc, 0.75)) + (int(110 * k),))
-        q = cam.proj((sx, 0.0, sz - 1.2))
-        rw = max(6, int(0.9 * zc.F / max(0.5, q[2])))
-        ds.ellipse([q[0] - rw, q[1] - rw * 0.18, q[0] + rw, q[1] + rw * 0.18],
-                   fill=tuple(_светлее(acc, 0.55)) + (int(75 * k),))
+    for sx in (-5.6, -3.4, 3.9, 6.1):                        # бра на стене + свет на панелях
+        p = cam.proj((sx, 2.95, zw - 0.05))
+        r = max(3, int(0.08 * zc.F / max(0.5, p[2])))
+        d.rounded_rectangle([p[0] - r * 0.5, p[1] - r * 1.2, p[0] + r * 0.5, p[1] + r * 1.2],
+                            radius=r * 0.3, fill=(252, 246, 228, 255))
+        ds.ellipse([p[0] - r * 5, p[1] - r * 9, p[0] + r * 5, p[1] + r * 9],
+                   fill=(255, 236, 190, int(95 * k)))
+        q = cam.proj((sx, 0.0, zw - 1.0))
+        rw = max(6, int(0.8 * zc.F / max(0.5, q[2])))
+        ds.ellipse([q[0] - rw, q[1] - rw * 0.2, q[0] + rw, q[1] + rw * 0.2],
+                   fill=(255, 236, 190, int(60 * k),))
 
     p = cam.proj((0.55, 1.46, TRIB_Z + 2.6))                # контровой: ореол + лучи
-    r = 215 * (0.86 + 0.14 * math.sin(tt * 0.5))
-    ds.ellipse([p[0] - r, p[1] - r * 0.86, p[0] + r, p[1] + r * 0.86],
-               fill=tuple(_светлее(acc, 0.62)) + (int(165 * k),))
+    r = 330 * (0.9 + 0.1 * math.sin(tt * 0.5))
+    ds.ellipse([p[0] - r, p[1] - r * 0.8, p[0] + r, p[1] + r * 0.8],
+               fill=tuple(_светлее(acc, 0.62)) + (int(95 * k),))
+    ds.ellipse([p[0] - r * 0.4, p[1] - r * 0.34, p[0] + r * 0.4, p[1] + r * 0.34],
+               fill=tuple(_светлее(acc, 0.80)) + (int(120 * k),))
     rng = np.random.default_rng(17)
-    for i in range(11):
-        ang = math.radians(-90 + rng.uniform(-78, 78) + 2.5 * math.sin(tt * 0.11 + i))
-        L = rng.uniform(520, 1150)
-        hw = math.radians(rng.uniform(1.6, 4.0))
+    for i in range(13):
+        ang = math.radians(-90 + rng.uniform(-80, 80) + 2.5 * math.sin(tt * 0.11 + i))
+        L = rng.uniform(700, 1500)
+        hw = math.radians(rng.uniform(1.4, 3.6))
         ds.polygon([(p[0], p[1]),
                     (p[0] + L * math.cos(ang - hw), p[1] + L * math.sin(ang - hw)),
                     (p[0] + L * math.cos(ang + hw), p[1] + L * math.sin(ang + hw))],
-                   fill=tuple(_светлее(acc, 0.70)) + (int(rng.uniform(16, 30) * k),))
+                   fill=tuple(_светлее(acc, 0.72)) + (int(rng.uniform(40, 70) * k),))
     _пыль(слой, cam, tt, acc, n=60)
 
     фаза = int(tt * 10) % 12                                # флаги за трибуной
@@ -1154,7 +1160,9 @@ def tribuna(out=None, t=None, text="", role="", place="", source="",
         d.line([(a[0], a[1]), (b[0], b[1])], fill=(150, 152, 158, 255),
                width=max(2, int(0.02 * zc.F / max(0.5, a[2]))))
         tex = _tp_флаг(acc, (фаза + (3 if fx > 0 else 0)) % 12)
-        билборд(img, cam, tex, (fx + 0.38, 1.85 + 0.02 * math.sin(tt * 1.3 + fx), fz), 2.3,
+        тень = Image.new("RGBA", tex.size, (0, 0, 0, 120))
+        билборд(img, cam, тень, (fx + 0.50, 1.80, fz + 0.25), 2.4, opacity=k)
+        билборд(img, cam, tex, (fx + 0.38, 1.90 + 0.02 * math.sin(tt * 1.3 + fx), fz), 2.4,
                 opacity=k)
 
     tex = _фигура_тех(acc)                                  # фигура, трибуна, микрофон
