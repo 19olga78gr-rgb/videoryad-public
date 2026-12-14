@@ -1,0 +1,115 @@
+{
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "ПЕРЕВООРУЖЕНИЕ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Германия и Япония",
+      "approved": true
+    }
+  },
+  "6": {
+    "text": {
+      "words": "СДЕРЖИВАНИЕ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "ракеты на Хоккайдо",
+      "approved": true
+    }
+  },
+  "13": {
+    "text": {
+      "words": "ИСТОРИЯ ПО КРУГУ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "параллель с державами Оси",
+      "approved": true
+    }
+  },
+  "17": {
+    "text": {
+      "words": "СЕВЕРНАЯ КОРЕЯ",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "цели для стратегического оружия",
+      "approved": true
+    }
+  },
+  "31": {
+    "text": {
+      "words": "АРКТИКА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "новое направление соперничества",
+      "approved": true
+    }
+  },
+  "42": {
+    "text": {
+      "words": "КОНГРЕСС США",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "голосование по финансированию",
+      "approved": true
+    }
+  },
+  "46": {
+    "text": {
+      "words": "ЛАТВИЯ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "журналисты под угрозой высылки",
+      "approved": true
+    }
+  },
+  "37": {
+    "text": {
+      "words": "ИРАН",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "план операции против власти",
+      "approved": true
+    }
+  }
+}
