@@ -1,0 +1,83 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "ПЕРЕВООРУЖЕНИЕ",
+   "sub": "Германия и Япония",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "6": {
+  "text": {
+   "words": "СДЕРЖИВАНИЕ",
+   "sub": "ракеты на Хоккайдо",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "13": {
+  "text": {
+   "words": "ИСТОРИЯ ПО КРУГУ",
+   "sub": "параллель с державами Оси",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "17": {
+  "text": {
+   "words": "СЕВЕРНАЯ КОРЕЯ",
+   "sub": "цели для стратегического оружия",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "31": {
+  "text": {
+   "words": "АРКТИКА",
+   "sub": "новое направление соперничества",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "42": {
+  "text": {
+   "words": "КОНГРЕСС США",
+   "sub": "голосование по финансированию",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "46": {
+  "text": {
+   "words": "ЛАТВИЯ",
+   "sub": "журналисты под угрозой высылки",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "37": {
+  "text": {
+   "words": "ИРАН",
+   "sub": "план операции против власти",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ }
+}
