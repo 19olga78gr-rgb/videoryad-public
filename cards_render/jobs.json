@@ -1,0 +1,34 @@
+[
+ {
+  "scene": 12,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 9.47,
+  "anim": 9.47,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "слабеет",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "меняется",
+     "value": 1.0
+    },
+    {
+     "label": "разваливается",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "kick": "ТРИ ПУТИ ЕС",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
