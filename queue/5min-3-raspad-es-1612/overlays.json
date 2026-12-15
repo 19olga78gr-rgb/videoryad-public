@@ -1,0 +1,89 @@
+{
+ "anchor": "top",
+ "2": {
+  "text": {
+   "words": "ВРЕМЯ НЕ ТО",
+   "pos": "tc",
+   "at": 0.3,
+   "sound": "pop"
+  }
+ },
+ "4": {
+  "text": {
+   "words": "четыре сценария",
+   "sub": "будущее Евросоюза",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  }
+ },
+ "11": {
+  "text": {
+   "words": "очередь в евросоюз",
+   "sub": "Украина всё ещё ждёт",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "20": {
+  "text": {
+   "words": "активы заморожены",
+   "sub": "репарации против возврата",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  }
+ },
+ "33": {
+  "text": {
+   "words": "совместный фонд",
+   "sub": "Россия и США",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "35": {
+  "text": {
+   "words": "ЧЬИ ДЕНЬГИ",
+   "pos": "tc",
+   "at": 0.3,
+   "sound": "pop"
+  }
+ },
+ "36": {
+  "text": {
+   "words": "22-й пакет санкций",
+   "sub": "новые ограничения",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  }
+ },
+ "42": {
+  "text": {
+   "words": "650 тысяч имён",
+   "sub": "невъездные в Европу",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "47": {
+  "text": {
+   "words": "спорт под запретом",
+   "sub": "федерации против ЕС",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.4,
+   "sound": "whoosh"
+  }
+ }
+}
