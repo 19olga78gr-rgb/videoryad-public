@@ -1,0 +1,550 @@
+[
+ {
+  "scene": 8,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 12.72,
+  "anim": 12.72,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Украины",
+     "label": "Украины",
+     "weight": 1.0
+    },
+    {
+     "id": "Европейские",
+     "label": "Европейские",
+     "weight": 2.0
+    },
+    {
+     "id": "Китая",
+     "label": "Китая",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Украины",
+     "to": "Европейские",
+     "weight": 1.0
+    },
+    {
+     "from": "Европейские",
+     "to": "Китая",
+     "weight": 1.0
+    }
+   ],
+   "kick": "Третий сценарий",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 12.16,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.16,
+   "text": "Четвёртый предлагает возвращение Великобритании в Евросоюз к две тысячи тридцать седьмому году",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 9.47,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.47,
+   "sobytiya": [
+    "слабеет",
+    "меняется",
+    "разваливается"
+   ],
+   "kick": "Три пути распада ЕС",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 14.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Тут впору бежать из этого Евросоюза, а не туда вступать",
+   "accent": "Тут впору бежать из этого Евросоюза",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 8.16,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 8.16,
+   "text": "А именно в этот Евросоюз Киев столько лет и собирался",
+   "author": "Politico",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 14.8,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Не просто о предложении поговорить когда нибудь, а о намерении создать такой фонд",
+   "struck": "о предложении поговорить когда нибудь",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "bullets",
+  "dur": 10.31,
+  "anim": 10.31,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "ВОПРОСЫ БЕЗ ОТВЕТА",
+   "watermark": "5 МИНУТ",
+   "items": [
+    "Кто строит",
+    "Кто платит",
+    "Кто получает контракты",
+    "Кто контролирует деньги"
+   ]
+  }
+ },
+ {
+  "scene": 22,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 12.25,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Деньги идут через подрядчиков в российское пространство",
+   "kick": "ИТОГ",
+   "title": "Фонд восстановления",
+   "source": "Politico",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "charts.pie",
+  "card_view": "pie",
+  "dur": 14.27,
+  "anim": 14.27,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "segments": [
+    {
+     "label": "вернут",
+     "value": 50.0
+    },
+    {
+     "label": "не вернут",
+     "value": 50.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.96,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 12.96,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вытащить часть денег получится на раз-два",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.96,
+    "pary": [
+     "заморожены>разморожены"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Вытащить часть денег получится на раз-два",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.96,
+   "pary": [
+    "заморожены>разморожены"
+   ]
+  }
+ },
+ {
+  "scene": 25,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 10.8,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Создаётся механизм восстановления, туда заходят российские и американские структуры, и деньги начинают",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 11.28,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Мысленно поделить эти деньги",
+   "kick": "ИРОНИЯ",
+   "title": "Мечта коррупционера",
+   "source": "Politico",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "stol_predmeta",
+  "card_view": "stol_predmeta",
+  "dur": 14.31,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.31,
+   "sobytiya": [
+    "контракты",
+    "подрядчики",
+    "комиссии",
+    "нужные люди"
+   ],
+   "kick": "Контракты и деньги",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 11.69,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Без российской стороны этот котёл далеко не уедет",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 10.51,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.51,
+   "items": [
+    "Американский капитал получает доступ к рынку восстановления"
+   ],
+   "kick": "Рынок восстановления",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 11.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.36,
+   "items": [
+    "Инфраструктура",
+    "Стройка",
+    "Энергетика",
+    "Логистика",
+    "Материалы"
+   ],
+   "kick": "Не благотворительность",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.6,
+   "accent": "рабочие отношения с Москвой",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 11.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.12,
+   "value": "60",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "schetchik_let",
+  "card_view": "schetchik_let",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.2,
+   "value": "36",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.2,
+   "items": [
+    "Фонд с российским участием",
+    "Санкции на годы вперёд"
+   ],
+   "kick": "Железный занавес",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 8.96,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "другой заранее прибивает санкции гвоздями к полу",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "А потом европейцы ещё удивляются",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.51,
+  "anim": 11.51,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_043.jpg",
+   "rows": [
+    "в Гааге, где предполагается трибунал"
+   ],
+   "caption": "Место в Гааге, где предполагается трибунал",
+   "side": "right",
+   "map_lon": 4.3,
+   "map_lat": 52.08,
+   "map_span": 14.0,
+   "map_country": "Нидерланды",
+   "map_kick": "Гаага",
+   "dur": 11.513,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 8.69,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Приглашать спортсменов на соревнования, делая вид, что вокруг ничего не происходит, нельзя",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 9.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.24,
+   "value": "1930-е",
+   "kick": "Историческая параллель",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 11.54,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.54,
+   "items": [
+    "От банков к паспортам",
+    "Спортсмены и культура под санкциями"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.2,
+   "items": [
+    "Федерации отвечают Евросоюзу",
+    "Картина почти издевательская"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.8,
+   "accent": "ЕС слабеет, меняется, разваливается",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "zastavka",
+  "card_view": "zastavka",
+  "dur": 12.88,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.88,
+   "accent": "5 МИНУТ",
+   "kick": "Интеграция. Изоляция. Арифметика",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
