@@ -45,3 +45,4 @@
 *.bak
 *.bak-*
 __pycache__/
+assembler/template/upakovka_lib/secrets/
