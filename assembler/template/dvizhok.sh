@@ -14,6 +14,7 @@ PROJ="$(cd "${1:?проект}" && pwd)"; CMD="${2:?podgotovka|proba|render}"; s
 SK="$(cd "$(dirname "$0")/.." && pwd)"
 CLONE="$HOME/projects/videoryad-cloud-shest"; DV="$CLONE/dvizhok"; REPO="aaa0562425887-ops/videoryad-public"
 VA="$SK/cloud/va.sh"; NAME="$(basename "$PROJ")"; OUT="$PROJ-dvizhok"; mkdir -p "$OUT"
+PIPE="${VIDEORYAD_ACCOUNT:-shest}"
 case "$CMD" in
   podgotovka)
     python3 "$DV/podgotovka.py" "$PROJ" "$@" || exit 1
@@ -50,24 +51,24 @@ PY
     fi
     git add -A dvizhok .github/workflows/dvizhok.yml 2>/dev/null; git add -f dvizhok/voice.srt 2>/dev/null
     git -c user.name=dvizhok -c user.email=dvizhok@bot commit -q -m "dvizhok: $NAME" 2>/dev/null || true
-    bash "$VA" shest git push -q origin HEAD:main || { echo "ОТКАЗ: пуш не прошёл"; exit 1; }
+    bash "$VA" "$PIPE" git push -q origin HEAD:main || { echo "ОТКАЗ: пуш не прошёл"; exit 1; }
     TAG="dvizhok-media-$NAME"
-    if ! bash "$VA" shest gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
-      bash "$VA" shest gh release create "$TAG" "$DV/media.tgz" -R "$REPO" -t "$TAG" -n "медиа движка: $NAME" || exit 1
+    if ! bash "$VA" "$PIPE" gh release view "$TAG" -R "$REPO" >/dev/null 2>&1; then
+      bash "$VA" "$PIPE" gh release create "$TAG" "$DV/media.tgz" -R "$REPO" -t "$TAG" -n "медиа движка: $NAME" || exit 1
     else
-      bash "$VA" shest gh release upload "$TAG" "$DV/media.tgz" -R "$REPO" --clobber || exit 1
+      bash "$VA" "$PIPE" gh release upload "$TAG" "$DV/media.tgz" -R "$REPO" --clobber || exit 1
     fi
     OTRF=""; [ "$OTR" != all ] && OTRF="$OTR"
-    bash "$VA" shest gh workflow run dvizhok.yml -R "$REPO" -f scenes="$SCENES" -f otrezok="$OTRF" -f media="$TAG" -f sborka=self -f ass=1 -f workers=4 || exit 1
+    bash "$VA" "$PIPE" gh workflow run dvizhok.yml -R "$REPO" -f scenes="$SCENES" -f otrezok="$OTRF" -f media="$TAG" -f sborka=self -f ass=1 -f workers=4 || exit 1
     sleep 25
-    RUN="$(bash "$VA" shest gh run list -R "$REPO" --workflow dvizhok.yml -L 1 --json databaseId -q '.[0].databaseId')"
+    RUN="$(bash "$VA" "$PIPE" gh run list -R "$REPO" --workflow dvizhok.yml -L 1 --json databaseId -q '.[0].databaseId')"
     echo "ПРОГОН: $RUN · сцен $(echo "$SCENES" | tr -cd ',' | wc -c | awk '{print $1+1}') · жду (опрос раз в минуту)"
     while true; do
-      S="$(bash "$VA" shest gh run view "$RUN" -R "$REPO" --json status,conclusion -q '"\(.status) \(.conclusion // "")"' 2>/dev/null)"
+      S="$(bash "$VA" "$PIPE" gh run view "$RUN" -R "$REPO" --json status,conclusion -q '"\(.status) \(.conclusion // "")"' 2>/dev/null)"
       case "$S" in completed*) break;; esac; sleep 60
     done
     echo "ПРОГОН $RUN: $S"
-    bash "$VA" shest gh release download "dvizhok-$RUN" -R "$REPO" -D "$OUT" --clobber 2>&1 | tail -1
+    bash "$VA" "$PIPE" gh release download "dvizhok-$RUN" -R "$REPO" -D "$OUT" --clobber 2>&1 | tail -1
     F="$(ls -t "$OUT"/dvizhok-film-*.mp4 2>/dev/null | head -1)"
     [ -f "$F" ] || { echo "ОТКАЗ: фильма в релизе dvizhok-$RUN нет — смотри задания прогона: gh run view $RUN --log-failed"; exit 1; }
     echo "ФИЛЬМ: $F ($(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F" | cut -c1-6) с) · листы проверки: $OUT/list_*.jpg"
