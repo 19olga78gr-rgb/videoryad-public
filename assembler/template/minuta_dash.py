@@ -110,7 +110,13 @@ def page(dv):
         сущ = rep.get("sushchestvitelnye") or []
         for s in сущ:
             плиток += 1
-            fl = s.get("file")
+            # У СУЩЕСТВИТЕЛЬНОГО СВОЙ file ЧАСТО ПУСТ, А У РЕПЛИКИ material
+            # ВСЕГДА ЕСТЬ (16.12, живой случай usuario-a2: 21 из 25 плиток
+            # первой минуты пустые, хотя файл для реплики существует на
+            # диске и именно его берёт настоящий рендер). Без отката плитка
+            # пустая не потому что картинки нет, а потому что дашборд искал
+            # не в том поле.
+            fl = s.get("file") or rep.get("material")
             img_html = '<img src="/img?f=%s" loading="lazy">' % html.escape(fl, quote=True) if fl else ""
             kto = s.get("kto") or s.get("nazvanie") or s.get("tekst") or s.get("slovo") or ""
             P.append(
