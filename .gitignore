@@ -46,3 +46,12 @@
 *.bak-*
 __pycache__/
 assembler/template/upakovka_lib/secrets/
+dvizhok/media.tgz
+dvizhok/archiv/
+secrets/
+*-key.json
+credentials*.json
+*service*account*.json
+*.pem
+*.p12
+id_rsa*
