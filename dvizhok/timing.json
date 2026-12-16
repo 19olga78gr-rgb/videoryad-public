@@ -1,0 +1,461 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 10.54,
+   "film_start": 0.0,
+   "film_end": 10.54,
+   "dur": 10.54,
+   "first": "Путин говорит Макрону, что от ",
+   "repliki": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 10.54,
+   "voice_end": 21.88,
+   "film_start": 10.54,
+   "film_end": 21.88,
+   "dur": 11.34,
+   "first": "Тебе человек про твою экономик",
+   "repliki": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 21.88,
+   "voice_end": 31.56,
+   "film_start": 21.88,
+   "film_end": 31.56,
+   "dur": 9.68,
+   "first": "момент. Вот смотрите. Как сооб",
+   "repliki": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 31.56,
+   "voice_end": 41.48,
+   "film_start": 31.56,
+   "film_end": 41.48,
+   "dur": 9.92,
+   "first": "рождественское и новогоднее пр",
+   "repliki": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 41.48,
+   "voice_end": 52.48,
+   "film_start": 41.48,
+   "film_end": 52.48,
+   "dur": 11.0,
+   "first": "и тогда можно запускать процес",
+   "repliki": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 52.48,
+   "voice_end": 63.08,
+   "film_start": 52.48,
+   "film_end": 63.08,
+   "dur": 10.6,
+   "first": "понятно, почти как инструкция ",
+   "repliki": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 66.04,
+   "voice_end": 92.79,
+   "film_start": 66.04,
+   "film_end": 92.79,
+   "dur": 26.75,
+   "first": "тут важная деталь. Макрон не п",
+   "repliki": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 92.79,
+   "voice_end": 119.51,
+   "film_start": 92.79,
+   "film_end": 119.51,
+   "dur": 26.72,
+   "first": "Но смешное начинается в другом",
+   "repliki": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 119.51,
+   "voice_end": 149.32,
+   "film_start": 119.51,
+   "film_end": 149.32,
+   "dur": 29.81,
+   "first": "говорит Эммануэль, сними, пожа",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 149.32,
+   "voice_end": 184.2,
+   "film_start": 149.32,
+   "film_end": 184.2,
+   "dur": 34.88,
+   "first": "Это ещё и решение европейской ",
+   "repliki": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 184.2,
+   "voice_end": 210.28,
+   "film_start": 184.2,
+   "film_end": 210.28,
+   "dur": 26.08,
+   "first": "Кащееву иглу. Европа до сих по",
+   "repliki": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 210.28,
+   "voice_end": 245.39,
+   "film_start": 210.28,
+   "film_end": 245.39,
+   "dur": 35.11,
+   "first": "который никто до них не догада",
+   "repliki": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 245.4,
+   "voice_end": 271.59,
+   "film_start": 245.4,
+   "film_end": 271.59,
+   "dur": 26.19,
+   "first": "Те самые условия, вокруг котор",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 271.6,
+   "voice_end": 296.6,
+   "film_start": 271.6,
+   "film_end": 296.6,
+   "dur": 25.0,
+   "first": "что Россия готова работать над",
+   "repliki": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 296.59,
+   "voice_end": 323.71,
+   "film_start": 296.59,
+   "film_end": 323.71,
+   "dur": 27.12,
+   "first": "какие условия в нём закреплены",
+   "repliki": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 323.71,
+   "voice_end": 349.49,
+   "film_start": 323.71,
+   "film_end": 349.49,
+   "dur": 25.78,
+   "first": "какую силу будет иметь эта под",
+   "repliki": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 349.5,
+   "voice_end": 375.19,
+   "film_start": 349.5,
+   "film_end": 375.19,
+   "dur": 25.69,
+   "first": "включая британцев, было множес",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 375.19,
+   "voice_end": 407.59,
+   "film_start": 375.19,
+   "film_end": 407.59,
+   "dur": 32.4,
+   "first": "они будут торпедировать перего",
+   "repliki": [
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 407.59,
+   "voice_end": 433.31,
+   "film_start": 407.59,
+   "film_end": 433.31,
+   "dur": 25.72,
+   "first": "Потому что фраза \"давайте прек",
+   "repliki": [
+    43,
+    44
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 433.31,
+   "voice_end": 461.55,
+   "film_start": 433.31,
+   "film_end": 461.55,
+   "dur": 28.24,
+   "first": "При этом американская линия вы",
+   "repliki": [
+    45,
+    46
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 461.55,
+   "voice_end": 493.6,
+   "film_start": 461.55,
+   "film_end": 493.6,
+   "dur": 32.05,
+   "first": "остальные направления не получ",
+   "repliki": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 493.6,
+   "voice_end": 520.53,
+   "film_start": 493.6,
+   "film_end": 520.53,
+   "dur": 26.93,
+   "first": "Американцы обсуждают урегулиро",
+   "repliki": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 520.53,
+   "voice_end": 546.05,
+   "film_start": 520.53,
+   "film_end": 546.05,
+   "dur": 25.52,
+   "first": "нарастающим хаосом и более упо",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 546.05,
+   "voice_end": 576.56,
+   "film_start": 546.05,
+   "film_end": 576.56,
+   "dur": 30.51,
+   "first": "тревожных признаках в мировой ",
+   "repliki": [
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 576.56,
+   "voice_end": 605.92,
+   "film_start": 576.56,
+   "film_end": 605.92,
+   "dur": 29.36,
+   "first": "А кто из крупнейших держав доб",
+   "repliki": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 605.92,
+   "voice_end": 633.36,
+   "film_start": 605.92,
+   "film_end": 633.36,
+   "dur": 27.44,
+   "first": "Почти половина сырья, которое ",
+   "repliki": [
+    60,
+    61
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 633.36,
+   "voice_end": 666.28,
+   "film_start": 633.36,
+   "film_end": 666.28,
+   "dur": 32.92,
+   "first": "замечательная. Российская нефт",
+   "repliki": [
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 666.28,
+   "voice_end": 676.32,
+   "film_start": 666.28,
+   "film_end": 676.32,
+   "dur": 10.04,
+   "first": "условиях договора, легитимност",
+   "repliki": [
+    65
+   ]
+  }
+ ]
+}

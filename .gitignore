@@ -45,3 +45,7 @@
 *.bak
 *.bak-*
 __pycache__/
+dvizhok/media.tgz
+dvizhok/*/media.tgz
+dvizhok/media.tgz
+dvizhok/*/media.tgz

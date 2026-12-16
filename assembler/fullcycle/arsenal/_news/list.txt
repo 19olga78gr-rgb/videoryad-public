@@ -1,0 +1,2 @@
+file '/home/andrey/.claude/skills/news-video/fullcycle/arsenal/_news/clips/clip_001.mp4'
+file '/home/andrey/.claude/skills/news-video/fullcycle/arsenal/_news/clips/clip_002.mp4'

@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "id": 1,
+   "duration_sec": 6.0,
+   "start_sec": 0.0,
+   "text": "демонстрационная сцена",
+   "source": "local_library"
+  },
+  {
+   "id": 2,
+   "duration_sec": 6.0,
+   "start_sec": 6.0,
+   "text": "демонстрационная сцена",
+   "source": "local_library"
+  },
+  {
+   "id": 3,
+   "duration_sec": 6.0,
+   "start_sec": 12.0,
+   "text": "демонстрационная сцена",
+   "source": "local_library"
+  },
+  {
+   "id": 4,
+   "duration_sec": 6.0,
+   "start_sec": 18.0,
+   "text": "демонстрационная сцена",
+   "source": "local_library"
+  }
+ ]
+}

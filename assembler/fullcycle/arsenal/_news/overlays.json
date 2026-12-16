@@ -1,0 +1,31 @@
+{
+ "1": {
+  "photo": "/home/andrey/projects/ds-full-1810/images/scene_031.jpg",
+  "style": "left",
+  "shape": "square",
+  "size": "s",
+  "at": 0.5,
+  "text": {
+   "words": "ключевой участник",
+   "color": "white",
+   "pos": "br",
+   "scale": 0.75,
+   "at": 1.2
+  }
+ },
+ "2": {
+  "photo": "/home/andrey/projects/ds-full-1810/images/scene_035.jpg",
+  "style": "right",
+  "shape": "rect",
+  "size": "m",
+  "at": 0.5,
+  "text": {
+   "words": "зимний тест",
+   "color": "yellow",
+   "pos": "tl",
+   "font": "times",
+   "scale": 0.9,
+   "at": 1.2
+  }
+ }
+}
