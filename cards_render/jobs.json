@@ -1,0 +1,194 @@
+[
+ {
+  "scene": 4,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 14.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.52,
+   "items": [
+    "Рождественское перемирие",
+    "Продление после 7 января",
+    "Отмена санкций"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 8.03,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Санкции когда-нибудь потом можно будет обсудить",
+   "author": "Эмманюэль Макрон",
+   "source": "саммит G20 · Майами",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.4,
+   "photo": "cards/photo/card_007.jpg",
+   "text": "Праздничное прекращение огня должно стать устойчивым перемирием",
+   "author": "Эмманюэль Макрон",
+   "role": "президент Франции",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 10.21,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Путин",
+    "text": "Вы этой дубиной лупите не только по России — вы и себе по ногам попадаете",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Макрон",
+    "text": "Я могу эту дубину убрать, но сначала сделай то, что я хочу",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 5.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 5.84,
+   "items": [
+    "Последствие=Деиндустриализация",
+    "Долг=Растёт",
+    "Инфляция=Растёт"
+   ],
+   "kick": "Санкции против России — цена для Европы",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 14.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.36,
+   "items": [
+    "Деиндустриализация Европы",
+    "Другая энергетическая реальность"
+   ],
+   "kick": "Пять лет санкций",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 9.82,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Санкции заставят Россию сдаться — так думали пять лет назад",
+   "struck": "Санкции заставят Россию сдаться",
+   "fix": "Цена предложения изменилась",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.61,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Российская позиция не сводится к формуле: снимите санкции. Есть вопрос о легитимности украинского руководства и Конституционного суда для подписания договора",
+   "title": "МИРНОЕ СОГЛАШЕНИЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 13.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.52,
+   "items": [
+    "Какие условия закреплены",
+    "Кто подписывает документ",
+    "Что считается финалом"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "Неделя=пауза",
+    "Месяц=пауза",
+    "Дольше=?"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
