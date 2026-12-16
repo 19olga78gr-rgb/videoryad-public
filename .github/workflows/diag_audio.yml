@@ -1,0 +1,24 @@
+name: diag_audio
+on:
+  workflow_dispatch:
+    inputs:
+      tag:   {description: "релиз с файлом", required: true}
+      asset: {description: "имя файла в релизе", required: true}
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Файл
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release download "${{ inputs.tag }}" -R "${{ github.repository }}" -p "${{ inputs.asset }}" -D . --clobber
+      - name: silencedetect на всём файле
+        run: |
+          mv "${{ inputs.asset }}" f.mp4
+          ffmpeg -i f.mp4 -af silencedetect=noise=-30dB:d=0.3 -f null - 2>&1 | grep -i silence
+          echo "--- длительность ---"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 f.mp4
