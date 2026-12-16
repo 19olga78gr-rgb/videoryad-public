@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 50,
+  "view": "devices.device_scene",
+  "card_view": "device",
+  "dur": 8.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "content_path": "cards/photo/card_050.jpg",
+   "items": [
+    "Технологическое преимущество"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
