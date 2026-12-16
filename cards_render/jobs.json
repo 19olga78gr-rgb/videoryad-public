@@ -1,0 +1,40 @@
+[
+ {
+  "scene": 7,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.4,
+   "photo": "cards/photo/card_007.jpg",
+   "text": "Праздничное прекращение огня должно стать устойчивым перемирием",
+   "author": "Макрон",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 13.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "Неделя",
+    "Месяц",
+    "Дольше=?"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
