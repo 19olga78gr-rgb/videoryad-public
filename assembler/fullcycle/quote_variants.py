@@ -689,21 +689,40 @@ def quote_strike(out=None, kick="", text="", struck=None, fix="", author="",
 
     f = sc._f(sc.F_HEAD, 66)
     lines = _wrap_keep(text, f, 1340, struck)
-    y, hit = 400, None
+    # НАЙТИ СТРОКУ С ЗАЧЁРКИВАНИЕМ ДО РАСКЛАДКИ Y, НЕ ПОСЛЕ (17.12.2026,
+    # живой случай usuario-b1): раньше поправка `fix` рисовалась на
+    # фиксированном y+88 от зачёркнутой строки — ровно там, где уже стоит
+    # СЛЕДУЮЩАЯ строка цитаты, если зачёркнутая была не последней. Лишние
+    # +54 добавлялись к `y` уже ПОСЛЕ того, как все строки получили свои
+    # позиции — отступ приходил постфактум и не спасал уже отрисованное.
+    # Теперь: зазор под поправку закладывается В РАСКЛАДКУ заранее, если
+    # после зачёркнутой строки есть ещё хотя бы одна.
+    _struck_i = None
+    if struck:
+        for i, ln in enumerate(lines):
+            if struck in ln:
+                _struck_i = i
+                break
+    _extra_gap = 54 if (fix and _struck_i is not None and _struck_i < len(lines) - 1) else 0
+    ys = []
+    y = 400
+    for i in range(len(lines)):
+        ys.append(y)
+        y += 88 + (_extra_gap if i == _struck_i else 0)
+    hit = None
     for i, ln in enumerate(lines):
+        y = ys[i]
         at = 0.24 + i * 0.16
         av, dxv = sc._rv(t, at)
         if av <= 0:
-            y += 88
             continue
         sc._ev(sfx, at, "label")
         im = sc._put(im, lambda d, y=y, ln=ln: d.text((sc.MARGIN_L, y), ln, font=f,
                                                       fill=sc.WHITE + (255,)), av, dxv)
-        if struck and struck in ln:
+        if i == _struck_i:
             k = ln.index(struck)
             sx0 = sc.MARGIN_L + f.getlength(ln[:k])
             hit = (sx0, sx0 + f.getlength(struck), y + 44, at)
-        y += 88
 
     if hit:
         sx0, sx1, sy, at = hit
@@ -724,7 +743,7 @@ def quote_strike(out=None, kick="", text="", struck=None, fix="", author="",
                           fill=ORANGE + (255,)),
                 d.text((sx0 + 44, sy + 44), fix, font=ff, fill=ORANGE + (255,))),
                 fa, fdx)
-            y += 54
+    y = ys[-1] + 88 if lines else 400
 
     if author:
         aa, dxa = sc._rv(t, 0.24 + len(lines) * 0.16 + 0.2)

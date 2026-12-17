@@ -229,6 +229,26 @@ def dossier(out=None, *, case="", rows=(), photo="", stamp="ПЕРВОИСТОЧ
         d.line((70, 126, pw - 70, 126), fill=(120, 116, 108), width=2)
 
     # строки печатаются по буквам, как на машинке
+    # ШИРИНУ МЕРИМ, А НЕ НАДЕЕМСЯ (17.12.2026, живой случай «1-СМЕРШ»:
+    # «планировани» вместо «планирование» — строка рисовалась ОТ x=70 БЕЗ
+    # замера и при превышении ширины листа (pw=1180, поля по 70) обрезалась
+    # его же правым краем). Длинную строку ужимаем по последнему целому
+    # слову, которое ещё влезает в 70..pw-70, вместо обрыва буквы молча.
+    _f_row = sc._f(sc.MONO, 28)
+    _maxw_row = pw - 140
+    def _ряд_влезает(ln):
+        if d.textlength(ln, font=_f_row) <= _maxw_row:
+            return ln
+        слова = ln.split(" ")
+        cur = ""
+        for сл in слова:
+            проба = (cur + " " + сл).strip()
+            if d.textlength(проба, font=_f_row) <= _maxw_row:
+                cur = проба
+            else:
+                break
+        return cur or ln
+    rows = [_ряд_влезает(str(ln)) for ln in rows]
     for i, ln in enumerate(rows):
         at = 0.9 + i * 0.55
         p = (tt - at) / 0.45
@@ -236,7 +256,7 @@ def dossier(out=None, *, case="", rows=(), photo="", stamp="ПЕРВОИСТОЧ
             break
         sc._ev(sfx, at, "label")
         n = len(ln) if p >= 1 else max(1, int(len(ln) * p))
-        d.text((70, 170 + i * 56), ln[:n], font=sc._f(sc.MONO, 28), fill=(54, 50, 46))
+        d.text((70, 170 + i * 56), ln[:n], font=_f_row, fill=(54, 50, 46))
 
     if photo:
         a_ph = _ease((tt - (0.9 + len(rows) * 0.55)) / 0.5)

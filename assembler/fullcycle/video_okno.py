@@ -303,7 +303,7 @@ def video_okno(out=None, t=None, video="", photo="", rows=None, kick="", title="
     # ниже требуемых SAFE_X=96, safe_area отказывал на тексте подписи. `gap`
     # остаётся МЕЖдуэлементным зазором (окно ↔ текстовая колонка), а край
     # кадра всегда SAFE_X, с обеих сторон.
-    box_w, box_h = 760, 520
+    box_w, box_h = 900, 650
     gap = 64
     if side == "left":
         vx = SAFE_X
@@ -335,10 +335,25 @@ def video_okno(out=None, t=None, video="", photo="", rows=None, kick="", title="
 
     # текстовая колонка — тот же стиль, что у device_scene: кикер + заголовок
     # + факты столбиком, появляются по одной (его правило 07.11 «левая
-    # колонка не должна быть пустой»).
+    # колонка не должна быть пустой»). ВЕРТИКАЛЬНОЕ ЦЕНТРИРОВАНИЕ (17.12.2026,
+    # его прямое слово: «текст слева должен быть по центру, а не сверху» —
+    # короткий контент раньше оставлял пустую нижнюю половину окна). Высота
+    # блока считается ЗАРАНЕЕ, теми же формулами, что ниже в проходе отрисовки
+    # (строка в строку), а старт `ty` ставится так, чтобы блок встал по
+    # центру вертикали окна (vy..vy+box_h), не от верхнего края кадра.
+    _rows_list = list(rows or [])[:5]
+    _block_h = 0
+    if kick:
+        _block_h += 40
+    if title:
+        _block_h += 54 * len(oc.wrap(title, "head", 44, 540)[:3]) + 20
+    _block_h += 20
+    for _row in _rows_list:
+        _block_h += 10 + 38 * len(oc.wrap(str(_row), "head_r", 32, 560)[:3]) + 22
+
     lay = layer()
     d = ImageDraw.Draw(lay)
-    ty = SAFE_Y + 40
+    ty = vy + max(0, (box_h - _block_h) // 2)
     if kick:
         a0 = smoother(seg(real_t, 0.05, 0.4))
         if a0 > 0:
@@ -397,7 +412,7 @@ def video_okno_dannye(out=None, t=None, video="", photo="", rows=None, kick="", 
 
     # ОТСТУП ОТ КРАЯ — SAFE_X (05.12.2026, П-0722), см. тот же фикс в
     # video_okno() чуть выше в файле.
-    box_w, box_h = 760, 520
+    box_w, box_h = 900, 650
     gap = 64
     if side == "left":
         vx = SAFE_X

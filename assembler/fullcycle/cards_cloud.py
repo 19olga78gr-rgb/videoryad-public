@@ -1717,9 +1717,33 @@ def main():
     assets = []
     for j in jobs:
         _files(j, assets)
-    for asset_path in dict.fromkeys(assets):   # НЕ `a`: затирает namespace аргументов
+    _asset_set = set(dict.fromkeys(assets))   # НЕ `a`: затирает namespace аргументов
+    for asset_path in _asset_set:
         shutil.copy2(asset_path, os.path.join(dst, os.path.basename(asset_path)))
-    print(f"файлов кадров уложено: {len(set(assets))}")
+    print(f"файлов кадров уложено: {len(_asset_set)}")
+    # jobs.json ДОЛЖЕН ССЫЛАТЬСЯ НА ПЛОСКИЕ ИМЕНА, НЕ НА ИСХОДНЫЙ ПУТЬ
+    # (17.12.2026, живой случай usuario-47): файлы выше кладутся в `dst`
+    # ПЛОСКО (`os.path.basename`), теряя подпапку (`cards/photo/card_006.mp4`
+    # → `card_006.mp4`), а `jobs.json` раньше уезжал НЕИЗМЕНЁННЫМ — раннер
+    # искал видео по старому пути с подпапкой, не находил и тихо подменял
+    # video_okno плейсхолдером с именем файла (не падал, поэтому незаметно).
+    # Для `photo` где-то раньше уже стояла ручная починка этого же класса
+    # (см. блок `j["kwargs"]["photo"] = ...` выше) — для `video` её не было
+    # нигде. Правим ОБЩО: любая строка в задании, которая и есть один из
+    # уже скопированных asset_path, переписывается на basename — тогда
+    # подправленным окажется и video, и photo, и всё, что найдётся так же
+    # в будущем, без очередного ручного частного случая.
+    def _flatten_paths(obj):
+        if isinstance(obj, str):
+            return os.path.basename(obj) if obj in _asset_set else obj
+        if isinstance(obj, dict):
+            return {k: _flatten_paths(v) for k, v in obj.items()}
+        if isinstance(obj, list):
+            return [_flatten_paths(v) for v in obj]
+        if isinstance(obj, tuple):
+            return tuple(_flatten_paths(v) for v in obj)
+        return obj
+    jobs = [_flatten_paths(j) for j in jobs]
     json.dump(jobs, open(os.path.join(dst, "jobs.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 
@@ -1735,8 +1759,18 @@ def main():
     # «ahead 1», вылечилось ручным `git push`. Поэтому: коммит отдельно и
     # без `check` (нечего коммитить — это норма при повторе), пуш отдельно и
     # трижды.
+    # `-f`, НЕ ГОЛЫЙ `add` (17.12.2026, живой случай usuario-47): `.gitignore`
+    # держит блок `*.mp4`/`*.mov`/`*.webm`/`*.mkv` (ПРОТИВ рендер-результатов
+    # и сырого фетча), и голый `git add cards_render` молча пропускал ЛЮБОЕ
+    # видео внутри неё под этот же блок — video_okno/video_card/tv_v_komnate
+    # с --video уезжали БЕЗ самого файла, раннер не находил его (хотя
+    # cards_cloud.py/render_cards.py путь резолвят верно) и тихо рисовал
+    # плейсхолдер с именем файла, прогон при этом «успешный». Фото (.jpg)
+    # эта же дыра не ловила — для них в .gitignore исключения нет. `cards_render/`
+    # — наша заготовленная мелкая очередь карточек, не рендер-выход и не сырой
+    # фетч, ей форс-добавление ничем не грозит.
     va(target, "bash", "-c",
-       f'cd {repo_dir} && git add cards_render && '
+       f'cd {repo_dir} && git add -f cards_render && '
        f'git -c user.email=cptand@gmail.com -c user.name=videoryad commit -q '
        f'-m "карточки ролика: {len(jobs)} шт" || true')
     _pushed = False

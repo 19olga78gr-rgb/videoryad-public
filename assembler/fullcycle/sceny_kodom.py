@@ -1858,8 +1858,12 @@ def _стрела(слой, cam, откуда, куда, acc, фаза, толщ
 
 
 def mehanizm(out=None, t=None, text="", pary=(), source="", channel="",
-             watermark="", dur=0.0, sfx=None, **_):
-    """Блоки и стрелы давления: кто на кого нажимает."""
+             watermark="", dur=0.0, sfx=None, video="", photo="", **_):
+    """Блоки и стрелы давления: кто на кого нажимает. --photo/--video
+    (17.12.2026, его слово по сцене 21 «1-СМЕРШ»: «переделать саму карточку,
+    обогатить, тот же коридор оставить, туда можно что-то ещё впихнуть, а
+    не менять») — тот же приём георадар-окна, что в `relsy`/`prohod`:
+    мелкий кадр слева, коридор с блоками остаётся как был."""
     tt = 3.2 if t is None else float(t)
     acc, ink, mid = пал(channel)
     # камера чуть смещается вбок — от этого ряд блоков читается объёмом, а
@@ -1969,6 +1973,7 @@ def mehanizm(out=None, t=None, text="", pary=(), source="", channel="",
     if стр:
         надпись_сверху(img, текст_тех(стр, fsize=108, color=(238, 239, 242),
                                       acc=acc), плавно(дол(tt, 0.0, 0.8)))
+    _georadar_okno(img, channel, video=video, photo=photo, t=tt, dur=dur)
     источник(img, source)
     знак(img, watermark)
     im = img.convert("RGB")

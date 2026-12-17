@@ -2363,6 +2363,32 @@ def main():
         _fail(2, f"виду «{a.view}» ({hint}) не хватает: "
                  f"{', '.join('--' + _КЛЮЧ.get(m, m).replace('_', '-') for m in miss)}",
               *_tip)
+    # --- ПРОВЕРКА 2-ТЕР: «БЕДНАЯ» КАРТОЧКА — МАЛО ЭЛЕМЕНТОВ ПРОТИВ ЁМКОСТИ
+    # ВИДА (17.12.2026, его прямое слово: «впихнули на 5% экрана какую-то
+    # картинку, и всё остальное фон — где творчество»). Это НЕ то же самое,
+    # что гейт читаемости (chitaemost.py) — тот ловит СЛОМАННЫЙ/пустой кадр
+    # по пикселям, а тонкая карта с одной подписью читается отлично и
+    # пикселями не ловится. Здесь мерим по-другому: сколько элементов
+    # ФАКТИЧЕСКИ дали в список-поле вида против того, сколько вид умеет
+    # вместить (видно по срезу `[:N]` в самой функции отрисовки) — если
+    # дали заметно меньше потолка, предупреждаем, не отказываем (как
+    # «нужны факты», не «запрещено»): может, фактов в тексте сцены правда
+    # больше нет, тогда это не брак, а решение вкладки.
+    _ЁМКОСТЬ_ЭЛЕМЕНТОВ = {
+        "stol_predmeta": ("sobytiya", 3, 2), "piramida": ("sobytiya", 3, 2),
+        "stroki_faktov": ("items", 5, 3), "tezisy_nomer": ("items", 5, 3),
+        "nine_cells": ("sobytiya", 9, 5),
+    }
+    _КЛЮЧ_ЭЛЕМЕНТА = {"sobytiya": "--sobytie", "items": "--item"}
+    if a.view in _ЁМКОСТЬ_ЭЛЕМЕНТОВ:
+        _поле, _max, _min_рек = _ЁМКОСТЬ_ЭЛЕМЕНТОВ[a.view]
+        _дано = len(getattr(a, _поле, None) or [])
+        if 0 < _дано < _min_рек:
+            print(f"ВНИМАНИЕ: виду «{a.view}» дали {_дано} элемент(ов) из "
+                  f"{_max} возможных — если в тексте сцены есть ещё факты, "
+                  f"добавь их через {_КЛЮЧ_ЭЛЕМЕНТА[_поле]} (повторить ключ); "
+                  f"если фактов правда больше нет — это не брак, оставляй "
+                  f"как есть.", file=sys.stderr)
     # --- ПРОВЕРКА 2-а: D3/D6 — РОВНО, А НЕ «ХОТЯ БЫ» (24.11.2026) ---------
     # Его слово: «желательные, не обязательные. Если не набирается
     # достаточная информация — их не выводим». Отказ здесь — это и есть
@@ -3352,6 +3378,7 @@ def main():
         _факты = [str(x).strip() for x in (a.rows or []) if str(x).strip()]
         chart_kw = {"video": a.video, "photo": a.photo, "rows": _факты,
                     "kick": a.kick, "title": a.title, "caption": a.caption,
+                    "channel": channel,
                     "side": a.side, "map_lon": a.map_lon, "map_lat": a.map_lat,
                     "map_span": a.map_span, "map_point_lon": a.map_point_lon,
                     "map_point_lat": a.map_point_lat,
@@ -3386,6 +3413,7 @@ def main():
         _факты = [str(x).strip() for x in (a.rows or []) if str(x).strip()]
         chart_kw = {"video": a.video, "photo": a.photo, "rows": _факты,
                     "kick": a.kick, "title": a.title, "caption": a.caption,
+                    "channel": channel,
                     "side": a.side, "counter_total": a.counter_total,
                     "counter_unit": a.counter_unit, "counter_kick": a.counter_kick,
                     # ТА ЖЕ ПРИЧИНА, ЧТО У `video_okno` ВЫШЕ (03.12, живой
@@ -4528,6 +4556,10 @@ def main():
             _kw["kadry"] = _kadry
         if a.view == "mehanizm":
             _kw["pary"] = list(a.pary)
+            if a.photo:
+                _kw["photo"] = a.photo
+            if a.video:
+                _kw["video"] = a.video
         if a.view == "prolog":
             _kw["kick"] = a.kick
         if a.view == "repliki":
