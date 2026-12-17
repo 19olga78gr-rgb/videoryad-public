@@ -99,11 +99,20 @@ def krop_po_ankete():
             cr = s.get("crop")
             if not cr or not s.get("file") or not os.path.exists(apath(s["file"])):
                 continue
-            side, _, pct = cr.partition(":")
-            pct = float(pct or 16) / 100.0
+            side, _, pct_s = cr.partition(":")
+            pct_n = float(pct_s or 16)
+            pct = pct_n / 100.0
             src = apath(s["file"])
             base, ext = os.path.splitext(s["file"])
-            dst_rel = base + "__cut" + ext
+            # ИМЯ КЭША ЗАВИСИТ ОТ ПАРАМЕТРОВ КРОПА, НЕ ТОЛЬКО ОТ ИСХОДНИКА
+            # (17.12.2026, живой случай usuario-d8): раньше `dst_rel` был
+            # всегда `base + "__cut" + ext` вне зависимости от side/pct —
+            # смена side (top→bottom) или pct (20→35) на том же исходнике
+            # находила уже существующий __cut-файл от ПРЕЖНИХ параметров и
+            # тихо отдавала его как есть, не пересчитывая. Теперь side/pct
+            # — часть имени, разные параметры = разные файлы, старый
+            # просто не найдётся и посчитается заново.
+            dst_rel = base + "__cut_%s%g" % (side or "bottom", pct_n) + ext
             dst = apath(dst_rel)
             if not os.path.exists(dst):
                 vf = {"bottom": "crop=iw:ih*(1-%.3f):0:0" % pct, "top": "crop=iw:ih*(1-%.3f):0:ih*%.3f" % (pct, pct),
