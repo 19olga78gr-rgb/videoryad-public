@@ -1,0 +1,43 @@
+[
+ {
+  "scene": 20,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.6,
+   "photo": "card_020.jpg",
+   "text": "Сносил оскорбления, льстил, был готов ехать куда угодно",
+   "author": "Хиллари Клинтон",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_052.jpg",
+   "rows": [
+    "25% — оценка Арахамии"
+   ],
+   "title": "ОЦЕНКА",
+   "caption": "Давид Арахамия",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
