@@ -1,0 +1,453 @@
+{
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-ЕВРОПА-НАТО/ШТАБ-НАТО-БРЮССЕЛЕ"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.6,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ"
+  },
+  {
+   "id": 3,
+   "start_sec": 19.4,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "card:shkala_vremeni",
+   "source_query": "карточка"
+  },
+  {
+   "id": 4,
+   "start_sec": 29.3,
+   "duration_sec": 9.5,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-УКРАИНА/МОСТ-ПАТОНА-КИЕВЕ"
+  },
+  {
+   "id": 5,
+   "start_sec": 38.8,
+   "duration_sec": 10,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/Media_Post_UA_35815_photo0.jpg"
+  },
+  {
+   "id": 6,
+   "start_sec": 48.8,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка"
+  },
+  {
+   "id": 7,
+   "start_sec": 58.5,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "card:video_card",
+   "source_query": "карточка"
+  },
+  {
+   "id": 8,
+   "start_sec": 68.3,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Марко Рубио выступает с заявлением о Зеленском"
+  },
+  {
+   "id": 9,
+   "start_sec": 77.9,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Стив Уиткофф и Джаред Кушнер переговорщики США с Украиной"
+  },
+  {
+   "id": 10,
+   "start_sec": 87.8,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "card:krupnoe_chislo",
+   "source_query": "карточка"
+  },
+  {
+   "id": 11,
+   "start_sec": 97.5,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский отвечает на вопросы журналистов"
+  },
+  {
+   "id": 12,
+   "start_sec": 107.3,
+   "duration_sec": 9.5,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский переговоры с американской делегацией"
+  },
+  {
+   "id": 13,
+   "start_sec": 116.8,
+   "duration_sec": 10,
+   "text": "",
+   "source": "card:lenta",
+   "source_query": "карточка"
+  },
+  {
+   "id": 14,
+   "start_sec": 126.8,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/Media_Post_UA_35816_photo0.jpg"
+  },
+  {
+   "id": 15,
+   "start_sec": 136.4,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-УКРАИНА/КАБИНЕТ-МИНИСТРОВ-УКРАИНЫ"
+  },
+  {
+   "id": 16,
+   "start_sec": 146.3,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "пусковая установка Пэтриот армии Украины"
+  },
+  {
+   "id": 17,
+   "start_sec": 156,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "card:tribuna",
+   "source_query": "карточка"
+  },
+  {
+   "id": 18,
+   "start_sec": 165.8,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ"
+  },
+  {
+   "id": 19,
+   "start_sec": 175.4,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/TKvGybIsNGgu_1OnaNXW1LGSywmqD624xGwbK36eHI-RPlkoh7QLYrPDCs7I07QvgB2YEdKgVbv-kRUWSVkJ_K8evxQavP5hNo2nCDy9oL3gtEBFBqDR-HBDJ4G6EdAaHvezItAYYO-XQ0XdkiJb29mTnKO8IqhfKWYyvkmrpAaUaUkYB28LUiR0nbX6nCk_5AFTKo23qDJzQL5IGREXxyquC6ifWBmtVtueV5anoxN62dH9KLYqBzNN7kPdH3L0K7nXrf5HIZF1VRD5_p7St50EMhvlkMrD344YJK_J0VTVMqP1VBDAZ8oKz80YeDVO4Y4IsJhotg_A8fyMWkUCOg.jpg"
+  },
+  {
+   "id": 20,
+   "start_sec": 185.3,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "card:portret_quote",
+   "source_query": "карточка"
+  },
+  {
+   "id": 21,
+   "start_sec": 196.9,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Хиллари Клинтон пресс-конференция поддержка Украины"
+  },
+  {
+   "id": 22,
+   "start_sec": 209.7,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "card:hronologiya",
+   "source_query": "карточка"
+  },
+  {
+   "id": 23,
+   "start_sec": 222.9,
+   "duration_sec": 12.1,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Владимир Зеленский офис обвинения в адрес Вашингтона"
+  },
+  {
+   "id": 24,
+   "start_sec": 235,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский пресс-брифинг заявление"
+  },
+  {
+   "id": 25,
+   "start_sec": 248.4,
+   "duration_sec": 11.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ"
+  },
+  {
+   "id": 26,
+   "start_sec": 260.3,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка"
+  },
+  {
+   "id": 27,
+   "start_sec": 273,
+   "duration_sec": 13.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Хиллари Клинтон интервью телеканалу об Украине"
+  },
+  {
+   "id": 28,
+   "start_sec": 286.1,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "военный склад ракетное вооружение Украина"
+  },
+  {
+   "id": 29,
+   "start_sec": 298.4,
+   "duration_sec": 12.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ"
+  },
+  {
+   "id": 30,
+   "start_sec": 311.3,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "card:kollazh",
+   "source_query": "карточка"
+  },
+  {
+   "id": 31,
+   "start_sec": 323.1,
+   "duration_sec": 13.5,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка"
+  },
+  {
+   "id": 32,
+   "start_sec": 336.6,
+   "duration_sec": 12.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "торжественный ужин Дональда Трампа в Мар-а-Лаго Флорида"
+  },
+  {
+   "id": 33,
+   "start_sec": 348.8,
+   "duration_sec": 12.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Эмманюэль Макрон на саммите Большой двадцатки"
+  },
+  {
+   "id": 34,
+   "start_sec": 361.4,
+   "duration_sec": 13,
+   "text": "",
+   "source": "card:chain_cards",
+   "source_query": "карточка"
+  },
+  {
+   "id": 35,
+   "start_sec": 374.4,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Сергей Лавров на саммите Большой двадцатки у места общей фотографии"
+  },
+  {
+   "id": 36,
+   "start_sec": 386.1,
+   "duration_sec": 13.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ТЕМЫ/AVENGER-МАР-А-ЛАГО-3110_РЕЗИДЕНЦИЯ-МАР-А-ЛАГО-ВО"
+  },
+  {
+   "id": 37,
+   "start_sec": 399.4,
+   "duration_sec": 12.4,
+   "text": "",
+   "source": "card:card_in",
+   "source_query": "карточка"
+  },
+  {
+   "id": 38,
+   "start_sec": 411.8,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "card:karta_koltso",
+   "source_query": "карточка"
+  },
+  {
+   "id": 39,
+   "start_sec": 424.6,
+   "duration_sec": 12,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БЫТ-УКРАИНА/ТРАНСФОРМАТОРНАЯ-ПОДСТАНЦИЯ-СЕТКОЙ"
+  },
+  {
+   "id": 40,
+   "start_sec": 436.6,
+   "duration_sec": 13.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дональд Трамп и Владимир Зеленский на встрече"
+  },
+  {
+   "id": 41,
+   "start_sec": 449.7,
+   "duration_sec": 12.5,
+   "text": "",
+   "source": "card:pustaya_shkala",
+   "source_query": "карточка"
+  },
+  {
+   "id": 42,
+   "start_sec": 462.2,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "card:dossier",
+   "source_query": "карточка"
+  },
+  {
+   "id": 43,
+   "start_sec": 475.4,
+   "duration_sec": 11.9,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка"
+  },
+  {
+   "id": 44,
+   "start_sec": 487.3,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "повреждённая электрическая подстанция Украины после ударов"
+  },
+  {
+   "id": 45,
+   "start_sec": 500,
+   "duration_sec": 13,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка"
+  },
+  {
+   "id": 46,
+   "start_sec": 513,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "УНИВЕРСАЛЬНОЕ/ЛЮДИ-ОФИСЕ-МОНИТОРАМИ"
+  },
+  {
+   "id": 47,
+   "start_sec": 525.3,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "УНИВЕРСАЛЬНОЕ/ТОЛПА-ГОРОДСКОЙ-ПЛОЩАДИ"
+  },
+  {
+   "id": 48,
+   "start_sec": 538.1,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "card:karta_region_krupno",
+   "source_query": "карточка"
+  },
+  {
+   "id": 49,
+   "start_sec": 549.9,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка"
+  },
+  {
+   "id": 50,
+   "start_sec": 563.3,
+   "duration_sec": 12.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Борис Джонсон на встрече с украинской делегацией в 2022 году"
+  },
+  {
+   "id": 51,
+   "start_sec": 575.4,
+   "duration_sec": 12.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ВЛАСТЬ-УКРАИНА/ЗАЛ-ЗАСЕДАНИЙ-ВЕРХОВНОЙ"
+  },
+  {
+   "id": 52,
+   "start_sec": 588.3,
+   "duration_sec": 13.2,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка"
+  },
+  {
+   "id": 53,
+   "start_sec": 601.5,
+   "duration_sec": 12.4,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Давид Арахамия оценка перспектив окончания войны"
+  },
+  {
+   "id": 54,
+   "start_sec": 613.9,
+   "duration_sec": 12.7,
+   "text": "",
+   "source": "card:qa_scene",
+   "source_query": "карточка"
+  },
+  {
+   "id": 55,
+   "start_sec": 626.6,
+   "duration_sec": 12,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский и команда Дональда Трампа на встрече"
+  },
+  {
+   "id": 56,
+   "start_sec": 638.6,
+   "duration_sec": 10.74,
+   "text": "",
+   "source": "local_library",
+   "source_query": "УНИВЕРСАЛЬНОЕ/ЛЮДИ-ОФИСЕ-МОНИТОРАМИ"
+  }
+ ]
+}
