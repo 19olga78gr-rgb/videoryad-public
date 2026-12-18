@@ -1,0 +1,160 @@
+{
+ "anchor": "top",
+ "5": {
+  "text": {
+   "words": "МОЛЧАНИЕ",
+   "color": "white",
+   "pos": "tc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "style": "mask_plate",
+   "sub": "Рубио не отвечает",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "whoosh"
+ },
+ "8": {
+  "text": {
+   "words": "НЕБЛАГОДАРНОСТЬ",
+   "color": "yellow",
+   "pos": "tl",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 2.0,
+   "scale": 1.0,
+   "style": "mask_plate",
+   "sub": "упрёк Рубио",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "impact"
+ },
+ "11": {
+  "text": {
+   "words": "ПРОТОКОЛ",
+   "color": "red",
+   "pos": "tr",
+   "font": "default",
+   "sound": "mashinka",
+   "at": 2.0,
+   "scale": 1.0,
+   "style": "mask_plate",
+   "sub": "разные версии",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "click"
+ },
+ "15": {
+  "text": {
+   "words": "ДЕНЬГИ ЕСТЬ",
+   "color": "green",
+   "pos": "tr",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "style": "mask_plate",
+   "sub": "ракет нет",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "rise"
+ },
+ "18": {
+  "text": {
+   "words": "СГЛАЖИВАНИЕ",
+   "color": "orange",
+   "pos": "ml",
+   "font": "default",
+   "sound": "zatvor",
+   "at": 2.0,
+   "scale": 1.0,
+   "sub": "слова не их",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "thud"
+ },
+ "25": {
+  "text": {
+   "words": "РАСЧЁТ",
+   "color": "white",
+   "pos": "mr",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "sub": "Буданов советует",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "tick"
+ },
+ "39": {
+  "text": {
+   "words": "НЕ ГОТОВА",
+   "color": "yellow",
+   "pos": "tc",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 2.0,
+   "scale": 1.0,
+   "sub": "до весны",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "ding"
+ },
+ "46": {
+  "text": {
+   "words": "ЗА СЧЁТ ЗАВЕДЕНИЯ",
+   "color": "red",
+   "pos": "tl",
+   "font": "default",
+   "sound": "mashinka",
+   "at": 2.0,
+   "scale": 1.0,
+   "sub": "шутка Арахамии",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "swoosh"
+ },
+ "50": {
+  "text": {
+   "words": "СТАМБУЛ",
+   "color": "green",
+   "pos": "mc",
+   "font": "default",
+   "sound": "pop",
+   "at": 2.0,
+   "scale": 1.0,
+   "sub": "Джонсон отговорил",
+   "approved": true
+  },
+  "at": 1.0,
+  "color": "white",
+  "cell": "tc",
+  "sound": "scribble"
+ }
+}
