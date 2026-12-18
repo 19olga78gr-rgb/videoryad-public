@@ -718,14 +718,19 @@ def razbit_dlinnye(out, dur, intro):
 
 
 def slovo_t(r, slovo):
-    """секунда внутри реплики, когда диктор доходит до слова (по voice.srt через core.cue сцены)"""
+    """секунда внутри реплики, когда диктор доходит до слова (по voice.srt через core.cue сцены).
+    Граница поиска — ОКНО ЭТОЙ РЕПЛИКИ (18.12.2026, живой случай pyat/5min-3: без границы слово,
+    которого нет в её тексте дословно/по форме, цеплялось за совпадение в другом конце ролика —
+    план уезжал за десятки-сотни секунд, отбрасывался, и реплика держала один статичный кадр)."""
     if not slovo:
         return None
     sid = r["sid"]
-    t = C.cue(sid, slovo, default=None)
+    start_abs = float(r["start_sec"])
+    end_abs = start_abs + float(r["duration_sec"])
+    t = C.cue(sid, slovo, default=None, after_abs=start_abs - 0.3, before_abs=end_abs + 0.6)
     if t is None:
         return None
-    return t - (float(r["start_sec"]) - C.scene_info(sid)["voice_start"])
+    return t - (start_abs - C.scene_info(sid)["voice_start"])
 
 
 def udar_tekst(a):
