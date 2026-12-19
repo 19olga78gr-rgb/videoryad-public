@@ -1,0 +1,83 @@
+{
+ "anchor": "top",
+ "2": {
+  "text": {
+   "words": "ОБЩЕЕ ХОЗЯЙСТВО",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "whoosh"
+ },
+ "6": {
+  "text": {
+   "words": "НЕ РАЗДРАЖАТЬ",
+   "color": "white",
+   "pos": "tl"
+  },
+  "sound": "whoosh"
+ },
+ "11": {
+  "text": {
+   "words": "ПАКТ ПОДПИСАН",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "whoosh"
+ },
+ "18": {
+  "text": {
+   "words": "ЧЛЕНСТВО",
+   "color": "orange",
+   "pos": "tr"
+  },
+  "sound": "whoosh"
+ },
+ "24": {
+  "text": {
+   "words": "ОЧЕРЕДНОЙ ТРАНШ",
+   "color": "green",
+   "pos": "ml"
+  },
+  "sound": "whoosh"
+ },
+ "27": {
+  "text": {
+   "words": "РАЗОЧАРОВАНИЕ",
+   "color": "yellow",
+   "pos": "mr"
+  },
+  "sound": "whoosh"
+ },
+ "40": {
+  "text": {
+   "words": "ОБЩИЙ СТОЛ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "whoosh"
+ },
+ "46": {
+  "text": {
+   "words": "ИМЕНА СКРЫВАЮТ",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "whoosh"
+ },
+ "48": {
+  "text": {
+   "words": "ПОМОЩЬ НАТО",
+   "color": "orange",
+   "pos": "mc"
+  },
+  "sound": "whoosh"
+ },
+ "64": {
+  "text": {
+   "words": "25 ПРОЦЕНТОВ",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "whoosh"
+ }
+}
