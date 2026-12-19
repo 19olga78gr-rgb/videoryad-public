@@ -1,0 +1,128 @@
+{
+  "anchor": "top",
+  "2": {
+    "text": {
+      "words": "ОБЩЕЕ ХОЗЯЙСТВО",
+      "color": "yellow",
+      "pos": "tc"
+    },
+    "sound": "whoosh"
+  },
+  "6": {
+    "text": {
+      "words": "НЕ РАЗДРАЖАТЬ",
+      "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "11": {
+    "text": {
+      "words": "ПАКТ ПОДПИСАН",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "18": {
+    "text": {
+      "words": "ЧЛЕНСТВО",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "24": {
+    "text": {
+      "words": "ОЧЕРЕДНОЙ ТРАНШ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "27": {
+    "text": {
+      "words": "РАЗОЧАРОВАНИЕ",
+      "color": "yellow",
+      "pos": "mr",
+      "font": "default",
+      "sound": "pshik",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "40": {
+    "text": {
+      "words": "ОБЩИЙ СТОЛ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "46": {
+    "text": {
+      "words": "ИМЕНА СКРЫВАЮТ",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "48": {
+    "text": {
+      "words": "ПОМОЩЬ НАТО",
+      "color": "orange",
+      "pos": "mc",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  },
+  "64": {
+    "text": {
+      "words": "25 ПРОЦЕНТОВ",
+      "color": "green",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    },
+    "sound": "whoosh"
+  }
+}
