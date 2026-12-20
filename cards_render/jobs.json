@@ -1,0 +1,25 @@
+[
+ {
+  "scene": 13,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.64,
+  "anim": 9.64,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "card_013.mp4",
+   "rows": [
+    "6=регионов РФ=уступить"
+   ],
+   "kick": "трибуна Палаты представителей",
+   "title": "КАПТУР: КАРТА РЕГИОНОВ",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.64,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
