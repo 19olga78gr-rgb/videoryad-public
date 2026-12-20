@@ -1,0 +1,494 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.811,
+   "film_start": 0.0,
+   "film_end": 9.811,
+   "dur": 9.811,
+   "first": "\"Мы украдём, и что вы нам сдел",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.81,
+   "voice_end": 19.239,
+   "film_start": 9.81,
+   "film_end": 19.239,
+   "dur": 9.429,
+   "first": "собственного превосходства. И ",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.24,
+   "voice_end": 28.84,
+   "film_start": 19.24,
+   "film_end": 28.84,
+   "dur": 9.6,
+   "first": "и напишите в комментариях, где",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 28.84,
+   "voice_end": 38.838,
+   "film_start": 28.84,
+   "film_end": 38.838,
+   "dur": 9.998,
+   "first": "кого беспокоят юридические рис",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 38.84,
+   "voice_end": 67.878,
+   "film_start": 38.84,
+   "film_end": 67.878,
+   "dur": 29.038,
+   "first": "российский? Ну так это же, по ",
+   "repliki": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 67.88,
+   "voice_end": 96.47,
+   "film_start": 67.88,
+   "film_end": 96.47,
+   "dur": 28.59,
+   "first": "Обвинитель уже назначен, решен",
+   "repliki": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 96.47,
+   "voice_end": 125.53,
+   "film_start": 96.47,
+   "film_end": 125.53,
+   "dur": 29.06,
+   "first": "тон человека, который заранее ",
+   "repliki": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 125.53,
+   "voice_end": 154.904,
+   "film_start": 125.53,
+   "film_end": 154.904,
+   "dur": 29.374,
+   "first": "регионов Брянскую, Курскую, Бе",
+   "repliki": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 154.91,
+   "voice_end": 190.163,
+   "film_start": 154.91,
+   "film_end": 190.163,
+   "dur": 35.253,
+   "first": "можно отрезать кусок. По такой",
+   "repliki": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 190.16,
+   "voice_end": 216.746,
+   "film_start": 190.16,
+   "film_end": 216.746,
+   "dur": 26.586,
+   "first": "Сама Каптур находится в Палате",
+   "repliki": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 216.75,
+   "voice_end": 249.59,
+   "film_start": 216.75,
+   "film_end": 249.59,
+   "dur": 32.84,
+   "first": "После ноябрьских выборов демок",
+   "repliki": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 249.59,
+   "voice_end": 281.989,
+   "film_start": 249.59,
+   "film_end": 281.989,
+   "dur": 32.399,
+   "first": "Раз уж так теперь можно, давай",
+   "repliki": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 281.99,
+   "voice_end": 316.507,
+   "film_start": 281.99,
+   "film_end": 316.507,
+   "dur": 34.517,
+   "first": "как бы вы ответили на предложе",
+   "repliki": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 316.5,
+   "voice_end": 352.44,
+   "film_start": 316.5,
+   "film_end": 352.44,
+   "dur": 35.94,
+   "first": "Китай обязан повлиять на Росси",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 352.44,
+   "voice_end": 375.937,
+   "film_start": 352.44,
+   "film_end": 375.937,
+   "dur": 23.497,
+   "first": "тогда кто отвечает за действия",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 375.93,
+   "voice_end": 402.391,
+   "film_start": 375.93,
+   "film_end": 402.391,
+   "dur": 26.461,
+   "first": "Затем выдал готовую последоват",
+   "repliki": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 402.39,
+   "voice_end": 427.91,
+   "film_start": 402.39,
+   "film_end": 427.91,
+   "dur": 25.52,
+   "first": "Очень удобная схема ответствен",
+   "repliki": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 427.91,
+   "voice_end": 451.0,
+   "film_start": 427.91,
+   "film_end": 451.0,
+   "dur": 23.09,
+   "first": "Военные поднялись на борт нефт",
+   "repliki": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 451.0,
+   "voice_end": 478.065,
+   "film_start": 451.0,
+   "film_end": 478.065,
+   "dur": 27.065,
+   "first": "Результаты досмотра передали в",
+   "repliki": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 478.06,
+   "voice_end": 512.074,
+   "film_start": 478.06,
+   "film_end": 512.074,
+   "dur": 34.014,
+   "first": "На той же неделе Евросоюз прин",
+   "repliki": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 512.07,
+   "voice_end": 545.608,
+   "film_start": 512.07,
+   "film_end": 545.608,
+   "dur": 33.538,
+   "first": "При этом заранее уверен, что о",
+   "repliki": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 545.61,
+   "voice_end": 579.03,
+   "film_start": 545.61,
+   "film_end": 579.03,
+   "dur": 33.42,
+   "first": "Ранее Евросоюз уже запретил вы",
+   "repliki": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 579.03,
+   "voice_end": 603.537,
+   "film_start": 579.03,
+   "film_end": 603.537,
+   "dur": 24.507,
+   "first": "Смилтенс также заявил, что гос",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 603.53,
+   "voice_end": 629.874,
+   "film_start": 603.53,
+   "film_end": 629.874,
+   "dur": 26.344,
+   "first": "То есть избиратель может говор",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 629.88,
+   "voice_end": 664.118,
+   "film_start": 629.88,
+   "film_end": 664.118,
+   "dur": 34.238,
+   "first": "Тогда хотя бы честно скажите, ",
+   "repliki": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 664.12,
+   "voice_end": 698.719,
+   "film_start": 664.12,
+   "film_end": 698.719,
+   "dur": 34.599,
+   "first": "В тысяча девятьсот шестнадцато",
+   "repliki": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 698.72,
+   "voice_end": 723.324,
+   "film_start": 698.72,
+   "film_end": 723.324,
+   "dur": 24.604,
+   "first": "Теперь Бухарест хочет перенест",
+   "repliki": [
+    63,
+    64
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 723.32,
+   "voice_end": 748.126,
+   "film_start": 723.32,
+   "film_end": 748.126,
+   "dur": 24.806,
+   "first": "что после Второй мировой войны",
+   "repliki": [
+    65,
+    66
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 748.12,
+   "voice_end": 775.432,
+   "film_start": 748.12,
+   "film_end": 775.432,
+   "dur": 27.312,
+   "first": "Вот тут машина времени окончат",
+   "repliki": [
+    67,
+    68
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 775.44,
+   "voice_end": 801.356,
+   "film_start": 775.44,
+   "film_end": 801.356,
+   "dur": 25.916,
+   "first": "Поэтому вопрос простой до како",
+   "repliki": [
+    69,
+    70
+   ]
+  }
+ ]
+}
