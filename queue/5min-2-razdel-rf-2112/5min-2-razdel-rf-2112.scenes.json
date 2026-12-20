@@ -1,0 +1,589 @@
+{
+ "channel": "5 МИНУТ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 9.811,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЕВРОПАРЛАМЕНТА-СТРАСБУРГЕ"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.81,
+   "duration_sec": 9.429,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 3,
+   "start_sec": 19.24,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/КАЛЛАС"
+  },
+  {
+   "id": 4,
+   "start_sec": 28.84,
+   "duration_sec": 9.998,
+   "text": "",
+   "source": "card:dossier",
+   "source_query": "карточка «dossier» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "start_sec": 38.84,
+   "duration_sec": 9.602,
+   "text": "",
+   "source": "card:pismo",
+   "source_query": "карточка «pismo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 6,
+   "start_sec": 48.44,
+   "duration_sec": 9.542,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Кая Каллас пресс-конференция Брюссель 2026"
+  },
+  {
+   "id": 7,
+   "start_sec": 57.98,
+   "duration_sec": 9.898,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 67.88,
+   "duration_sec": 9.242,
+   "text": "",
+   "source": "card:radar",
+   "source_query": "карточка «radar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 9,
+   "start_sec": 77.12,
+   "duration_sec": 9.461,
+   "text": "",
+   "source": "card:pie",
+   "source_query": "карточка «pie» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 10,
+   "start_sec": 86.58,
+   "duration_sec": 9.89,
+   "text": "",
+   "source": "card:poster",
+   "source_query": "карточка «poster» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "poster",
+    "код": "A6",
+    "title": "ГЛАВНОЕ — НЕ СУММА",
+    "watermark": "5 МИНУТ",
+    "anim": 9.89
+   }
+  },
+  {
+   "id": 11,
+   "start_sec": 96.47,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Банк России Москва вход 2026"
+  },
+  {
+   "id": 12,
+   "start_sec": 106.07,
+   "duration_sec": 9.813,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Соединённые Штаты Капитолий Вашингтон здание",
+   "fx": "proyavka"
+  },
+  {
+   "id": 13,
+   "start_sec": 115.89,
+   "duration_sec": 9.64,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 14,
+   "start_sec": 125.53,
+   "duration_sec": 9.779,
+   "text": "",
+   "source": "card:map_regions",
+   "source_query": "карточка «map_regions» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 135.31,
+   "duration_sec": 9.697,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка «doc» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 145.0,
+   "duration_sec": 9.904,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 17,
+   "start_sec": 154.91,
+   "duration_sec": 9.73,
+   "text": "",
+   "source": "card:qa_scene",
+   "source_query": "карточка «qa_scene» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 18,
+   "start_sec": 164.64,
+   "duration_sec": 13.55,
+   "text": "",
+   "source": "card:poisk_naydeno",
+   "source_query": "карточка «poisk_naydeno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "start_sec": 178.19,
+   "duration_sec": 11.973,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "start_sec": 190.16,
+   "duration_sec": 13.111,
+   "text": "",
+   "source": "card:schetchik_let",
+   "source_query": "карточка «schetchik_let» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 21,
+   "start_sec": 203.27,
+   "duration_sec": 13.476,
+   "text": "",
+   "source": "card:dok_wall",
+   "source_query": "карточка «dok_wall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 22,
+   "start_sec": 216.75,
+   "duration_sec": 11.639,
+   "text": "",
+   "source": "card:polosy",
+   "source_query": "карточка «polosy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 23,
+   "start_sec": 228.39,
+   "duration_sec": 11.61,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ"
+  },
+  {
+   "id": 24,
+   "start_sec": 240.0,
+   "duration_sec": 9.59,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/БЕЛЫЙ-ДОМ-СО",
+   "fx": "filmwin"
+  },
+  {
+   "id": 25,
+   "start_sec": 249.59,
+   "duration_sec": 9.5,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Валентина Терешкова Государственная дума Москва 2026"
+  },
+  {
+   "id": 26,
+   "start_sec": 259.09,
+   "duration_sec": 11.871,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "карта США территории отошедшие от Мексики 1848 Калифорния Аризона",
+   "fx": "mosaic"
+  },
+  {
+   "id": 27,
+   "start_sec": 270.96,
+   "duration_sec": 11.029,
+   "text": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 281.99,
+   "duration_sec": 10.48,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/deaac7b310.mp4?token=u238eflk7Pl_dp05Nj6jOdNMO36HdR2Ie2bxdu-5zXebYQX8LsyYHc-HD-CaS-6cwEmuPrHQ92B1QSv_cIqDGtW93PE0VK0Dr_8HqJalOxBBYdeqJfCv3xaLFmLT42u803XDozQbb-jZWpA-sA3x-N6uxyXqOoKG3fo86Wg8lsmS6xP7BXUjXDDMgqetMXpZHtTpCc805VFpf9nuXLutrOi6EZ7pR-xkeO_fsJjhNKkWjwbR3G8Z4YqWjxPBiMIakZhE95scGeRkj6VP_33H-IpD1tC1GTkTtWkeiTrcy1N92KFsDnRlOlUqfHSil-1CWBYHqcRxkI6fsOoxgqG1PzzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0"
+  },
+  {
+   "id": 29,
+   "start_sec": 292.47,
+   "duration_sec": 13.651,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Иран Северная Корея баллистические ракеты военное сотрудничество",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 30,
+   "start_sec": 306.12,
+   "duration_sec": 10.387,
+   "text": "",
+   "source": "card:pritsel",
+   "source_query": "карточка «pritsel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 316.5,
+   "duration_sec": 12.893,
+   "text": "",
+   "source": "card:oskolki",
+   "source_query": "карточка «oskolki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "start_sec": 329.4,
+   "duration_sec": 10.48,
+   "text": "",
+   "source": "card:sortirovka",
+   "source_query": "карточка «sortirovka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 33,
+   "start_sec": 339.88,
+   "duration_sec": 12.56,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 34,
+   "start_sec": 352.44,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка «shtamp_lestnica» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 35,
+   "start_sec": 363.64,
+   "duration_sec": 12.297,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/cbca9c4e3f.mp4?token=MnTsrmFkC0PGMHAv5qquzFYpAERvSkkLwVoZ4tIfI15KppuuVJewGha2MoJkUOkUf17OX_bfKwAqzMd14vfpZBLoNG1t9bYLCEazNwhTnjVasETZNWWNMptUcJ_dJ_mcXhgeN42DE1wxA1fkqbXsz0ypztIIFAxSWi-UqxO_5qdeswdru8miGPTBfciFdIphkfIbfahWWq-NTXBr97WsyAiCy4VJv5CohqolltRitQjrWGkaqUADO4hzu4CkC0q5f17aHoMdLEP_FtDUDFBW0yFXRfckPE-wyMc8UDp3ZHKJqwWt05kSr5Ees-J7le6ZKCuOkwwKHAUEUtHfjiDacA"
+  },
+  {
+   "id": 36,
+   "start_sec": 375.93,
+   "duration_sec": 13.239,
+   "text": "",
+   "source": "card:line",
+   "source_query": "карточка «line» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 37,
+   "start_sec": 389.17,
+   "duration_sec": 13.221,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 38,
+   "start_sec": 402.39,
+   "duration_sec": 13.3,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 39,
+   "start_sec": 415.69,
+   "duration_sec": 12.22,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "военный корабль Евросоюза Аденский залив 2026",
+   "fx": "wipe"
+  },
+  {
+   "id": 40,
+   "start_sec": 427.91,
+   "duration_sec": 13.489,
+   "text": "",
+   "source": "card:stena_ulik",
+   "source_query": "карточка «stena_ulik» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 441.4,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военный корабль досмотр грузового судна в море"
+  },
+  {
+   "id": 42,
+   "start_sec": 451.0,
+   "duration_sec": 13.435,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "порт Шинас Оман танкер"
+  },
+  {
+   "id": 43,
+   "start_sec": 464.44,
+   "duration_sec": 13.625,
+   "text": "",
+   "source": "web_search",
+   "source_query": "испанские военные досматривают нефтяной танкер Аравийское море декабрь 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 44,
+   "start_sec": 478.06,
+   "duration_sec": 11.02,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Евросоюз санкции против России нефтяные танкеры декабрь 2026"
+  },
+  {
+   "id": 45,
+   "start_sec": 489.08,
+   "duration_sec": 11.406,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/МЕРЦ",
+   "fx": "player"
+  },
+  {
+   "id": 46,
+   "start_sec": 500.49,
+   "duration_sec": 11.584,
+   "text": "",
+   "source": "card:tezisy_nomer",
+   "source_query": "карточка «tezisy_nomer» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 47,
+   "start_sec": 512.07,
+   "duration_sec": 12.36,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание Совета Европейского союза Брюссель фасад флаги"
+  },
+  {
+   "id": 48,
+   "start_sec": 524.43,
+   "duration_sec": 11.64,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка «map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 49,
+   "start_sec": 536.07,
+   "duration_sec": 9.538,
+   "text": "",
+   "source": "card:dok_word",
+   "source_query": "карточка «dok_word» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 50,
+   "start_sec": 545.61,
+   "duration_sec": 10.672,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "консульство государства Евросоюза Санкт Петербург 2026"
+  },
+  {
+   "id": 51,
+   "start_sec": 556.28,
+   "duration_sec": 11.55,
+   "text": "",
+   "source": "card:device",
+   "source_query": "карточка «device» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 52,
+   "start_sec": 567.83,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "министерство образования Латвии Рига здание 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 53,
+   "start_sec": 579.03,
+   "duration_sec": 11.885,
+   "text": "",
+   "source": "card:marker_serif",
+   "source_query": "карточка «marker_serif» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 54,
+   "start_sec": 590.92,
+   "duration_sec": 12.617,
+   "text": "",
+   "source": "card:video_okno_dannye",
+   "source_query": "карточка «video_okno_dannye» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "start_sec": 603.53,
+   "duration_sec": 13.319,
+   "text": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 56,
+   "start_sec": 616.85,
+   "duration_sec": 13.024,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 57,
+   "start_sec": 629.88,
+   "duration_sec": 11.318,
+   "text": "",
+   "source": "card:otbivka",
+   "source_query": "карточка «otbivka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 58,
+   "start_sec": 641.2,
+   "duration_sec": 11.497,
+   "text": "",
+   "source": "card:tribuna",
+   "source_query": "карточка «tribuna» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 59,
+   "start_sec": 652.69,
+   "duration_sec": 11.428,
+   "text": "",
+   "source": "card:shkala_vremeni",
+   "source_query": "карточка «shkala_vremeni» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 60,
+   "start_sec": 664.12,
+   "duration_sec": 11.08,
+   "text": "",
+   "source": "card:bars",
+   "source_query": "карточка «bars» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bars",
+    "код": "A4",
+    "title": "ЗОЛОТО РУМЫНИИ В РОССИЮ",
+    "watermark": "5 МИНУТ",
+    "anim": 11.08
+   }
+  },
+  {
+   "id": 61,
+   "start_sec": 675.2,
+   "duration_sec": 12.631,
+   "text": "",
+   "source": "card:lenta_foto",
+   "source_query": "карточка «lenta_foto» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 62,
+   "start_sec": 687.83,
+   "duration_sec": 10.889,
+   "text": "",
+   "source": "card:tv_v_komnate",
+   "source_query": "карточка «tv_v_komnate» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 63,
+   "start_sec": 698.72,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 64,
+   "start_sec": 710.96,
+   "duration_sec": 12.364,
+   "text": "",
+   "source": "card:shtamp_kaskad",
+   "source_query": "карточка «shtamp_kaskad» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 65,
+   "start_sec": 723.32,
+   "duration_sec": 12.994,
+   "text": "",
+   "source": "card:film_frame",
+   "source_query": "карточка «film_frame» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 66,
+   "start_sec": 736.32,
+   "duration_sec": 11.806,
+   "text": "",
+   "source": "card:waterfall",
+   "source_query": "карточка «waterfall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 67,
+   "start_sec": 748.12,
+   "duration_sec": 13.68,
+   "text": "",
+   "source": "card:globus_map",
+   "source_query": "карточка «globus_map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 68,
+   "start_sec": 761.8,
+   "duration_sec": 13.632,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-ПАРЛАМЕНТА-ФИНЛЯНДИИ"
+  },
+  {
+   "id": 69,
+   "start_sec": 775.44,
+   "duration_sec": 12.768,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 70,
+   "start_sec": 788.2,
+   "duration_sec": 13.156,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
