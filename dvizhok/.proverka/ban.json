@@ -1,24 +1,24 @@
 {
  "отпечатки": {
-  "foto/persony/КАЛЛАС/02_2072x1165.jpg": "a4e5c14070ee2049f8bc5198c6e57908",
-  "kartochki/scene_901.mp4": "4f9ea1664608e745975e85460ee62339",
-  "kartochki/scene_906.mp4": "52eda05607de4120162e165486c443a4",
-  "kartochki/scene_907.mp4": "b30c07def95da2a890ed3eced4619fbd",
-  "kartochki/scene_902.mp4": "d051b3162510037866a9f170e993e6c9",
-  "kartochki/scene_903.mp4": "5ee23f6e9a261c2275df473950f95234",
-  "kartochki/scene_904.mp4": "71c0568aa4917528f6d239003ee65874",
-  "kartochki/scene_905.mp4": "79267a794e491a433781aa74826b5154"
+  "kartochki/scene_901.mp4": "8ecc51ee2283c3f2845bbe99b80b0bbd",
+  "kartochki/scene_908.mp4": "73cd7955c5041d5915111c4f1f1e27ee",
+  "kartochki/scene_902.mp4": "9b04bfbe749dfd6855a820f89f4ceecc",
+  "kartochki/scene_903.mp4": "c0a55ffe114ba5c94a167b65cd978694",
+  "kartochki/scene_904.mp4": "d0eac153a6d753d5595cc5c8b25698cc",
+  "kartochki/scene_905.mp4": "8077f7972fa0f8ca5517fbcad6b64d54",
+  "kartochki/scene_906.mp4": "c13f3dc7f46df50849c43cf44d5d7e14",
+  "kartochki/scene_907.mp4": "675469c47fe70f646c68d249859537e3"
  },
  "files": [
-  "foto/persony/КАЛЛАС/02_2072x1165.jpg",
   "kartochki/scene_901.mp4",
-  "kartochki/scene_906.mp4",
-  "kartochki/scene_907.mp4",
+  "kartochki/scene_908.mp4",
   "kartochki/scene_902.mp4",
   "kartochki/scene_903.mp4",
   "kartochki/scene_904.mp4",
-  "kartochki/scene_905.mp4"
+  "kartochki/scene_905.mp4",
+  "kartochki/scene_906.mp4",
+  "kartochki/scene_907.mp4"
  ],
  "ban": [],
- "ts": "2026-12-20 12:23"
+ "ts": "2026-12-21 12:42"
 }
