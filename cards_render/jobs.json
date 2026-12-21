@@ -1,0 +1,80 @@
+[
+ {
+  "scene": 9,
+  "view": "devices.device_scene",
+  "card_view": "device",
+  "dur": 9.89,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "content_path": "card_009.jpg",
+   "items": [
+    "Фермеры=ждут событие"
+   ],
+   "kick": "ОЖИДАНИЕ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 9.22,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Трамп советует, как заключить мир",
+   "struck": "советует",
+   "fix": "А У САМОГО ПРОБЛЕМЫ С ЗАКАЗАМИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "slider",
+  "dur": 9.77,
+  "anim": 9.77,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "ПЛАН НА СЛУЧАЙ УХОДА США",
+   "min": 0.0,
+   "max": 100.0,
+   "low": 0.0,
+   "high": 100.0,
+   "marker_value": 50.0,
+   "marker_display": "50",
+   "seconds": 9.77,
+   "range_label": "От полного присутствия до полного ухода",
+   "caption": "Бройер: готовиться заранее",
+   "source": ""
+  }
+ },
+ {
+  "scene": 58,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.6,
+   "items": [
+    "card_058.jpg",
+    "card_058_2.jpg"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
