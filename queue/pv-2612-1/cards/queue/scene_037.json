@@ -1,0 +1,25 @@
+{
+ "scene": 37,
+ "view": "slider",
+ "dur": 12.5,
+ "anim": 12.5,
+ "tail_zoom": 0.0,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {},
+ "mode": "cli",
+ "script": "build_chart_slider.py",
+ "cfg": {
+  "title": "Прогноз Дениса Штилермана",
+  "min": 1.0,
+  "max": 3.0,
+  "low": 1.0,
+  "high": 3.0,
+  "marker_value": 3.0,
+  "marker_display": "3 года",
+  "seconds": 12.5,
+  "range_label": "РАЗБРОС ОЦЕНОК",
+  "caption": "",
+  "source": ""
+ }
+}
