@@ -1,24 +1,36 @@
 {
  "отпечатки": {
-  "foto/persony/ЗЕЛЕНСКИЙ/03_zelensky_bankova_bunker.jpg": "8a4365f571233b0a0692ae389fb745aa",
-  "kartochki/scene_908.mp4": "73cd7955c5041d5915111c4f1f1e27ee",
-  "kartochki/scene_902.mp4": "9b04bfbe749dfd6855a820f89f4ceecc",
-  "kartochki/scene_903.mp4": "c0a55ffe114ba5c94a167b65cd978694",
-  "kartochki/scene_904.mp4": "d0eac153a6d753d5595cc5c8b25698cc",
-  "kartochki/scene_905.mp4": "8077f7972fa0f8ca5517fbcad6b64d54",
-  "kartochki/scene_906.mp4": "c13f3dc7f46df50849c43cf44d5d7e14",
-  "kartochki/scene_907.mp4": "675469c47fe70f646c68d249859537e3"
+  "foto/persony/СЫРСКИЙ/01_5100x3402.jpg": "bd9782c7c3fc8f9f8e3020cd0a4a2408",
+  "kartochki/scene_002.mp4": "dc7cfef8cb15a71e5d14c3b00e21d5ba",
+  "kartochki/scene_034.mp4": "a3aad881b9593b3ce1058f9519e3d03b",
+  "kartochki/scene_009.mp4": "c81f6a8ca9fea01258237a423afc1e8c",
+  "kartochki/scene_011.mp4": "290de2f2ec19d24089ebbbc50b685c65",
+  "kartochki/scene_031.mp4": "74f60409133c94f8fca59a2988e8c28e",
+  "kartochki/scene_012.mp4": "754aa10d3d45a2c0533bf1f49e758bb4",
+  "kartochki/scene_018.mp4": "7f4554e903ded5cd05c4bb42c5d154bc",
+  "kartochki/scene_019.mp4": "815cb2edb34ef5f3a74017121c375d7e",
+  "kartochki/scene_021.mp4": "19e9c5cfb1fe310a950f3dc44d7f90c5",
+  "kartochki/scene_023.mp4": "c4610e076e2878c462e097be61940320",
+  "kartochki/scene_026.mp4": "4e3f101518229386df88598f906a74f6",
+  "kartochki/scene_027.mp4": "d85248e982f871cae6a00cb8fa93ca0a",
+  "kartochki/scene_030.mp4": "022ceb73d3a24df9545753ba2f0399d2"
  },
  "files": [
-  "foto/persony/ЗЕЛЕНСКИЙ/03_zelensky_bankova_bunker.jpg",
-  "kartochki/scene_908.mp4",
-  "kartochki/scene_902.mp4",
-  "kartochki/scene_903.mp4",
-  "kartochki/scene_904.mp4",
-  "kartochki/scene_905.mp4",
-  "kartochki/scene_906.mp4",
-  "kartochki/scene_907.mp4"
+  "foto/persony/СЫРСКИЙ/01_5100x3402.jpg",
+  "kartochki/scene_002.mp4",
+  "kartochki/scene_034.mp4",
+  "kartochki/scene_009.mp4",
+  "kartochki/scene_011.mp4",
+  "kartochki/scene_031.mp4",
+  "kartochki/scene_012.mp4",
+  "kartochki/scene_018.mp4",
+  "kartochki/scene_019.mp4",
+  "kartochki/scene_021.mp4",
+  "kartochki/scene_023.mp4",
+  "kartochki/scene_026.mp4",
+  "kartochki/scene_027.mp4",
+  "kartochki/scene_030.mp4"
  ],
  "ban": [],
- "ts": "2026-12-21 15:16"
+ "ts": "2026-12-25 18:03"
 }

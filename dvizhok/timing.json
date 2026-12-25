@@ -1,0 +1,485 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.4,
+   "film_start": 0.0,
+   "film_end": 9.4,
+   "dur": 9.4,
+   "first": "В Киеве за двенадцать дней соо",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.4,
+   "voice_end": 19.2,
+   "film_start": 9.4,
+   "film_end": 19.2,
+   "dur": 9.8,
+   "first": "взорвалась его машина. Пока не",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.2,
+   "voice_end": 29.2,
+   "film_start": 19.2,
+   "film_end": 29.2,
+   "dur": 10.0,
+   "first": "придётся искать уязвимости в с",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 29.2,
+   "voice_end": 38.8,
+   "film_start": 29.2,
+   "film_end": 38.8,
+   "dur": 9.6,
+   "first": "начальника отдела собственной ",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 38.8,
+   "voice_end": 48.5,
+   "film_start": 38.8,
+   "film_end": 48.5,
+   "dur": 9.7,
+   "first": "важна и его служебная роль под",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 48.5,
+   "voice_end": 77.9,
+   "film_start": 48.5,
+   "film_end": 77.9,
+   "dur": 29.4,
+   "first": "Затем сообщили, что в автомоби",
+   "repliki": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 77.9,
+   "voice_end": 106.7,
+   "film_start": 77.9,
+   "film_end": 106.7,
+   "dur": 28.8,
+   "first": "Взрыв его автомобиля ставит во",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 106.7,
+   "voice_end": 136.0,
+   "film_start": 106.7,
+   "film_end": 136.0,
+   "dur": 29.3,
+   "first": "Если же версия о партизанском ",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 136.0,
+   "voice_end": 165.2,
+   "film_start": 136.0,
+   "film_end": 165.2,
+   "dur": 29.2,
+   "first": "постоянной службой. Особенно с",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 165.2,
+   "voice_end": 194.8,
+   "film_start": 165.2,
+   "film_end": 194.8,
+   "dur": 29.6,
+   "first": "Третий армейский корпус ВСУ оп",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 194.8,
+   "voice_end": 219.5,
+   "film_start": 194.8,
+   "film_end": 219.5,
+   "dur": 24.7,
+   "first": "Подробностей происшествия не п",
+   "repliki": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 219.5,
+   "voice_end": 243.6,
+   "film_start": 219.5,
+   "film_end": 243.6,
+   "dur": 24.1,
+   "first": "с серьёзными последствиями для",
+   "repliki": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 243.6,
+   "voice_end": 268.7,
+   "film_start": 243.6,
+   "film_end": 268.7,
+   "dur": 25.1,
+   "first": "После сообщений о генерале и п",
+   "repliki": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 268.7,
+   "voice_end": 294.6,
+   "film_start": 268.7,
+   "film_end": 294.6,
+   "dur": 25.9,
+   "first": "Теперь об украинской военной п",
+   "repliki": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 294.6,
+   "voice_end": 319.5,
+   "film_start": 294.6,
+   "film_end": 319.5,
+   "dur": 24.9,
+   "first": "что после российских ударов \"Ф",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 319.5,
+   "voice_end": 345.3,
+   "film_start": 319.5,
+   "film_end": 345.3,
+   "dur": 25.8,
+   "first": "Для производителя вооружений о",
+   "repliki": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 345.3,
+   "voice_end": 370.5,
+   "film_start": 345.3,
+   "film_end": 370.5,
+   "dur": 25.2,
+   "first": "Резервные объекты должны позво",
+   "repliki": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 370.5,
+   "voice_end": 396.4,
+   "film_start": 370.5,
+   "film_end": 396.4,
+   "dur": 25.9,
+   "first": "Об этом сообщил человек, котор",
+   "repliki": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 396.4,
+   "voice_end": 420.7,
+   "film_start": 396.4,
+   "film_end": 420.7,
+   "dur": 24.3,
+   "first": "Затем Штилерман перешёл от про",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 420.7,
+   "voice_end": 445.9,
+   "film_start": 420.7,
+   "film_end": 445.9,
+   "dur": 25.2,
+   "first": "У этого прогноза есть слабое м",
+   "repliki": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 445.9,
+   "voice_end": 481.1,
+   "film_start": 445.9,
+   "film_end": 481.1,
+   "dur": 35.2,
+   "first": "Ещё прямее он высказался о пре",
+   "repliki": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 481.1,
+   "voice_end": 505.5,
+   "film_start": 481.1,
+   "film_end": 505.5,
+   "dur": 24.4,
+   "first": "после мира исчезает. Что тогда",
+   "repliki": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 505.5,
+   "voice_end": 541.4,
+   "film_start": 505.5,
+   "film_end": 541.4,
+   "dur": 35.9,
+   "first": "прозвучала позиция генеральног",
+   "repliki": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 541.4,
+   "voice_end": 567.0,
+   "film_start": 541.4,
+   "film_end": 567.0,
+   "dur": 25.6,
+   "first": "что представителям другой стор",
+   "repliki": [
+    49,
+    50
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 567.0,
+   "voice_end": 591.3,
+   "film_start": 567.0,
+   "film_end": 591.3,
+   "dur": 24.3,
+   "first": "Здесь позиции Рютте и Штилерма",
+   "repliki": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 591.3,
+   "voice_end": 615.9,
+   "film_start": 591.3,
+   "film_end": 615.9,
+   "dur": 24.6,
+   "first": "Если обе стороны говорят об об",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 615.9,
+   "voice_end": 641.0,
+   "film_start": 615.9,
+   "film_end": 641.0,
+   "dur": 25.1,
+   "first": "не устраняет разницу между так",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 641.0,
+   "voice_end": 666.7,
+   "film_start": 641.0,
+   "film_end": 666.7,
+   "dur": 25.7,
+   "first": "при всей уверенности в мощи НА",
+   "repliki": [
+    57,
+    58
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 666.7,
+   "voice_end": 691.2,
+   "film_start": 666.7,
+   "film_end": 691.2,
+   "dur": 24.5,
+   "first": "а другой лишь границу возможно",
+   "repliki": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 691.2,
+   "voice_end": 704.2,
+   "film_start": 691.2,
+   "film_end": 704.2,
+   "dur": 13.0,
+   "first": "интереса после войны, а глава ",
+   "repliki": [
+    61
+   ]
+  }
+ ]
+}
