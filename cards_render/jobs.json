@@ -1,0 +1,256 @@
+[
+ {
+  "scene": 2,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.72,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 8.72,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Напоминают, кто стоит за их спиной",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.72,
+    "role": "Киевские чиновники"
+   }
+  },
+  "kwargs": {
+   "text": "Напоминают, кто стоит за их спиной",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.72,
+   "role": "Киевские чиновники"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "chat_perevod",
+  "card_view": "chat_perevod",
+  "dur": 8.56,
+  "anim": 8.56,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "L|Как служба работает дома",
+    "R|Дела о сотрудничестве с Россией",
+    "L|Какую помощь получает за границей",
+    "R|Технологии и данные партнёров"
+   ],
+   "seconds": 8.56,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 8.32,
+  "anim": 8.32,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.32,
+   "text": "Поддерживаю связь с действующими сотрудниками, включая начальников управлений",
+   "author": "Роман Червинский",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 7.75,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.75,
+   "text": "Начальство спрашивает только число пойманных",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "bars_citat",
+  "card_view": "bars_citat",
+  "dur": 9.11,
+  "anim": 9.11,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Самое неудобное место в деле",
+   "rows": [
+    "Червинский|Переписку иногда ведут сами сотрудники",
+    "Вопрос|Кто предложил работу"
+   ],
+   "seconds": 9.11,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "chain_cards",
+  "card_view": "chain_cards",
+  "dur": 7.64,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.64,
+   "kadry": [
+    "cards/photo/card_012.jpg=Задание выдаёт сама служба",
+    "cards/photo/card_012_2.jpg=Выполненное задание предъявляют как преступление"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 3.0,
+   "accent": "Отставка генерала",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "schetchik_deneg",
+  "card_view": "schetchik_deneg",
+  "dur": 7.44,
+  "anim": 7.44,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Денежное содержание в месяц",
+   "kick": "Что терял генерал",
+   "value": "102 000 гривен",
+   "seconds": 7.44,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.2,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 8.2,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Упомянул Малюка и Михаила Фёдорова",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.2,
+    "role": "Иван Лукашевич"
+   }
+  },
+  "kwargs": {
+   "text": "Упомянул Малюка и Михаила Фёдорова",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.2,
+   "role": "Иван Лукашевич"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "bylo_stalo",
+  "card_view": "bylo_stalo",
+  "dur": 8.37,
+  "anim": 8.37,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "seconds": 8.37,
+   "top": {
+    "text": "Проекты шли",
+    "source": "До отставки"
+   },
+   "bottom": {
+    "text": "Проекты остановлены",
+    "source": "После отставки"
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "kalendar",
+  "card_view": "kalendar",
+  "dur": 8.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.48,
+   "accent": "Кто верит службе",
+   "kick": "Источник помощи",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 3.0,
+   "accent": "Цена откровений",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 9.6,
+  "anim": 9.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.6,
+   "text": "Цена откровений измеряется доверием украинцев к службе",
+   "kick": "Чем платят за интервью",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
