@@ -1,0 +1,17 @@
+{
+ "scene": 35,
+ "view": "schetchik_deneg",
+ "card_view": "schetchik_deneg",
+ "dur": 7.44,
+ "anim": 7.44,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Денежное содержание в месяц",
+  "kick": "Что терял генерал",
+  "value": "102 000 гривен",
+  "seconds": 7.44,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

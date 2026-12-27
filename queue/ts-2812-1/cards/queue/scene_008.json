@@ -1,0 +1,16 @@
+{
+ "scene": 8,
+ "view": "poisk_naydeno",
+ "card_view": "poisk_naydeno",
+ "dur": 7.75,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.75,
+  "text": "Начальство спрашивает только число пойманных",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
