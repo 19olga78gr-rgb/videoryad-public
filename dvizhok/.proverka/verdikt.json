@@ -1,18 +1,1 @@
-{
- "отпечатки": {
-  "kadry/r_007.jpg": "379d2afc66a56fdd4589d95b2b4dd64b",
-  "kadry/r_013.jpg": "bce81977df043a300d5bd828edf61ee7",
-  "kartochki/scene_017.mp4": "4892a5637ceeb67aae902ed5152536cf",
-  "kadry/r_002.mp4": "ca73a3edc3f739d3a98723e8bcb2c613",
-  "kadry/r_039.jpg": "34326e318dfb75e98c7f6314aaa8612f",
-  "kadry/r_029.jpg": "f387dcc1a72ccf0ac0ab9a558b633e50",
-  "kadry/r_003.mp4": "85b35680e6b3067c961ac94d8978b36f",
-  "kadry/r_009.mp4": "ccdf5bacf0e07b21e0aa68a757c7a582",
-  "kadry/r_011.mp4": "dc88653176c95c6044a0eb68d7353442",
-  "kadry/r_012.mp4": "1830805065610117e2e54055c3f7dac7",
-  "kartochki/scene_020.mp4": "1ad0a8b7e9fb326d3cac35095cfba0d3",
-  "kadry/r_014.mp4": "eb225adfc57c573aa5719a95473cd1e1"
- },
- "bad": [],
- "ts": "2026-12-27 13:18"
-}
+{"отпечатки": {"kadry/r_007.jpg": "379d2afc66a56fdd4589d95b2b4dd64b", "kadry/r_013.jpg": "bce81977df043a300d5bd828edf61ee7", "kartochki/scene_017.mp4": "4892a5637ceeb67aae902ed5152536cf", "kadry/r_002.mp4": "ca73a3edc3f739d3a98723e8bcb2c613", "kadry/r_039.jpg": "34326e318dfb75e98c7f6314aaa8612f", "kadry/r_029.jpg": "f387dcc1a72ccf0ac0ab9a558b633e50", "kadry/r_003.mp4": "85b35680e6b3067c961ac94d8978b36f", "kadry/r_009.mp4": "ccdf5bacf0e07b21e0aa68a757c7a582", "kadry/r_011.mp4": "dc88653176c95c6044a0eb68d7353442", "kadry/r_012.mp4": "1830805065610117e2e54055c3f7dac7", "kartochki/scene_020.mp4": "1ad0a8b7e9fb326d3cac35095cfba0d3", "kadry/r_014.mp4": "eb225adfc57c573aa5719a95473cd1e1"}, "bad": [], "ts": "2026-12-27 13:27"}
