@@ -1,0 +1,15 @@
+{
+ "scene": 36,
+ "view": "kontrast_shrift",
+ "card_view": "kontrast_shrift",
+ "dur": 7.89,
+ "anim": 7.89,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Лукашевич счёл расходом за счёт налогоплательщиков",
+  "seconds": 7.89,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
