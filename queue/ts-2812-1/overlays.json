@@ -1,0 +1,79 @@
+{
+ "anchor": "top",
+ "4": {
+  "text": {
+   "words": "ОТКРОВЕННЫ ВСЕ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "13": {
+  "text": {
+   "words": "ПОХОЖЕ НА РЫБАЛКУ",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "23": {
+  "sound": "shtamp",
+  "at": 1.5
+ },
+ "29": {
+  "text": {
+   "words": "СИСТЕМА ПОДЧИНЕНИЯ",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "34": {
+  "text": {
+   "words": "ПОСЛЕ УХОДА МАЛЮКА",
+   "color": "orange",
+   "pos": "ml"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "47": {
+  "text": {
+   "words": "НАЗВАН И ПРЕМЬЕР",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "59": {
+  "text": {
+   "words": "ПОДСТРОЕННЫЕ ДЕЛА",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "70": {
+  "text": {
+   "words": "ЧЕМ ГРОМЧЕ",
+   "color": "green",
+   "pos": "mc"
+  },
+  "sound": "shtamp",
+  "at": 1.5
+ },
+ "44": {
+  "text": {
+   "words": "ЧЕРЕЗ НЕДЕЛЮ",
+   "color": "white",
+   "pos": "mr"
+  },
+  "sound": "shtamp",
+  "at": 1.5
+ }
+}
