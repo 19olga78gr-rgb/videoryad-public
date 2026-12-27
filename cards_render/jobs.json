@@ -1,0 +1,198 @@
+[
+ {
+  "scene": 2,
+  "view": "tri_fakta_kaskad",
+  "card_view": "tri_fakta_kaskad",
+  "dur": 9.85,
+  "anim": 9.85,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "Претензии к самой службе",
+    "Названы иностранные руководители",
+    "Неудобный разговор для Киева"
+   ],
+   "seconds": 9.85,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.55,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 9.55,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Он ссылается на общение с действующими",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 9.55
+   }
+  },
+  "kwargs": {
+   "text": "Он ссылается на общение с действующими",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.55
+  }
+ },
+ {
+  "scene": 5,
+  "view": "sto_chelovek",
+  "card_view": "sto_chelovek",
+  "dur": 9.8,
+  "anim": 9.8,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "value": "80",
+   "seconds": 9.8,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 9.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "сфотографировать технику или отправить сведения",
+   "words": [
+    "ИЛИ"
+   ],
+   "sheets": [
+    "сфотографировать технику или",
+    "После выполнения поручения"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.68,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "tsitata_slova",
+  "card_view": "tsitata_slova",
+  "dur": 11.84,
+  "anim": 11.84,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Сами имитируют преступления, сами их совершают, сами задерживают",
+   "author": "Роман Червинский",
+   "seconds": 11.84,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "protiv",
+  "card_view": "protiv",
+  "dur": 10.4,
+  "anim": 10.4,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "title": "Версия против версии",
+   "seconds": 10.4,
+   "top": {
+    "text": "СБУ не предлагает сомнительных заданий",
+    "source": "СБУ, лето 2026"
+   },
+   "bottom": {
+    "text": "Десятки попыток вербовки за полугодие",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "kontrast_shrift",
+  "card_view": "kontrast_shrift",
+  "dur": 9.26,
+  "anim": 9.26,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "СБУ уверяла: сотрудники не предлагают сомнительных заданий",
+   "seconds": 9.26,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "beydzh",
+  "card_view": "beydzh",
+  "dur": 11.95,
+  "anim": 11.95,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Для оппозиционного мэра это означает спорить с президентом, зная, что интерес к нему проявляет подчинённая тому же президенту служба",
+   "seconds": 11.95,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "barrel_cena",
+  "card_view": "barrel_cena",
+  "dur": 10.86,
+  "anim": 10.86,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "и других участников известных операций: намеченные проекты перестали двигаться",
+   "rows": [
+    "и других участников известных операций",
+    "намеченные проекты перестали двигаться",
+    "Его месячное жалованье составляло сто две тысячи гривен"
+   ],
+   "seconds": 10.86,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "dva_slova_razlom",
+  "card_view": "dva_slova_razlom",
+  "dur": 11.9,
+  "anim": 11.9,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Доверие против отчётности",
+   "seconds": 11.9,
+   "top": {
+    "text": "",
+    "source": ""
+   },
+   "bottom": {
+    "text": "",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
