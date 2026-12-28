@@ -1,0 +1,24 @@
+{
+ "scene": 19,
+ "view": "stena_ulik",
+ "card_view": "stena_ulik",
+ "dur": 9.23,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 9.23,
+  "items": [
+   "cards/photo/card_019.jpg=В Германии Создана Рабочая Г",
+   "cards/photo/card_019_2.jpg=В Германии Создана Рабочая Г",
+   "cards/photo/card_019_3.jpg=Die Welt Германия Готовится",
+   "cards/photo/card_019_4.jpg=Die Welt Германия Готовится",
+   "cards/photo/card_019_5.jpg=Die Welt Германия Готовится",
+   "cards/photo/card_019_6.jpg=Die Welt Германия Готовится"
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_019.jpg"
+ }
+}
