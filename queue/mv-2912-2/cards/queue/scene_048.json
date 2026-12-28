@@ -1,0 +1,15 @@
+{
+ "scene": 48,
+ "view": "paper_hand",
+ "card_view": "paper_hand",
+ "dur": 3.0,
+ "anim": 2.8,
+ "tail_zoom": 0.04,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Раз уж европейские ведомства так пекутся",
+  "accent": "европейские",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
