@@ -1,89 +1,505 @@
 [
  {
-  "scene": 5,
-  "view": "paper_typed",
-  "card_view": "paper_typed",
-  "dur": 8.3,
-  "anim": 2.8,
-  "tail_zoom": 0.04,
+  "scene": 6,
+  "view": "srochno_plashka",
+  "card_view": "srochno_plashka",
+  "dur": 7.6,
+  "anim": 7.6,
+  "tail_zoom": 0.0,
   "watermark": "МАТРИЦА ВЛАСТИ",
   "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "Министр внутренних дел Беларуси Иван Кубраков на днях доложил",
+   "text": "Внутренние войска развёрнуты по всей границе с Украиной",
+   "kick": "БЕЛАРУСЬ",
+   "seconds": 7.6,
    "watermark": "МАТРИЦА ВЛАСТИ",
-   "fon": "fon_005.jpg"
+   "fon": "fon_006.jpg"
   }
  },
  {
-  "scene": 45,
-  "view": "publikaciya",
-  "card_view": "publikaciya",
+  "scene": 10,
+  "view": "tsitata_slova",
+  "card_view": "tsitata_slova",
+  "dur": 7.8,
+  "anim": 7.8,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Мы ничего не боимся, но мы должны быть готовы ко всему",
+   "author": "министр внутренних дел Беларуси",
+   "seconds": 7.8,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_010.jpg"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "zagolovok_izdaniya",
+  "card_view": "zagolovok_izdaniya",
+  "dur": 7.7,
+  "anim": 7.7,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "2027 год будет тяжёлым и нервным",
+   "seconds": 7.7,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_014.jpg"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "shtamp_sekretno",
+  "card_view": "shtamp_sekretno",
+  "dur": 9.23,
+  "anim": 9.23,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Служба внешней разведки России заявила, что Польша и Румыния втянуты в украинский конфликт",
+   "seconds": 9.23,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_018.jpg"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "siluety_i_vopros",
+  "card_view": "siluety_i_vopros",
+  "dur": 9.23,
+  "anim": 9.23,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Насколько опаснее станет от размещения военной инфраструктуры?",
+   "rows": [
+    "Варшава",
+    "Бухарест",
+    "НАТО"
+   ],
+   "seconds": 9.23,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_025.jpg"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "punkt_dogovora",
+  "card_view": "punkt_dogovora",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Проект приказа МВД Литвы",
+   "rows": [
+    "МАРШРУТ|только по утверждённому пути",
+    "КОНТРОЛЬ|весь путь"
+   ],
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_027.jpg"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "marshrut_evakuacii",
+  "card_view": "marshrut_evakuacii",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Маршрут от Литвы в Калининград",
+   "tochki": [
+    "Калининград=54.7,20.5"
+   ],
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_028.jpg"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "schet_na_oplatu",
+  "card_view": "schet_na_oplatu",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Штрафы за нарушение маршрута",
+   "rows": [
+    "ПЕРВЫЙ СЛУЧАЙ|700 €",
+    "ПОВТОРНЫЙ|1300 €"
+   ],
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_032.jpg"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "tri_stolbika",
+  "card_view": "tri_stolbika",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "ГРАЖДАН РФ|79591",
+    "ЗА ГОД|2025"
+   ],
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_034.jpg"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 8.62,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.62,
+   "items": [
+    "Граждан РФ ежегодно=79 тысяч",
+    "Штраф за нарушение=до 1300 €"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_036.jpg"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "zastavka",
+  "card_view": "zastavka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 3.0,
+   "accent": "РОССИЯНЕ В ЕВРОПЕ",
+   "kick": "ДАЛЕЕ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_038.jpg"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "aerodrom_tochki",
+  "card_view": "aerodrom_tochki",
   "dur": 9.07,
   "anim": 9.07,
   "tail_zoom": 0.0,
   "watermark": "МАТРИЦА ВЛАСТИ",
   "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "Повестки по сведениям проекта приходили всем",
-   "author": "проект",
+   "text": "Финляндия: билет в один конец",
+   "accent": "Финляндия",
+   "tochki": [
+    "Финляндия=60.317,24.963"
+   ],
    "seconds": 9.07,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_039.jpg"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "nota_podpis",
+  "card_view": "nota_podpis",
+  "dur": 9.08,
+  "anim": 9.08,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Проект Идите лесом: отказ в убежище",
+   "seconds": 9.08,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_040.jpg"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "gazeta_shapka",
+  "card_view": "gazeta_shapka",
+  "dur": 9.07,
+  "anim": 9.07,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Офицер запаса под угрозой высылки из Польши",
+   "author": "2026",
+   "source": "Идите лесом",
+   "seconds": 9.07,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_041.jpg"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 8.95,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.95,
+   "text": "ПОВЕСТКА",
+   "accent": "ВЫСЫЛКА",
    "watermark": "МАТРИЦА ВЛАСТИ",
    "fon": "fon_045.jpg"
   }
  },
  {
-  "scene": 47,
-  "view": "front_sdvig",
-  "card_view": "front_sdvig",
-  "dur": 9.07,
-  "anim": 9.07,
+  "scene": 46,
+  "view": "obeshchali_sdelali",
+  "card_view": "obeshchali_sdelali",
+  "dur": 8.95,
+  "anim": 8.95,
   "tail_zoom": 0.0,
   "watermark": "МАТРИЦА ВЛАСТИ",
   "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "Беседа завершилась посадкой в самолёт",
    "rows": [
-    "РЕШЕНИЕ|ПОСАДКА"
+    "ПОДДЕРЖКА ОТКАЗАВШИХСЯ|нет"
    ],
-   "seconds": 9.07,
+   "seconds": 8.95,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_046.jpg"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "pesochnye_chasy",
+  "card_view": "pesochnye_chasy",
+  "dur": 8.95,
+  "anim": 8.95,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "rows": [
+    "Ожидание|судьбы",
+    "Неизвестность|ждёт"
+   ],
+   "seconds": 8.95,
    "watermark": "МАТРИЦА ВЛАСТИ",
    "fon": "fon_047.jpg"
   }
  },
  {
-  "scene": 49,
-  "view": "dve_strany_cifry",
-  "card_view": "dve_strany_cifry",
-  "dur": 8.87,
-  "anim": 8.87,
+  "scene": 48,
+  "view": "beydzh",
+  "card_view": "beydzh",
+  "dur": 3.0,
+  "anim": 3.0,
   "tail_zoom": 0.0,
   "watermark": "МАТРИЦА ВЛАСТИ",
   "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "Уолл стрит джорнэл посчитало происшествия",
-   "rows": [
-    "США|43"
-   ],
-   "seconds": 8.87,
+   "text": "Тревога о безопасности — тема для проверки фактами",
+   "seconds": 3.0,
    "watermark": "МАТРИЦА ВЛАСТИ",
-   "fon": "fon_049.jpg"
+   "fon": "fon_048.jpg"
   }
  },
  {
-  "scene": 53,
-  "view": "quote",
-  "card_view": "quote",
+  "scene": 49,
+  "view": "badge",
+  "card_view": "badge",
   "dur": 8.87,
   "anim": 2.6,
   "tail_zoom": 0.045,
   "watermark": "МАТРИЦА ВЛАСТИ",
   "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "Выбор ночных часов расчётом ущерба побольше",
-   "kick": "НОЧНАЯ АТАКА",
-   "title": "Агент ФБР объясняет",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.87,
+   "accent": "43 случая",
+   "kick": "WSJ · 2026",
    "watermark": "МАТРИЦА ВЛАСТИ",
-   "fon": "fon_053.jpg"
+   "fon": "fon_049.jpg"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "golos_iz_trubki",
+  "card_view": "golos_iz_trubki",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Как этот курс выглядит с московской стороны трубки",
+   "seconds": 3.0,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_059.jpg"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 8.47,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "От разговора с Западом Москва не бегает",
+   "kick": "МИД РОССИИ",
+   "title": "ЛАВРОВ ОТВЕТИЛ ЗАРУБИНУ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_060.jpg"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "kavychki_krupno",
+  "card_view": "kavychki_krupno",
+  "dur": 8.47,
+  "anim": 8.47,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "К стоп-крану никто не тянется",
+   "seconds": 8.47,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_066.jpg"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "mashinka",
+  "card_view": "mashinka",
+  "dur": 8.22,
+  "anim": 8.22,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Лондон изучит выдачу Киеву второго кредита",
+   "author": "ЭНДИ БЁРНЕМ",
+   "seconds": 8.22,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_069.jpg"
+  }
+ },
+ {
+  "scene": 73,
+  "view": "stopka_kupyur",
+  "card_view": "stopka_kupyur",
+  "dur": 8.22,
+  "anim": 8.22,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Млрд £ · закупка ракет ПВО",
+   "value": "2.26",
+   "seconds": 8.22,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_073.jpg"
+  }
+ },
+ {
+  "scene": 77,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.0,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 3.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Бизнес выигрывает от продолжения войны",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 3.0,
+    "role": "ПРЕМЬЕР-МИНИСТР СЛОВАКИИ",
+    "fon": "fon_077.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Бизнес выигрывает от продолжения войны",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 3.0,
+   "role": "ПРЕМЬЕР-МИНИСТР СЛОВАКИИ",
+   "fon": "fon_077.jpg"
+  }
+ },
+ {
+  "scene": 79,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 7.68,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 7.68,
+   "photo": "scene_079.jpg",
+   "text": "Эта война будет идти до тех пор, пока бизнес побеждает интересы людей",
+   "author": "Роберт Фицо",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_079.jpg"
+  }
+ },
+ {
+  "scene": 81,
+  "view": "protiv",
+  "card_view": "protiv",
+  "dur": 7.68,
+  "anim": 7.68,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "title": "Позиция Словакии",
+   "seconds": 7.68,
+   "top": {
+    "text": "Помогать энергетике",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Не участвовать в кредитах",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_081.jpg"
   }
  }
 ]
