@@ -1,0 +1,38 @@
+[
+ {
+  "scene": 28,
+  "view": "marshrut_evakuacii",
+  "card_view": "marshrut_evakuacii",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Маршрут от Литвы в Калининград",
+   "tochki": [
+    "Калининград=54.7,20.5"
+   ],
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_028.jpg"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "schetchik_prosmotrov",
+  "card_view": "schetchik_prosmotrov",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Граждан РФ транзитом за 2025 год",
+   "value": "79591",
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_034.jpg"
+  }
+ }
+]
