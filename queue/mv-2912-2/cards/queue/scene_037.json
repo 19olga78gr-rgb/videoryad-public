@@ -1,0 +1,17 @@
+{
+ "scene": 37,
+ "view": "otbivka",
+ "card_view": "otbivka",
+ "dur": 8.62,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.62,
+  "accent": "Проблемы водителей на маршруте",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_037.jpg"
+ }
+}
