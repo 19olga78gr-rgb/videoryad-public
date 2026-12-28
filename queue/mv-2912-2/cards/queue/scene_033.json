@@ -1,0 +1,20 @@
+{
+ "scene": 33,
+ "view": "stol_predmeta",
+ "card_view": "stol_predmeta",
+ "dur": 8.62,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.62,
+  "sobytiya": [
+   "Схема движения",
+   "Секундомер"
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_033.jpg"
+ }
+}
