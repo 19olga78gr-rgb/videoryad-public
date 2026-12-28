@@ -3,37 +3,41 @@
  "repliki": [
   {
    "replika": 1,
+   "net_personazha_pervym": true,
    "start": 0.0,
    "text": "Ну и что же такое разглядели в Минске? Белорусские власти принялись укреплять охрану государственной границы. Не одного участка,",
-   "material": "kadry/r_001.jpg",
+   "material": null,
    "sushchestvitelnye": [
     {
-     "slovo": "Ну",
-     "tip": "person",
-     "kto": "Обозреватель",
-     "gde": "новостной комментарий",
-     "file": "dossier/XU_kraine_105443__cut_bottom16.mp4"
+     "slovo": "Минске",
+     "tip": "object",
+     "chto": "режим безопасности на границах",
+     "file": "kartochki/scene_007.mp4"
     },
     {
-     "slovo": "Белорусские",
+     "slovo": "укреплять",
+     "tip": "place",
+     "strany": [
+      "Беларусь"
+     ],
+     "goroda": [
+      "Минск"
+     ],
+     "yarlyk": "белорусские власти"
+    },
+    {
+     "slovo": "одного",
      "tip": "object",
-     "chto": "кадр об усилении охраны белорусской границы",
+     "chto": "герб и флаг Беларуси",
      "gde": "Беларусь",
      "file": "kadry/r_001.jpg"
-    },
-    {
-     "slovo": "государственной",
-     "tip": "object",
-     "chto": "видеокадр у границы",
-     "gde": "Беларусь",
-     "file": "kadry/r_002.jpg"
     }
    ],
    "udar": {
-    "slovo": "Минске?",
-    "tekst": "ЧТО РАЗГЛЯДЕЛИ",
+    "slovo": "границы",
+    "tekst": "РЕЖИМ БЕЗОПАСНОСТИ",
     "vid": "slam_white",
-    "mesto": "center"
+    "mesto": "top"
    }
   },
   {
@@ -44,10 +48,13 @@
    "sushchestvitelnye": [
     {
      "slovo": "где",
-     "tip": "object",
-     "chto": "видеокадр новостного комментария",
-     "gde": "Беларусь",
-     "file": "dossier/XU_kraine_105530.mp4"
+     "tip": "place",
+     "strany": [
+      "Беларусь"
+     ],
+     "goroda": [],
+     "yarlyk": "по всей границе",
+     "file": "kartochki/scene_033.mp4"
     },
     {
      "slovo": "поясняют,",
@@ -56,8 +63,8 @@
       "Беларусь"
      ],
      "goroda": [],
-     "yarlyk": "по кругу",
-     "file": "kartochki/scene_007.mp4"
+     "yarlyk": "по всей границе",
+     "file": "kartochki/scene_057.mp4"
     },
     {
      "slovo": "тревоги,",
@@ -70,8 +77,8 @@
     }
    ],
    "udar": {
-    "slovo": "всех",
-    "tekst": "ВСЕХ СРАЗУ",
+    "slovo": "поясняют,",
+    "tekst": "ЛОГИКА ПОЛУЧАЕТСЯ",
     "vid": "slam_red",
     "mesto": "center"
    }
@@ -124,10 +131,14 @@
    "sushchestvitelnye": [
     {
      "slovo": "ради",
-     "tip": "object",
-     "chto": "фотография новостного обозревателя",
-     "gde": "новостной комментарий",
-     "file": "dossier/OstashkoNews_232182.jpg"
+     "tip": "place",
+     "strany": [
+      "Украина",
+      "Украина"
+     ],
+     "goroda": [],
+     "yarlyk": "в европейских странах",
+     "file": "kartochki/scene_004.mp4"
     },
     {
      "slovo": "почему",
