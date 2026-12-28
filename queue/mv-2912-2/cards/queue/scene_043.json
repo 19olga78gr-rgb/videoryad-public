@@ -1,0 +1,22 @@
+{
+ "scene": 43,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 9.07,
+ "anim": 9.07,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "photo": "cards/photo/card_043.jpg",
+  "rows": [
+   "факт"
+  ],
+  "caption": "говорят о риске, что оба окажутся на фронте",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 9.075,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
