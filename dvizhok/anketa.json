@@ -24,9 +24,9 @@
     {
      "slovo": "государственной",
      "tip": "object",
-     "chto": "наблюдение у границы",
+     "chto": "видеокадр у границы",
      "gde": "Беларусь",
-     "file": "dossier/nabludatels_68832.jpg"
+     "file": "kadry/r_002.jpg"
     }
    ],
    "udar": {
@@ -99,7 +99,7 @@
      "tip": "object",
      "chto": "видеокадр о положении у границы",
      "gde": "Беларусь",
-     "file": "dossier/rezident_ua_31380.mp4"
+     "file": "kartochki/scene_010.mp4"
     },
     {
      "slovo": "известно",
@@ -110,7 +110,7 @@
     }
    ],
    "udar": {
-    "slovo": "войска",
+    "slovo": "Предпосылок",
     "tekst": "ВНУТРЕННИЕ ВОЙСКА",
     "vid": "slam_white",
     "mesto": "center"

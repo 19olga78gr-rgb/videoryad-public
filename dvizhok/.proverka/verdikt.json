@@ -2,17 +2,15 @@
  "отпечатки": {
   "dossier/XU_kraine_105443__cut_bottom16.mp4": "3bee96f0bba6f99de4ea346359d7c58b",
   "kadry/r_001.jpg": "3932814bf1ae13bd884fe5a333f0b978",
-  "dossier/nabludatels_68832.jpg": "45c373cd966ecb2e40a652f1341297ee",
+  "kadry/r_002.jpg": "d2707e800aad2ba035895a93ecbf9330",
   "dossier/XU_kraine_105530.mp4": "8d57ee7103158366c38124cc62a8f1e0",
   "kartochki/scene_007.mp4": "00a6745051195a3da87fab1617cf681e",
   "kartochki/scene_011.mp4": "b1287dd6b7c18c582e0b6dd77bba9315",
-  "dossier/rezident_ua_31380.mp4": "5d1e950ab079bf54d46e98cf632ee1c5",
+  "kartochki/scene_010.mp4": "3347aaf4046b47bbea6ad5a9f6dcdb3f",
   "kartochki/scene_019.mp4": "0be82b61558e5cce0e129d98b6b999da",
   "dossier/OstashkoNews_232182.jpg": "1c09f2bcfab7a130f7ebe8b351682282",
   "kartochki/scene_018.mp4": "0c383dfd268aeb17e38d57f3827ff643"
  },
- "bad": [
-  "rezident_ua_31380.mp4"
- ],
- "ts": "2026-12-28 13:18"
+ "bad": [],
+ "ts": "2026-12-28 14:27"
 }
