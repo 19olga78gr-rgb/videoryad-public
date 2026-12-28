@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 28,
+  "view": "publikaciya",
+  "card_view": "publikaciya",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Россиян обяжут двигаться строго по утверждённым маршрутам",
+   "author": "МВД Литвы",
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_028.jpg"
+  }
+ }
+]
