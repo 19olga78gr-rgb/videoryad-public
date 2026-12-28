@@ -1,0 +1,16 @@
+{
+ "scene": 50,
+ "view": "badge",
+ "card_view": "badge",
+ "dur": 8.87,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.87,
+  "accent": "РОССИЮ",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
