@@ -1,0 +1,24 @@
+{
+ "scene": 81,
+ "view": "protiv",
+ "card_view": "protiv",
+ "dur": 7.68,
+ "anim": 7.68,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "title": "Позиция Словакии",
+  "seconds": 7.68,
+  "top": {
+   "text": "Помогать энергетике",
+   "source": ""
+  },
+  "bottom": {
+   "text": "Не участвовать в кредитах",
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_081.jpg"
+ }
+}

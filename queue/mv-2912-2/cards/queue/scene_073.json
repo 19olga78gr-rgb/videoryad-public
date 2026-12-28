@@ -1,0 +1,17 @@
+{
+ "scene": 73,
+ "view": "stopka_kupyur",
+ "card_view": "stopka_kupyur",
+ "dur": 8.22,
+ "anim": 8.22,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Млрд £ · закупка ракет ПВО",
+  "value": "2.26",
+  "seconds": 8.22,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_073.jpg"
+ }
+}

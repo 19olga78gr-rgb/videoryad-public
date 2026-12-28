@@ -1,0 +1,17 @@
+{
+ "scene": 60,
+ "view": "quote",
+ "card_view": "quote",
+ "dur": 8.47,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "От разговора с Западом Москва не бегает",
+  "kick": "МИД РОССИИ",
+  "title": "ЛАВРОВ ОТВЕТИЛ ЗАРУБИНУ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_060.jpg"
+ }
+}

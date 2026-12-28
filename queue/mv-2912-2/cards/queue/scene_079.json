@@ -1,0 +1,19 @@
+{
+ "scene": 79,
+ "view": "portret_quote",
+ "card_view": "portret_quote",
+ "dur": 7.68,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 7.68,
+  "photo": "Robert Fico",
+  "text": "Эта война будет идти до тех пор, пока бизнес побеждает интересы людей",
+  "author": "Роберт Фицо",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_079.jpg"
+ }
+}

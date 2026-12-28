@@ -1,0 +1,16 @@
+{
+ "scene": 40,
+ "view": "nota_podpis",
+ "card_view": "nota_podpis",
+ "dur": 9.08,
+ "anim": 9.08,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Проект Идите лесом: отказ в убежище",
+  "seconds": 9.08,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_040.jpg"
+ }
+}

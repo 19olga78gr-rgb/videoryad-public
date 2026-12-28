@@ -1,0 +1,16 @@
+{
+ "scene": 18,
+ "view": "shtamp_sekretno",
+ "card_view": "shtamp_sekretno",
+ "dur": 9.23,
+ "anim": 9.23,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Служба внешней разведки России заявила, что Польша и Румыния втянуты в украинский конфликт",
+  "seconds": 9.23,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_018.jpg"
+ }
+}

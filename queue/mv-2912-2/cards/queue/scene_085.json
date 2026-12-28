@@ -1,0 +1,29 @@
+{
+ "scene": 85,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 7.68,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 7.68,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Дальше — денежный расчёт войны",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 7.68,
+   "fon": "cards/photo/fon_085.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "Дальше — денежный расчёт войны",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 7.68,
+  "fon": "cards/photo/fon_085.jpg"
+ }
+}

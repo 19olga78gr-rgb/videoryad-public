@@ -1,0 +1,17 @@
+{
+ "scene": 10,
+ "view": "tsitata_slova",
+ "card_view": "tsitata_slova",
+ "dur": 7.8,
+ "anim": 7.8,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Мы ничего не боимся, но мы должны быть готовы ко всему",
+  "author": "министр внутренних дел Беларуси",
+  "seconds": 7.8,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_010.jpg"
+ }
+}

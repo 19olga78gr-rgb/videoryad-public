@@ -1,0 +1,18 @@
+{
+ "scene": 46,
+ "view": "obeshchali_sdelali",
+ "card_view": "obeshchali_sdelali",
+ "dur": 8.95,
+ "anim": 8.95,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "rows": [
+   "ПОДДЕРЖКА ОТКАЗАВШИХСЯ|нет"
+  ],
+  "seconds": 8.95,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_046.jpg"
+ }
+}

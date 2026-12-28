@@ -1,0 +1,20 @@
+{
+ "scene": 36,
+ "view": "stroki_faktov",
+ "card_view": "stroki_faktov",
+ "dur": 8.62,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.62,
+  "items": [
+   "Граждан РФ ежегодно=79 тысяч",
+   "Штраф за нарушение=до 1300 €"
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_036.jpg"
+ }
+}
