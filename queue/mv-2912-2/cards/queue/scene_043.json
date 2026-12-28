@@ -1,0 +1,17 @@
+{
+ "scene": 43,
+ "view": "otbivka",
+ "card_view": "otbivka",
+ "dur": 9.07,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 9.07,
+  "accent": "Четыре случая депортации",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_043.jpg"
+ }
+}
