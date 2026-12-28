@@ -1,0 +1,15 @@
+{
+ "scene": 72,
+ "view": "citata_na_blanke",
+ "card_view": "citata_na_blanke",
+ "dur": 8.22,
+ "anim": 8.22,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "По линии Группы семи Великобритания уже выдала Украине два миллиарда двести шестьдесят миллионов",
+  "seconds": 8.22,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
