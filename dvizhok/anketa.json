@@ -10,10 +10,10 @@
    "sushchestvitelnye": [
     {
      "slovo": "Минске",
-     "tip": "person",
-     "kto": "Александр Лукашенко",
-     "gde": "президент Беларуси",
-     "file": "foto/persony/ЛУКАШЕНКО/лукашенко3.png"
+     "tip": "object",
+     "gde": "Минск",
+     "file": "foto/persony/ЛУКАШЕНКО/minsk_gerb_dec2026.jpg",
+     "chto": "герб Беларуси на фасаде, Минск, декабрь 2026"
     },
     {
      "slovo": "укреплять",

@@ -1,17 +1,17 @@
 {
  "отпечатки": {
-  "foto/persony/ЛУКАШЕНКО/лукашенко3.png": "c38ce958b750087ac9f1c14a57188005",
+  "foto/persony/ЛУКАШЕНКО/minsk_gerb_dec2026.jpg": "f02877928ae424cdf20c5887ac307eed",
   "kadry/r_001.jpg": "3932814bf1ae13bd884fe5a333f0b978",
   "kartochki/scene_033.mp4": "8dad69b84e9fbb3f33963af2afc7fefc",
   "kartochki/scene_057.mp4": "67478f8e6c14bfc2cbb6d6e345e0b50a",
   "kartochki/scene_011.mp4": "b1287dd6b7c18c582e0b6dd77bba9315",
-  "kartochki/scene_010.mp4": "3347aaf4046b47bbea6ad5a9f6dcdb3f",
-  "kartochki/scene_019.mp4": "0be82b61558e5cce0e129d98b6b999da",
+  "kartochki/scene_010.mp4": "3b06a44b3d67c6190db93fa2c414585c",
+  "kartochki/scene_019.mp4": "faadf8c10dc78c0895bfee2e54f4b1e7",
   "kartochki/scene_004.mp4": "2da7cf1e7173de1bd6813c4824a14972",
-  "kartochki/scene_018.mp4": "0c383dfd268aeb17e38d57f3827ff643"
+  "kartochki/scene_018.mp4": "4228425bf1c2b7b2051c3d6286721015"
  },
  "files": [
-  "foto/persony/ЛУКАШЕНКО/лукашенко3.png",
+  "foto/persony/ЛУКАШЕНКО/minsk_gerb_dec2026.jpg",
   "kadry/r_001.jpg",
   "kartochki/scene_033.mp4",
   "kartochki/scene_057.mp4",
@@ -22,5 +22,5 @@
   "kartochki/scene_018.mp4"
  ],
  "ban": [],
- "ts": "2026-12-28 16:54"
+ "ts": "2026-12-28 22:55"
 }
