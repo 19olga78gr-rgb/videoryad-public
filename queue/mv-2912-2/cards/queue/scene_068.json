@@ -1,0 +1,17 @@
+{
+ "scene": 68,
+ "view": "otbivka",
+ "card_view": "otbivka",
+ "dur": 3.0,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 3.0,
+  "accent": "Ещё два события",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_068.jpg"
+ }
+}

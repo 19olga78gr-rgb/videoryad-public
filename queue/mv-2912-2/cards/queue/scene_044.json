@@ -1,0 +1,19 @@
+{
+ "scene": 44,
+ "view": "dosye_shtamp",
+ "card_view": "dosye_shtamp",
+ "dur": 9.08,
+ "anim": 9.08,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "stamp": "ПОВЕСТКИ ВЫПИСАНЫ",
+  "rows": [
+   "Суть|не раскрывают",
+   "Повестки|уже выписаны"
+  ],
+  "seconds": 9.08,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
