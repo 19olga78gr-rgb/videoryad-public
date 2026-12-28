@@ -1,1 +1,18 @@
-{"отпечатки": {"kadry/r_007.jpg": "379d2afc66a56fdd4589d95b2b4dd64b", "kadry/r_013.jpg": "bce81977df043a300d5bd828edf61ee7", "kartochki/scene_017.mp4": "4892a5637ceeb67aae902ed5152536cf", "kadry/r_002.mp4": "ca73a3edc3f739d3a98723e8bcb2c613", "kadry/r_039.jpg": "34326e318dfb75e98c7f6314aaa8612f", "kadry/r_029.jpg": "f387dcc1a72ccf0ac0ab9a558b633e50", "kadry/r_003.mp4": "85b35680e6b3067c961ac94d8978b36f", "kadry/r_009.mp4": "ccdf5bacf0e07b21e0aa68a757c7a582", "kadry/r_011.mp4": "dc88653176c95c6044a0eb68d7353442", "kadry/r_012.mp4": "1830805065610117e2e54055c3f7dac7", "kartochki/scene_020.mp4": "1ad0a8b7e9fb326d3cac35095cfba0d3", "kadry/r_014.mp4": "eb225adfc57c573aa5719a95473cd1e1"}, "bad": [], "ts": "2026-12-27 13:27"}
+{
+ "отпечатки": {
+  "dossier/XU_kraine_105443__cut_bottom16.mp4": "3bee96f0bba6f99de4ea346359d7c58b",
+  "kadry/r_001.jpg": "3932814bf1ae13bd884fe5a333f0b978",
+  "dossier/nabludatels_68832.jpg": "45c373cd966ecb2e40a652f1341297ee",
+  "dossier/XU_kraine_105530.mp4": "8d57ee7103158366c38124cc62a8f1e0",
+  "kartochki/scene_007.mp4": "00a6745051195a3da87fab1617cf681e",
+  "kartochki/scene_011.mp4": "b1287dd6b7c18c582e0b6dd77bba9315",
+  "dossier/rezident_ua_31380.mp4": "5d1e950ab079bf54d46e98cf632ee1c5",
+  "kartochki/scene_019.mp4": "0be82b61558e5cce0e129d98b6b999da",
+  "dossier/OstashkoNews_232182.jpg": "1c09f2bcfab7a130f7ebe8b351682282",
+  "kartochki/scene_018.mp4": "0c383dfd268aeb17e38d57f3827ff643"
+ },
+ "bad": [
+  "rezident_ua_31380.mp4"
+ ],
+ "ts": "2026-12-28 13:18"
+}
