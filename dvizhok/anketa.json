@@ -10,9 +10,10 @@
    "sushchestvitelnye": [
     {
      "slovo": "Минске",
-     "tip": "object",
-     "chto": "режим безопасности на границах",
-     "file": "kartochki/scene_007.mp4"
+     "tip": "person",
+     "kto": "Александр Лукашенко",
+     "gde": "президент Беларуси",
+     "file": "foto/persony/ЛУКАШЕНКО/лукашенко3.png"
     },
     {
      "slovo": "укреплять",
