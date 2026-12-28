@@ -1,0 +1,26 @@
+{
+ "scene": 11,
+ "view": "karta_region_krupno",
+ "card_view": "karta_region_krupno",
+ "dur": 8.4,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "accent": "Беларусь",
+  "lon_c": 27.95,
+  "lat_c": 53.71,
+  "country": "Беларусь",
+  "path_lon": [
+   27.95,
+   31.17
+  ],
+  "path_lat": [
+   53.71,
+   48.38
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_011.jpg"
+ }
+}
