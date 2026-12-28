@@ -1,0 +1,65 @@
+[
+ {
+  "scene": 30,
+  "view": "schetchik_dney",
+  "card_view": "schetchik_dney",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "title": "Часов на выезд из страны",
+   "value": "24",
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_030.jpg"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "dolya",
+  "card_view": "dolya",
+  "dur": 8.62,
+  "anim": 8.62,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "title": "Граждан России через Литву",
+   "value": "79 591 человек",
+   "seconds": 8.62,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_035.jpg"
+  }
+ },
+ {
+  "scene": 85,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 7.68,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 7.68,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Дальше — денежный расчёт войны",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 7.68,
+    "fon": "fon_085.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Дальше — денежный расчёт войны",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 7.68,
+   "fon": "fon_085.jpg"
+  }
+ }
+]
